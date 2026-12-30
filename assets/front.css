@@ -1,0 +1,132 @@
+/* LAFU Lantern storefront: parcel tracking cards, tracking form, delivery estimate. Uses the theme's colours. */
+
+.lafu-lantern-track {
+	margin: 2em 0;
+}
+
+.lafu-lantern-track__title {
+	margin: 0 0 .75em;
+}
+
+.lafu-lantern-track__parcel {
+	margin: 0 0 1em;
+	padding: 1em 1.25em;
+	border: 1px solid rgba(0, 0, 0, .12);
+	border-left: 4px solid currentColor;
+	border-radius: 10px;
+}
+
+.lafu-lantern-track__parcel.is-delivered {
+	border-left-color: #256b3d;
+}
+
+.lafu-lantern-track__parcel.is-pickup {
+	border-left-color: #8a4b00;
+}
+
+.lafu-lantern-track__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: .5em 1em;
+	margin: 0 0 .5em;
+}
+
+.lafu-lantern-track__state {
+	font-size: 1.1em;
+	font-weight: 700;
+}
+
+.lafu-lantern-track__eta {
+	opacity: .8;
+}
+
+.lafu-lantern-track__facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5em 2em;
+	margin: 0 0 .5em;
+}
+
+.lafu-lantern-track__facts div {
+	margin: 0;
+}
+
+.lafu-lantern-track__facts dt {
+	margin: 0;
+	font-size: .8em;
+	font-weight: 600;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	opacity: .75;
+}
+
+.lafu-lantern-track__facts dd {
+	margin: 0;
+	font-weight: 600;
+	word-break: break-all;
+}
+
+.lafu-lantern-track__latest {
+	margin: 0;
+}
+
+.lafu-lantern-track__latest time,
+.lafu-lantern-track__events time {
+	opacity: .75;
+	font-size: .9em;
+}
+
+.lafu-lantern-track__events {
+	margin: .75em 0 0;
+}
+
+.lafu-lantern-track__events summary {
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.lafu-lantern-track__events ol {
+	margin: .5em 0 0;
+	padding: 0 0 0 1.25em;
+}
+
+.lafu-lantern-track__events li {
+	margin: 0 0 .4em;
+}
+
+.lafu-lantern-trackform__form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: .75em 1em;
+}
+
+.lafu-lantern-trackform__form p {
+	display: flex;
+	flex-direction: column;
+	gap: .25em;
+	margin: 0;
+}
+
+.lafu-lantern-trackform__error {
+	color: #b42318;
+	font-weight: 600;
+}
+
+.lafu-lantern-eta {
+	margin: .5em 0 1em;
+	font-weight: 600;
+}
+
+.lafu-lantern-eta::before {
+	content: "";
+	display: inline-block;
+	width: .6em;
+	height: .6em;
+	margin-right: .5em;
+	border-radius: 50%;
+	background: #256b3d;
+	vertical-align: middle;
+}

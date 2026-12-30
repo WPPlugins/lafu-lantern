@@ -1,0 +1,2887 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: lafu-lantern.php
+msgid "LAFU Lantern – Dropshipping for AliExpress"
+msgstr "LAFU Lantern – AliExpress 一件代发"
+
+#. Description of the plugin
+#: lafu-lantern.php
+msgid "Find AliExpress products, import them to WooCommerce with your own prices, keep price and stock in sync, send paid orders to AliExpress and show customers their tracking. Moves your products over from AliNext and AliDropship."
+msgstr "查找 AliExpress 产品，按您自己的价格导入 WooCommerce，保持价格和库存同步，将已付款订单发送到 AliExpress，并向顾客显示物流跟踪信息。可从 AliNext 和 AliDropship 迁移产品。"
+
+#. Author of the plugin
+#: lafu-lantern.php
+msgid "LAFU"
+msgstr "LAFU"
+
+#. Author URI of the plugin
+#: lafu-lantern.php
+msgid "https://lafu.fi"
+msgstr "https://lafu.fi"
+
+#: includes/class-lafu-lantern-account.php:156
+msgid "AliExpress no longer accepts the LAFU Lantern connection of your shop. Syncing, ordering and tracking are paused until you connect AliExpress again."
+msgstr "AliExpress 已不再接受您店铺的 LAFU Lantern 连接。在您重新连接 AliExpress 之前，同步、下单和物流跟踪均已暂停。"
+
+#. translators: %d: days left
+#: includes/class-lafu-lantern-account.php:159
+msgid "The AliExpress connection of LAFU Lantern runs out in %d day and could not be renewed by itself. Connect AliExpress again so syncing, ordering and tracking keep working."
+msgid_plural "The AliExpress connection of LAFU Lantern runs out in %d days and could not be renewed by itself. Connect AliExpress again so syncing, ordering and tracking keep working."
+msgstr[0] "LAFU Lantern 的 AliExpress 连接将在 %d 天后过期，且无法自动续期。请重新连接 AliExpress，以便同步、下单和物流跟踪继续运行。"
+
+#. translators: %s: site name
+#: includes/class-lafu-lantern-account.php:164
+msgid "[%s] Connect AliExpress again in LAFU Lantern"
+msgstr "[%s] 请在 LAFU Lantern 中重新连接 AliExpress"
+
+#: includes/class-lafu-lantern-account.php:190
+msgid "The AliExpress sign-in could not be started."
+msgstr "无法启动 AliExpress 登录。"
+
+#: includes/class-lafu-lantern-account.php:270
+msgid "LAFU Lantern: the AliExpress connection has stopped. Syncing and orders are paused."
+msgstr "LAFU Lantern: AliExpress 连接已中断，同步和订单已暂停。"
+
+#. translators: %d: days left
+#: includes/class-lafu-lantern-account.php:273
+msgid "LAFU Lantern: the AliExpress connection runs out in %d day."
+msgid_plural "LAFU Lantern: the AliExpress connection runs out in %d days."
+msgstr[0] "LAFU Lantern: AliExpress 连接将在 %d 天后到期。"
+
+#: includes/class-lafu-lantern-account.php:282
+msgid "Renew connection"
+msgstr "续期连接"
+
+#: includes/class-lafu-lantern-account.php:283
+msgid "Later"
+msgstr "稍后"
+
+#: includes/class-lafu-lantern-account.php:294 includes/class-lafu-lantern-admin.php:1464
+msgid "You are not allowed to do this."
+msgstr "您无权执行此操作。"
+
+#: includes/class-lafu-lantern-admin.php:57 includes/class-lafu-lantern-admin.php:226 includes/class-lafu-lantern-product-tab.php:36
+msgid "Lantern"
+msgstr "Lantern"
+
+#: includes/class-lafu-lantern-admin.php:63 includes/class-lafu-lantern-admin.php:228
+msgid "LAFU Lantern"
+msgstr "LAFU Lantern"
+
+#: includes/class-lafu-lantern-admin.php:107 assets/admin.js:173
+msgid "Open"
+msgstr "打开"
+
+#: includes/class-lafu-lantern-admin.php:168
+msgid "Home"
+msgstr "首页"
+
+#: includes/class-lafu-lantern-admin.php:169 includes/class-lafu-lantern-admin.php:407 includes/class-lafu-lantern-admin.php:740
+msgid "Find products"
+msgstr "查找产品"
+
+#: includes/class-lafu-lantern-admin.php:170 includes/class-lafu-lantern-admin.php:446 includes/class-lafu-lantern-admin.php:717 includes/class-lafu-lantern-admin.php:757
+msgid "Products"
+msgstr "产品"
+
+#: includes/class-lafu-lantern-admin.php:171 includes/class-lafu-lantern-admin.php:783 includes/class-lafu-lantern-admin.php:813
+msgid "Orders"
+msgstr "订单"
+
+#: includes/class-lafu-lantern-admin.php:172 includes/class-lafu-lantern-admin.php:828
+msgid "Settings"
+msgstr "设置"
+
+#: includes/class-lafu-lantern-admin.php:244 includes/class-lafu-lantern-admin.php:388 includes/class-lafu-lantern-admin.php:861
+msgid "Get a free key"
+msgstr "获取免费密钥"
+
+#. translators: 1: requests used today, 2: daily limit
+#: includes/class-lafu-lantern-admin.php:258
+msgid "%1$s / %2$s today"
+msgstr "今日 %1$s / %2$s"
+
+#: includes/class-lafu-lantern-admin.php:259
+msgid "Requests used today"
+msgstr "今日已用请求数"
+
+#: includes/class-lafu-lantern-admin.php:271
+msgid "Free"
+msgstr "免费"
+
+#: includes/class-lafu-lantern-admin.php:272
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/class-lafu-lantern-admin.php:273
+msgid "Growth"
+msgstr "Growth"
+
+#: includes/class-lafu-lantern-admin.php:274
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/class-lafu-lantern-admin.php:275
+msgid "Agency"
+msgstr "Agency"
+
+#: includes/class-lafu-lantern-admin.php:289
+msgid "AliExpress is connected."
+msgstr "AliExpress 已连接。"
+
+#: includes/class-lafu-lantern-admin.php:289
+msgid "AliExpress was not connected. Try again."
+msgstr "AliExpress 未能连接。请重试。"
+
+#: includes/class-lafu-lantern-admin.php:386
+msgid "Add your licence key"
+msgstr "添加许可证密钥"
+
+#: includes/class-lafu-lantern-admin.php:387
+msgid "The free plan has every feature and 300 AliExpress requests a day."
+msgstr "免费套餐包含所有功能，每天可发出 300 次 AliExpress 请求。"
+
+#: includes/class-lafu-lantern-admin.php:388
+msgid "Add key"
+msgstr "添加密钥"
+
+#: includes/class-lafu-lantern-admin.php:392
+msgid "Connect your AliExpress account"
+msgstr "连接您的 AliExpress 账户"
+
+#: includes/class-lafu-lantern-admin.php:393
+msgid "Sign in once. Orders go to AliExpress with your own account, and you pay them there."
+msgstr "只需登录一次。订单使用您自己的账户发送到 AliExpress，并在那里付款。"
+
+#: includes/class-lafu-lantern-admin.php:399
+msgid "Set your prices"
+msgstr "设置价格"
+
+#: includes/class-lafu-lantern-admin.php:400
+msgid "Pick your markup once. Every import and every sync uses it."
+msgstr "只需设置一次加价。每次导入和同步都会使用它。"
+
+#: includes/class-lafu-lantern-admin.php:401
+msgid "Open pricing"
+msgstr "打开定价"
+
+#: includes/class-lafu-lantern-admin.php:405
+msgid "Import your first product"
+msgstr "导入第一个产品"
+
+#: includes/class-lafu-lantern-admin.php:406
+msgid "Search AliExpress or paste a product link. You see your price before you import."
+msgstr "搜索 AliExpress 或粘贴产品链接。导入前即可看到您的售价。"
+
+#: includes/class-lafu-lantern-admin.php:410
+msgid "Get started"
+msgstr "开始使用"
+
+#: includes/class-lafu-lantern-admin.php:410
+msgid "Your AliExpress store in four steps"
+msgstr "四步开设您的 AliExpress 店铺"
+
+#: includes/class-lafu-lantern-admin.php:412
+msgid "(done)"
+msgstr "（已完成）"
+
+#: includes/class-lafu-lantern-admin.php:431
+msgid "Orders to place"
+msgstr "待下单订单"
+
+#: includes/class-lafu-lantern-admin.php:433
+msgid "Auto-ordering is on"
+msgstr "自动下单已开启"
+
+#: includes/class-lafu-lantern-admin.php:433
+msgid "Paid, waiting for you"
+msgstr "已付款，等待您处理"
+
+#: includes/class-lafu-lantern-admin.php:436 includes/class-lafu-lantern-orders.php:212 includes/class-lafu-lantern-orders.php:1164 assets/admin.js:1352 assets/admin.js:1487
+msgid "Pay on AliExpress"
+msgstr "在 AliExpress 支付"
+
+#: includes/class-lafu-lantern-admin.php:438
+msgid "Placed, not paid yet"
+msgstr "已下单，尚未付款"
+
+#: includes/class-lafu-lantern-admin.php:441
+msgid "On the way"
+msgstr "运输中"
+
+#: includes/class-lafu-lantern-admin.php:443
+msgid "Customers can follow them"
+msgstr "顾客可以跟踪物流"
+
+#: includes/class-lafu-lantern-admin.php:453 includes/class-lafu-lantern-admin.php:610
+msgid "Recent changes"
+msgstr "最近更改"
+
+#: includes/class-lafu-lantern-admin.php:455
+msgid "Show all changes"
+msgstr "显示所有更改"
+
+#: includes/class-lafu-lantern-admin.php:458
+msgid "Quick start"
+msgstr "快速入门"
+
+#: includes/class-lafu-lantern-admin.php:460
+msgid "Find products or paste an AliExpress link"
+msgstr "查找产品或粘贴 AliExpress 链接"
+
+#: includes/class-lafu-lantern-admin.php:461
+msgid "Browse collections with EU stock (faster delivery, no customs)"
+msgstr "浏览有欧盟库存的精选集（发货更快，免关税）"
+
+#: includes/class-lafu-lantern-admin.php:462 includes/class-lafu-lantern-admin.php:1325
+msgid "Tracking for your customers"
+msgstr "为顾客提供物流跟踪"
+
+#: includes/class-lafu-lantern-admin.php:463
+msgid "Move your products from AliNext or AliDropship"
+msgstr "从 AliNext 或 AliDropship 迁移产品"
+
+#: includes/class-lafu-lantern-admin.php:478
+msgid "Your shop does not use HTTPS. Turn on SSL: AliExpress sign-in and payments need a secure address."
+msgstr "您的店铺未使用 HTTPS。请启用 SSL：AliExpress 登录和付款需要安全的网址。"
+
+#: includes/class-lafu-lantern-admin.php:481
+msgid "Permalinks are set to \"Plain\". Choose another structure under Settings > Permalinks so the AliExpress sign-in can come back to your shop."
+msgstr "固定链接设置为“朴素”。请在 设置 > 固定链接 中选择其他结构，以便 AliExpress 登录后能返回您的店铺。"
+
+#: includes/class-lafu-lantern-admin.php:484
+msgid "WP-Cron is turned off. Make sure a real cron job runs wp-cron.php every few minutes, or syncing, tracking and connection renewal stop."
+msgstr "WP-Cron 已关闭。请确保有真实的 cron 任务每隔几分钟运行 wp-cron.php，否则同步、物流跟踪和连接续期都会停止。"
+
+#. translators: %s: WooCommerce version
+#: includes/class-lafu-lantern-admin.php:488
+msgid "LAFU Lantern needs WooCommerce 8.5 or newer. This shop has %s."
+msgstr "LAFU Lantern 需要 WooCommerce 8.5 或更高版本。此店铺为 %s。"
+
+#: includes/class-lafu-lantern-admin.php:501
+msgid "Check these first"
+msgstr "请先检查这些"
+
+#: includes/class-lafu-lantern-admin.php:532
+msgid "Stock and prices in sync"
+msgstr "库存和价格同步中"
+
+#: includes/class-lafu-lantern-admin.php:535
+msgid "Stock in sync, prices stay"
+msgstr "库存同步，价格不变"
+
+#: includes/class-lafu-lantern-admin.php:538
+msgid "Prices in sync, stock stays"
+msgstr "价格同步，库存不变"
+
+#: includes/class-lafu-lantern-admin.php:540
+msgid "Sync is off"
+msgstr "同步已关闭"
+
+#: includes/class-lafu-lantern-admin.php:596 includes/class-lafu-lantern-admin.php:606
+msgid "Nothing yet. Price and stock changes from AliExpress show up here."
+msgstr "暂无内容。来自 AliExpress 的价格和库存变化会显示在这里。"
+
+#: includes/class-lafu-lantern-admin.php:610
+msgid "When"
+msgstr "时间"
+
+#: includes/class-lafu-lantern-admin.php:610 assets/admin.js:1604
+msgid "Product"
+msgstr "产品"
+
+#: includes/class-lafu-lantern-admin.php:610 assets/admin.js:1604
+msgid "Change"
+msgstr "变更"
+
+#: includes/class-lafu-lantern-admin.php:624 includes/class-lafu-lantern-admin.php:903
+msgid "Connect AliExpress"
+msgstr "连接 AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Connect first"
+msgstr "请先连接"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Add your licence key and connect your AliExpress account to search, import and order."
+msgstr "添加许可证密钥并连接 AliExpress 账户后，即可搜索、导入和下单。"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Open the setup"
+msgstr "打开设置向导"
+
+#: includes/class-lafu-lantern-admin.php:674
+msgid "How to find products"
+msgstr "如何查找产品"
+
+#: includes/class-lafu-lantern-admin.php:675 includes/class-lafu-lantern-admin.php:691
+msgid "Search"
+msgstr "搜索"
+
+#: includes/class-lafu-lantern-admin.php:676
+msgid "Collections"
+msgstr "精选集"
+
+#: includes/class-lafu-lantern-admin.php:677
+msgid "Stores"
+msgstr "店铺"
+
+#: includes/class-lafu-lantern-admin.php:680 includes/class-lafu-lantern-admin.php:681
+msgid "Search AliExpress or paste a product link"
+msgstr "搜索 AliExpress 或粘贴产品链接"
+
+#: includes/class-lafu-lantern-admin.php:682 assets/admin.js:297
+msgid "Category"
+msgstr "分类"
+
+#: includes/class-lafu-lantern-admin.php:683
+msgid "All categories"
+msgstr "所有分类"
+
+#: includes/class-lafu-lantern-admin.php:684 includes/class-lafu-lantern-admin.php:785
+msgid "Order"
+msgstr "订单"
+
+#: includes/class-lafu-lantern-admin.php:686
+msgid "Best match"
+msgstr "最佳匹配"
+
+#: includes/class-lafu-lantern-admin.php:687
+msgid "Most ordered"
+msgstr "订单最多"
+
+#: includes/class-lafu-lantern-admin.php:688
+msgid "Price, low to high"
+msgstr "价格从低到高"
+
+#: includes/class-lafu-lantern-admin.php:689
+msgid "Price, high to low"
+msgstr "价格从高到低"
+
+#: includes/class-lafu-lantern-admin.php:694
+msgid "Ready-made AliExpress collections. Local stock ships from a warehouse in that country: faster, and no customs inside the EU."
+msgstr "现成的 AliExpress 精选集。本地库存从该国仓库发货：速度更快，且在欧盟境内无需缴纳关税。"
+
+#: includes/class-lafu-lantern-admin.php:695
+msgid "Loading collections…"
+msgstr "正在加载精选集…"
+
+#: includes/class-lafu-lantern-admin.php:699 includes/class-lafu-lantern-admin.php:700
+msgid "Store name, ID or link"
+msgstr "店铺名称、ID 或链接"
+
+#: includes/class-lafu-lantern-admin.php:704
+msgid "Products of the store"
+msgstr "店铺的商品"
+
+#: includes/class-lafu-lantern-admin.php:704
+msgid "AliExpress does not let apps list a store's products. Open the store with the Lantern browser extension and press \"Import this store\", or paste product links or IDs here, one per line."
+msgstr "AliExpress 不允许应用列出店铺的商品。请用 Lantern 浏览器扩展打开该店铺并点击“导入整个店铺”，或在此粘贴商品链接或 ID，每行一个。"
+
+#: includes/class-lafu-lantern-admin.php:706 includes/class-lafu-lantern-admin.php:711
+msgid "Import all"
+msgstr "全部导入"
+
+#: includes/class-lafu-lantern-admin.php:712
+msgid "Layout"
+msgstr "布局"
+
+#: includes/class-lafu-lantern-admin.php:713
+msgid "Grid"
+msgstr "网格"
+
+#: includes/class-lafu-lantern-admin.php:714
+msgid "List"
+msgstr "列表"
+
+#: includes/class-lafu-lantern-admin.php:721
+msgid "Import selected"
+msgstr "导入所选"
+
+#: includes/class-lafu-lantern-admin.php:722
+msgid "Clear"
+msgstr "清除"
+
+#: includes/class-lafu-lantern-admin.php:736
+msgid "Products from AliExpress"
+msgstr "来自 AliExpress 的产品"
+
+#: includes/class-lafu-lantern-admin.php:738 includes/class-lafu-lantern-admin.php:1427
+msgid "Change log"
+msgstr "变更日志"
+
+#: includes/class-lafu-lantern-admin.php:739
+msgid "Sync a batch now"
+msgstr "立即同步一批"
+
+#: includes/class-lafu-lantern-admin.php:745 includes/class-lafu-lantern-admin.php:779
+msgid "Show"
+msgstr "显示"
+
+#: includes/class-lafu-lantern-admin.php:746
+msgid "All"
+msgstr "全部"
+
+#: includes/class-lafu-lantern-admin.php:747
+msgid "Drafts"
+msgstr "草稿"
+
+#: includes/class-lafu-lantern-admin.php:748 assets/admin.js:1042
+msgid "Out of stock"
+msgstr "缺货"
+
+#: includes/class-lafu-lantern-admin.php:749
+msgid "Sync paused"
+msgstr "同步已暂停"
+
+#: includes/class-lafu-lantern-admin.php:752 includes/class-lafu-lantern-admin.php:753
+msgid "Search products"
+msgstr "搜索产品"
+
+#: includes/class-lafu-lantern-admin.php:772
+msgid "AliExpress orders"
+msgstr "AliExpress 订单"
+
+#: includes/class-lafu-lantern-admin.php:774
+msgid "Your AliExpress orders"
+msgstr "您的 AliExpress 订单"
+
+#: includes/class-lafu-lantern-admin.php:775
+msgid "Order settings"
+msgstr "订单设置"
+
+#: includes/class-lafu-lantern-admin.php:786
+msgid "Customer"
+msgstr "顾客"
+
+#: includes/class-lafu-lantern-admin.php:787
+msgid "AliExpress items"
+msgstr "AliExpress 商品"
+
+#: includes/class-lafu-lantern-admin.php:788 includes/class-lafu-lantern-orders.php:1070 includes/class-lafu-lantern-orders.php:1074 assets/admin.js:181 assets/admin.js:1103
+msgid "AliExpress"
+msgstr "AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:789
+msgid "Total"
+msgstr "合计"
+
+#: includes/class-lafu-lantern-admin.php:790
+msgid "Actions"
+msgstr "操作"
+
+#: includes/class-lafu-lantern-admin.php:808
+msgid "Connection"
+msgstr "连接"
+
+#: includes/class-lafu-lantern-admin.php:809
+msgid "Pricing"
+msgstr "定价"
+
+#: includes/class-lafu-lantern-admin.php:810 includes/class-lafu-lantern-admin.php:1097
+msgid "Import"
+msgstr "导入"
+
+#: includes/class-lafu-lantern-admin.php:811 includes/class-lafu-lantern-admin.php:1168
+msgid "Attributes"
+msgstr "属性"
+
+#: includes/class-lafu-lantern-admin.php:812 assets/admin.js:1077
+msgid "Sync"
+msgstr "同步"
+
+#: includes/class-lafu-lantern-admin.php:814 includes/class-lafu-lantern-shipment-tracking.php:86
+msgid "Tracking"
+msgstr "物流跟踪"
+
+#: includes/class-lafu-lantern-admin.php:815 includes/class-lafu-lantern-admin.php:1370
+msgid "Storefront"
+msgstr "店面"
+
+#: includes/class-lafu-lantern-admin.php:816
+msgid "Move from another plugin"
+msgstr "从其他插件迁移"
+
+#: includes/class-lafu-lantern-admin.php:843 includes/class-lafu-lantern-admin.php:1241
+msgid "Save changes"
+msgstr "保存更改"
+
+#: includes/class-lafu-lantern-admin.php:856
+msgid "Licence"
+msgstr "许可证"
+
+#: includes/class-lafu-lantern-admin.php:858
+msgid "Every plan has every feature. The free plan gives 300 AliExpress requests a day for one shop."
+msgstr "所有套餐都包含全部功能。免费套餐为一个店铺提供每天 300 次 AliExpress 请求。"
+
+#: includes/class-lafu-lantern-admin.php:860
+msgid "Add licence key"
+msgstr "添加许可证密钥"
+
+#: includes/class-lafu-lantern-admin.php:865 includes/class-lafu-lantern-admin.php:1411
+msgid "Key"
+msgstr "密钥"
+
+#: includes/class-lafu-lantern-admin.php:867
+msgid "Plan"
+msgstr "套餐"
+
+#: includes/class-lafu-lantern-admin.php:868
+msgid "Requests a day"
+msgstr "每日请求数"
+
+#: includes/class-lafu-lantern-admin.php:869
+msgid "Shops"
+msgstr "店铺数"
+
+#: includes/class-lafu-lantern-admin.php:871
+msgid "Renews"
+msgstr "续订日期"
+
+#: includes/class-lafu-lantern-admin.php:874
+msgid "Status"
+msgstr "状态"
+
+#: includes/class-lafu-lantern-admin.php:878
+msgid "Plans and upgrades"
+msgstr "套餐与升级"
+
+#: includes/class-lafu-lantern-admin.php:879
+msgid "Change key"
+msgstr "更换密钥"
+
+#: includes/class-lafu-lantern-admin.php:881
+msgid "Remove the licence from this shop? Searching, syncing and ordering stop until you add a key again."
+msgstr "要从此店铺移除许可证吗？在重新添加密钥之前，搜索、同步和下单将停止。"
+
+#: includes/class-lafu-lantern-admin.php:881
+msgid "Remove from this shop"
+msgstr "从此店铺移除"
+
+#: includes/class-lafu-lantern-admin.php:887
+msgid "Your AliExpress account"
+msgstr "您的 AliExpress 账户"
+
+#: includes/class-lafu-lantern-admin.php:888
+msgid "Orders are placed with your own AliExpress account, and you pay them there as usual. Use the account that has the AliExpress Dropshipping Center."
+msgstr "订单使用您自己的 AliExpress 账户下单，并照常在那里付款。请使用已开通 AliExpress Dropshipping Center 的账户。"
+
+#: includes/class-lafu-lantern-admin.php:891 includes/class-lafu-lantern-admin.php:929
+msgid "Connected"
+msgstr "已连接"
+
+#: includes/class-lafu-lantern-admin.php:891
+msgid "Expired"
+msgstr "已过期"
+
+#. translators: 1: account, 2: days
+#: includes/class-lafu-lantern-admin.php:895
+msgid "%1$s · renews by itself, %2$d days left if renewal fails"
+msgstr "%1$s · 自动续期，若续期失败还剩 %2$d 天"
+
+#. translators: 1: account, 2: days
+#: includes/class-lafu-lantern-admin.php:895
+msgid "your account"
+msgstr "您的账户"
+
+#: includes/class-lafu-lantern-admin.php:903
+msgid "Connect again"
+msgstr "重新连接"
+
+#: includes/class-lafu-lantern-admin.php:906
+msgid "Paste a token instead"
+msgstr "改为粘贴令牌"
+
+#: includes/class-lafu-lantern-admin.php:909
+msgid "Disconnect AliExpress? Syncing and ordering stop until you connect again."
+msgstr "要断开 AliExpress 吗？在重新连接之前，同步和下单将停止。"
+
+#: includes/class-lafu-lantern-admin.php:909
+msgid "Disconnect"
+msgstr "断开连接"
+
+#: includes/class-lafu-lantern-admin.php:926
+msgid "Chrome extension"
+msgstr "Chrome 扩展"
+
+#: includes/class-lafu-lantern-admin.php:927
+msgid "With the LAFU Lantern for AliExpress extension you see your own price on AliExpress, and import a product to this shop from the page you are on. Connect it with a code from here."
+msgstr "使用 LAFU Lantern for AliExpress 扩展，您可以直接在 AliExpress 上看到自己的售价，并从当前页面把商品导入到此店铺。请用此处生成的代码连接扩展。"
+
+#. translators: %s: time ago, e.g. "5 minutes"
+#: includes/class-lafu-lantern-admin.php:934
+msgid "last used %s ago"
+msgstr "上次使用：%s前"
+
+#: includes/class-lafu-lantern-admin.php:935
+msgid "not used yet"
+msgstr "尚未使用"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a new code? The extension stops working with the old one until you paste the new code."
+msgstr "要创建新代码吗？在您粘贴新代码之前，扩展将无法使用旧代码。"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a connection code"
+msgstr "创建连接代码"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a new code"
+msgstr "创建新代码"
+
+#: includes/class-lafu-lantern-admin.php:946
+msgid "Disconnect the Chrome extension from this shop?"
+msgstr "要断开 Chrome 扩展与此店铺的连接吗？"
+
+#: includes/class-lafu-lantern-admin.php:946
+msgid "Disconnect the extension"
+msgstr "断开扩展"
+
+#: includes/class-lafu-lantern-admin.php:953
+msgid "Connection code"
+msgstr "连接代码"
+
+#: includes/class-lafu-lantern-admin.php:953 includes/class-lafu-lantern-admin.php:1409 includes/class-lafu-lantern-admin.php:1417 includes/class-lafu-lantern-admin.php:1427 includes/class-lafu-lantern-admin.php:1431 includes/class-lafu-lantern-admin.php:1435 assets/admin.js:884
+msgid "Close"
+msgstr "关闭"
+
+#: includes/class-lafu-lantern-admin.php:955
+msgid "Copy this code and paste it in the extension under Your shops > Add a shop. It is shown only now; you can always create a new one."
+msgstr "复制此代码，并粘贴到扩展的“你的店铺 > 添加店铺”中。代码只在此时显示，但您随时可以创建新代码。"
+
+#: includes/class-lafu-lantern-admin.php:956
+msgid "Code"
+msgstr "代码"
+
+#: includes/class-lafu-lantern-admin.php:957
+msgid "Copy code"
+msgstr "复制代码"
+
+#: includes/class-lafu-lantern-admin.php:957 assets/admin.js:827
+msgid "Done"
+msgstr "完成"
+
+#: includes/class-lafu-lantern-admin.php:983 includes/class-lafu-lantern-admin.php:996
+msgid "Multiply by"
+msgstr "乘以"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:985
+msgid "Add (%s)"
+msgstr "加上（%s）"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:987
+msgid "Fixed price (%s)"
+msgstr "固定价格（%s）"
+
+#: includes/class-lafu-lantern-admin.php:991
+msgid "How your prices are made"
+msgstr "价格如何计算"
+
+#: includes/class-lafu-lantern-admin.php:992
+msgid "Cost = AliExpress price + cheapest shipping (when included) + EU customs duty per item from outside the EU (when included). The first rule whose range holds the cost sets the price; otherwise the default rule."
+msgstr "成本 = AliExpress 价格 + 最便宜的运费（如已计入）+ 来自欧盟以外商品的每件欧盟关税（如已计入）。成本落在其区间内的第一条规则决定价格；否则使用默认规则。"
+
+#: includes/class-lafu-lantern-admin.php:994
+msgid "Default rule"
+msgstr "默认规则"
+
+#: includes/class-lafu-lantern-admin.php:999 includes/class-lafu-lantern-admin.php:1009 includes/class-lafu-lantern-admin.php:1021 assets/admin.js:426
+msgid "Value"
+msgstr "值"
+
+#: includes/class-lafu-lantern-admin.php:1002
+msgid "Price ranges (optional)"
+msgstr "价格区间（可选）"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:1005
+msgid "Cost from (%s)"
+msgstr "成本从（%s）"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:1007
+msgid "to (%s, empty = no limit)"
+msgstr "到（%s，留空 = 无上限）"
+
+#: includes/class-lafu-lantern-admin.php:1008 includes/class-lafu-lantern-admin.php:1016
+msgid "Rule"
+msgstr "规则"
+
+#: includes/class-lafu-lantern-admin.php:1014
+msgid "From"
+msgstr "从"
+
+#: includes/class-lafu-lantern-admin.php:1015
+msgid "To"
+msgstr "到"
+
+#: includes/class-lafu-lantern-admin.php:1026
+msgid "Save to get another empty row. Leave a row empty to remove it."
+msgstr "保存后会新增一个空行。将某行留空即可删除。"
+
+#: includes/class-lafu-lantern-admin.php:1028
+msgid "Round up to"
+msgstr "向上取整到"
+
+#: includes/class-lafu-lantern-admin.php:1036
+msgid "No rounding"
+msgstr "不取整"
+
+#: includes/class-lafu-lantern-admin.php:1042
+msgid "Compare-at price factor"
+msgstr "划线价系数"
+
+#: includes/class-lafu-lantern-admin.php:1042
+msgid "0 = off, 1.3 = shows a 30 % higher \"was\" price"
+msgstr "0 = 关闭，1.3 = 显示高 30% 的“原价”"
+
+#: includes/class-lafu-lantern-admin.php:1044
+msgid "Most customers are in"
+msgstr "大多数顾客位于"
+
+#: includes/class-lafu-lantern-admin.php:1044
+msgid "shipping is priced to this country"
+msgstr "运费按此国家计算"
+
+#: includes/class-lafu-lantern-admin.php:1052
+msgid "Include the cheapest AliExpress shipping in the cost"
+msgstr "将 AliExpress 最便宜的运费计入成本"
+
+#: includes/class-lafu-lantern-admin.php:1053
+msgid "Shipping when AliExpress gives none"
+msgstr "AliExpress 未提供时的运费"
+
+#: includes/class-lafu-lantern-admin.php:1053
+msgid "Lantern checks each product's real shipping once a week, with the method your orders use. This fee is used only until then, e.g. 2.99"
+msgstr "Lantern 每周按你的订单所用的配送方式检查一次每个商品的实际运费。在此之前才使用这个金额，例如 2.99"
+
+#: includes/class-lafu-lantern-admin.php:1054
+msgid "Include the VAT AliExpress charges you"
+msgstr "计入 AliExpress 向你收取的增值税"
+
+#: includes/class-lafu-lantern-admin.php:1054
+msgid "AliExpress adds VAT for EU addresses at checkout; your shop VAT comes on top of your price."
+msgstr "AliExpress 在结账时对欧盟地址加收增值税；你店铺的增值税加在你的售价之上。"
+
+#: includes/class-lafu-lantern-admin.php:1055
+msgid "Include the EU customs duty on items from outside the EU"
+msgstr "对来自欧盟以外的商品计入欧盟关税"
+
+#: includes/class-lafu-lantern-admin.php:1055
+msgid "3 € per item from 1 July 2026. Leave on when you sell in the EU."
+msgstr "自 2026 年 7 月 1 日起每件 3 €。在欧盟销售时请保持开启。"
+
+#: includes/class-lafu-lantern-admin.php:1056
+msgid "Save pricing"
+msgstr "保存定价"
+
+#: includes/class-lafu-lantern-admin.php:1071
+msgid "Apply to all products"
+msgstr "应用到所有商品"
+
+#: includes/class-lafu-lantern-admin.php:1072
+msgid "Saved pricing reaches your products on the hourly sync. See first what the pricing above would change, then apply it to every product at once. Products with a locked price never change."
+msgstr "已保存的定价会在每小时同步时应用到你的商品。先看看上面的定价会改变什么，再一次性应用到所有商品。锁定价格的商品不会改变。"
+
+#. translators: %d: number of prices
+#: includes/class-lafu-lantern-admin.php:1075
+msgid "%d price is held because it would change more than your limit."
+msgid_plural "%d prices are held because they would change more than your limit."
+msgstr[0] "%d 个价格已保留，因为变化将超出你的上限。"
+
+#: includes/class-lafu-lantern-admin.php:1077
+msgid "Preview changes"
+msgstr "预览更改"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1082
+msgid "Hold prices that would change more than %d %% for my review"
+msgstr "价格变化超过 %d %% 时先保留，等我审核"
+
+#: includes/class-lafu-lantern-admin.php:1084
+msgid "Save and apply to all products"
+msgstr "保存并应用到所有商品"
+
+#: includes/class-lafu-lantern-admin.php:1086 includes/class-lafu-lantern-admin.php:1258 assets/admin.js:882
+msgid "Stop"
+msgstr "停止"
+
+#: includes/class-lafu-lantern-admin.php:1101
+msgid "New products are"
+msgstr "新产品设为"
+
+#: includes/class-lafu-lantern-admin.php:1103
+msgid "Drafts (check first)"
+msgstr "草稿（先检查）"
+
+#: includes/class-lafu-lantern-admin.php:1104
+msgid "Published right away"
+msgstr "立即发布"
+
+#: includes/class-lafu-lantern-admin.php:1107
+msgid "Default category"
+msgstr "默认分类"
+
+#: includes/class-lafu-lantern-admin.php:1113
+msgid "None"
+msgstr "无"
+
+#: includes/class-lafu-lantern-admin.php:1120
+msgid "Images per product"
+msgstr "每个产品的图片数"
+
+#: includes/class-lafu-lantern-admin.php:1121
+msgid "Import every variant (colour, size…)"
+msgstr "导入所有 SKU（颜色、尺寸…）"
+
+#: includes/class-lafu-lantern-admin.php:1121
+msgid "Off: only the cheapest variant in stock, as a simple product."
+msgstr "关闭：仅导入有库存的最便宜 SKU，作为简单产品。"
+
+#: includes/class-lafu-lantern-admin.php:1122
+msgid "Import the AliExpress description"
+msgstr "导入 AliExpress 描述"
+
+#: includes/class-lafu-lantern-admin.php:1123
+msgid "Put the specifications in the short description"
+msgstr "将规格参数放入简短描述"
+
+#: includes/class-lafu-lantern-admin.php:1124
+msgid "Skip unbranded mains chargers and adapters"
+msgstr "跳过无品牌的电源充电器和适配器"
+
+#: includes/class-lafu-lantern-admin.php:1124
+msgid "EU product-safety authorities treat them as a fire risk. Branded devices are always fine."
+msgstr "欧盟产品安全监管机构将其视为火灾隐患。品牌设备始终没有问题。"
+
+#: includes/class-lafu-lantern-admin.php:1125
+msgid "Products already in your shop"
+msgstr "店铺中已有的商品"
+
+#: includes/class-lafu-lantern-admin.php:1126
+msgid "Lantern never makes a second copy of an AliExpress product, also when it came from AliNext or AliDropship."
+msgstr "Lantern 绝不会为同一个速卖通商品创建第二份副本，即使它来自 AliNext 或 AliDropship。"
+
+#: includes/class-lafu-lantern-admin.php:1130
+msgid "When it is already in the shop"
+msgstr "已在店铺中时"
+
+#: includes/class-lafu-lantern-admin.php:1132 includes/class-lafu-lantern-admin.php:1141
+msgid "Skip it"
+msgstr "跳过"
+
+#: includes/class-lafu-lantern-admin.php:1133
+msgid "Update its price and stock"
+msgstr "更新价格和库存"
+
+#: includes/class-lafu-lantern-admin.php:1139
+msgid "When it is in the bin"
+msgstr "在回收站中时"
+
+#: includes/class-lafu-lantern-admin.php:1142
+msgid "Import it again"
+msgstr "重新导入"
+
+#: includes/class-lafu-lantern-admin.php:1169
+msgid "AliExpress sellers name the same thing in many ways: Color, Colour, Main Color. Map each name to one of your own attributes, so customers can filter by it and every product looks the same. New imports use the map. Products already in your shop change only when you apply it below."
+msgstr "速卖通卖家对同一事物有多种叫法：Color、Colour、Main Color。将每个名称映射到您自己的属性，顾客就能按它筛选，所有商品看起来也一致。新的导入会使用该映射。店铺中已有的商品只有在您在下方应用后才会更改。"
+
+#: includes/class-lafu-lantern-admin.php:1171
+msgid "Your shop has no attributes of its own yet. Add them first, for example Colour and Size."
+msgstr "您的店铺还没有自己的属性。请先添加，例如颜色和尺码。"
+
+#: includes/class-lafu-lantern-admin.php:1171
+msgid "Add attributes"
+msgstr "添加属性"
+
+#. translators: 1: products read, 2: all products with variants
+#: includes/class-lafu-lantern-admin.php:1177
+msgid "Reading the attributes of your products in the background: %1$d of %2$d. Reload this page in a moment to see them all."
+msgstr "正在后台读取商品属性：%1$d / %2$d。请稍后重新加载此页面以查看全部。"
+
+#: includes/class-lafu-lantern-admin.php:1183
+msgid "No AliExpress attributes yet. They appear here when you import products with variants."
+msgstr "还没有速卖通属性。导入带有变体的商品后，它们会显示在这里。"
+
+#: includes/class-lafu-lantern-admin.php:1185
+msgid "Type to find a value of your attribute. Leave it empty to use a value with the same name, made for you when it is missing."
+msgstr "输入以查找您的属性值。留空则使用同名的值，没有时会自动创建。"
+
+#. translators: %d: number of products
+#: includes/class-lafu-lantern-admin.php:1195
+msgid "Products: %d"
+msgstr "商品：%d"
+
+#: includes/class-lafu-lantern-admin.php:1203
+msgid "Attribute in your shop"
+msgstr "您店铺中的属性"
+
+#: includes/class-lafu-lantern-admin.php:1205
+msgid "Keep as is"
+msgstr "保持不变"
+
+#: includes/class-lafu-lantern-admin.php:1206
+msgid "Use my attribute"
+msgstr "使用我的属性"
+
+#: includes/class-lafu-lantern-admin.php:1207
+msgid "Leave out"
+msgstr "不包含"
+
+#: includes/class-lafu-lantern-admin.php:1211
+msgid "Your attribute"
+msgstr "您的属性"
+
+#: includes/class-lafu-lantern-admin.php:1211
+msgid "Choose…"
+msgstr "请选择…"
+
+#: includes/class-lafu-lantern-admin.php:1223
+msgid "AliExpress value"
+msgstr "速卖通的值"
+
+#: includes/class-lafu-lantern-admin.php:1223
+msgid "Value in your shop"
+msgstr "您店铺中的值"
+
+#: includes/class-lafu-lantern-admin.php:1241
+msgid "Save and look for attributes again"
+msgstr "保存并重新查找属性"
+
+#: includes/class-lafu-lantern-admin.php:1253
+msgid "Apply to products already in your shop"
+msgstr "应用于店铺中已有的商品"
+
+#: includes/class-lafu-lantern-admin.php:1254
+msgid "Uses the saved map. Save your changes first. Variants keep their AliExpress link, so sync and orders work as before. Running it again changes nothing more."
+msgstr "使用已保存的映射，所以请先保存更改。变体会保留与速卖通的关联，同步和订单照常运行。再次运行不会再做任何更改。"
+
+#: includes/class-lafu-lantern-admin.php:1255
+msgid "Count products"
+msgstr "统计商品"
+
+#: includes/class-lafu-lantern-admin.php:1257
+msgid "Apply to these products"
+msgstr "应用于这些商品"
+
+#: includes/class-lafu-lantern-admin.php:1268
+msgid "Price and stock sync"
+msgstr "价格和库存同步"
+
+#: includes/class-lafu-lantern-admin.php:1269
+msgid "Sync stock"
+msgstr "同步库存"
+
+#: includes/class-lafu-lantern-admin.php:1269
+msgid "Stock follows AliExpress. A product AliExpress no longer sells goes out of stock; it is never deleted."
+msgstr "库存跟随 AliExpress。AliExpress 不再销售的商品会变为缺货，绝不会被删除。"
+
+#: includes/class-lafu-lantern-admin.php:1270
+msgid "Sync prices"
+msgstr "同步价格"
+
+#: includes/class-lafu-lantern-admin.php:1270
+msgid "Prices follow the AliExpress cost through your pricing rules. A product with a locked price never changes."
+msgstr "价格按你的定价规则跟随 AliExpress 成本。锁定价格的商品不会改变。"
+
+#: includes/class-lafu-lantern-admin.php:1271
+msgid "Hold a price when the AliExpress cost jumps more than"
+msgstr "当 AliExpress 成本变动超过以下比例时保留价格"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1274
+msgid "Never hold"
+msgstr "从不保留"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1274
+msgid "%d%%"
+msgstr "%d%%"
+
+#: includes/class-lafu-lantern-admin.php:1278
+msgid "A held price stays as it is and shows in the change log. Press Sync now on the product to take the new price."
+msgstr "保留的价格保持不变，并显示在变更日志中。在商品上点“立即同步”即可采用新价格。"
+
+#: includes/class-lafu-lantern-admin.php:1279
+msgid "Run every"
+msgstr "运行间隔"
+
+#. translators: %d: hours
+#: includes/class-lafu-lantern-admin.php:1282
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d 小时"
+
+#: includes/class-lafu-lantern-admin.php:1284
+msgid "Products per run"
+msgstr "每次运行的产品数"
+
+#: includes/class-lafu-lantern-admin.php:1285
+msgid "A run never uses more than half of the requests left today, so searching and ordering always have room."
+msgstr "每次运行最多使用今日剩余请求的一半，确保搜索和下单始终有余量。"
+
+#: includes/class-lafu-lantern-admin.php:1297
+msgid "Orders to AliExpress"
+msgstr "向 AliExpress 下单"
+
+#: includes/class-lafu-lantern-admin.php:1298
+msgid "Order on AliExpress by itself when an order is paid"
+msgstr "订单付款后自动在 AliExpress 下单"
+
+#: includes/class-lafu-lantern-admin.php:1298
+msgid "You still pay each AliExpress order in your AliExpress account."
+msgstr "您仍需在 AliExpress 账户中为每笔 AliExpress 订单付款。"
+
+#: includes/class-lafu-lantern-admin.php:1302 includes/class-lafu-lantern-orders.php:173 assets/admin.js:1290 assets/product.js:121
+msgid "Shipping method"
+msgstr "配送方式"
+
+#: includes/class-lafu-lantern-admin.php:1304
+msgid "Cheapest with tracking"
+msgstr "最便宜（可跟踪）"
+
+#: includes/class-lafu-lantern-admin.php:1305
+msgid "Cheapest"
+msgstr "最便宜"
+
+#: includes/class-lafu-lantern-admin.php:1306
+msgid "Fastest"
+msgstr "最快"
+
+#: includes/class-lafu-lantern-admin.php:1307
+msgid "The one saved on the product"
+msgstr "产品上保存的方式"
+
+#: includes/class-lafu-lantern-admin.php:1310
+msgid "Note to the seller"
+msgstr "给卖家的备注"
+
+#: includes/class-lafu-lantern-admin.php:1310
+msgid "e.g. \"No invoice or price in the parcel, please.\""
+msgstr "例如“包裹内请勿放发票或价格。”"
+
+#: includes/class-lafu-lantern-admin.php:1311
+msgid "Your phone for AliExpress orders"
+msgstr "用于 AliExpress 订单的电话"
+
+#: includes/class-lafu-lantern-admin.php:1311
+msgid "Used when the customer gave none. AliExpress needs a phone on every order."
+msgstr "客户未填写电话时使用。AliExpress 每个订单都需要电话号码。"
+
+#: includes/class-lafu-lantern-admin.php:1312
+msgid "Use my phone on every AliExpress order"
+msgstr "所有 AliExpress 订单都使用我的号码"
+
+#: includes/class-lafu-lantern-admin.php:1312
+msgid "Carrier texts (pickup code, last pickup day, customs) then come to you, not the customer. Forward them to the customer, or they may miss their parcel."
+msgstr "承运商短信(取件码、最后取件日、海关)将发给你而不是客户。请转发给客户，否则客户可能错过包裹。"
+
+#: includes/class-lafu-lantern-admin.php:1313
+msgid "Email me when an automatic order fails"
+msgstr "自动下单失败时给我发邮件"
+
+#: includes/class-lafu-lantern-admin.php:1326
+msgid "LAFU Lantern checks your AliExpress orders every hour. When a parcel gets its tracking number, the order gets a note and the number appears where you choose here."
+msgstr "LAFU Lantern 每小时检查一次您的 AliExpress 订单。包裹获得跟踪号后，订单会添加备注，跟踪号会显示在您此处选择的位置。"
+
+#: includes/class-lafu-lantern-admin.php:1327
+msgid "Show tracking on the order page in My Account and in order emails"
+msgstr "在“我的账户”的订单页面和订单邮件中显示物流跟踪"
+
+#: includes/class-lafu-lantern-admin.php:1328
+msgid "Send the customer an \"on its way\" email"
+msgstr "向顾客发送“已发货”邮件"
+
+#: includes/class-lafu-lantern-admin.php:1332
+msgid "Tracking links open"
+msgstr "跟踪链接打开"
+
+#: includes/class-lafu-lantern-admin.php:1336
+msgid "Cainiao (AliExpress)"
+msgstr "Cainiao（AliExpress）"
+
+#: includes/class-lafu-lantern-admin.php:1339
+msgid "Open the local carrier's page when Lantern knows the carrier"
+msgstr "Lantern 识别出承运商时打开当地承运商的页面"
+
+#: includes/class-lafu-lantern-admin.php:1339
+msgid "Posti, Matkahuolto, PostNord, Bring, DHL, UPS, GLS, DPD. Other numbers open the site above."
+msgstr "Posti, Matkahuolto, PostNord, Bring, DHL, UPS, GLS, DPD. 其他单号打开上面的网站。"
+
+#: includes/class-lafu-lantern-admin.php:1340
+msgid "Hide AliExpress and China in what customers see"
+msgstr "对顾客隐藏 AliExpress 和中国"
+
+#: includes/class-lafu-lantern-admin.php:1340
+msgid "Carrier names and tracking events without AliExpress, Cainiao, China or Chinese cities."
+msgstr "承运商名称和物流事件中不含 AliExpress、Cainiao、中国或中国城市。"
+
+#. translators: %s: plugin name, e.g. WooCommerce Shipment Tracking
+#: includes/class-lafu-lantern-admin.php:1344
+msgid "Add tracking numbers to %s"
+msgstr "将物流单号添加到 %s"
+
+#. translators: %s: plugin name, e.g. WooCommerce Shipment Tracking
+#: includes/class-lafu-lantern-admin.php:1344
+msgid "Every AliExpress parcel is added to the order's list there, a second parcel after the first. Customers still see each number once."
+msgstr "每个 AliExpress 包裹都会添加到那里的订单列表，第二个包裹排在第一个之后。顾客仍只会看到每个单号一次。"
+
+#: includes/class-lafu-lantern-admin.php:1349
+msgid "Mark the order Completed"
+msgstr "将订单标记为“已完成”"
+
+#: includes/class-lafu-lantern-admin.php:1351
+msgid "Myself"
+msgstr "我自己"
+
+#: includes/class-lafu-lantern-admin.php:1352
+msgid "When every parcel is sent"
+msgstr "所有包裹发出时"
+
+#: includes/class-lafu-lantern-admin.php:1353
+msgid "When every parcel is delivered"
+msgstr "所有包裹送达时"
+
+#. translators: %s: shortcode
+#: includes/class-lafu-lantern-admin.php:1357
+msgid "A tracking page for guests: put %s on any page. Customers enter their order number and email."
+msgstr "访客跟踪页面：在任意页面中放置 %s。顾客输入订单号和邮箱即可查询。"
+
+#: includes/class-lafu-lantern-admin.php:1358
+msgid "Edit the \"on its way\" email"
+msgstr "编辑“已发货”邮件"
+
+#: includes/class-lafu-lantern-admin.php:1371
+msgid "Show the delivery time on product pages"
+msgstr "在产品页面显示配送时间"
+
+#: includes/class-lafu-lantern-admin.php:1371
+msgid "From the AliExpress shipping method, e.g. \"Delivery in 7–12 days\"."
+msgstr "来自 AliExpress 配送方式，例如“7–12 天送达”。"
+
+#: includes/class-lafu-lantern-admin.php:1382
+msgid "Move your products to LAFU Lantern"
+msgstr "将产品迁移到 LAFU Lantern"
+
+#: includes/class-lafu-lantern-admin.php:1383
+msgid "LAFU Lantern reads the other plugin's saved data and adds its own next to it. Nothing of the other plugin is changed or deleted, so you can go back. Start with a dry run."
+msgstr "LAFU Lantern 会读取其他插件保存的数据，并在旁边添加自己的数据。其他插件的任何内容都不会被修改或删除，因此您可以随时回退。请先进行试运行。"
+
+#: includes/class-lafu-lantern-admin.php:1385
+msgid "No products from AliNext (Ali2Woo) or AliDropship were found in this shop."
+msgstr "此店铺中未找到来自 AliNext (Ali2Woo) 或 AliDropship 的产品。"
+
+#: includes/class-lafu-lantern-admin.php:1392
+msgid "Dry run"
+msgstr "试运行"
+
+#: includes/class-lafu-lantern-admin.php:1393
+msgid "Move products"
+msgstr "迁移产品"
+
+#: includes/class-lafu-lantern-admin.php:1409
+msgid "Licence key"
+msgstr "许可证密钥"
+
+#: includes/class-lafu-lantern-admin.php:1412
+msgid "You find it in your LAFU account under Licences."
+msgstr "您可以在 LAFU 账户的“许可证”下找到它。"
+
+#: includes/class-lafu-lantern-admin.php:1412
+msgid "Open my account"
+msgstr "打开我的账户"
+
+#: includes/class-lafu-lantern-admin.php:1413
+msgid "Save key"
+msgstr "保存密钥"
+
+#: includes/class-lafu-lantern-admin.php:1413 includes/class-lafu-lantern-admin.php:1423 assets/admin.js:472 assets/admin.js:944 assets/admin.js:1333
+msgid "Cancel"
+msgstr "取消"
+
+#: includes/class-lafu-lantern-admin.php:1417
+msgid "Paste an AliExpress token"
+msgstr "粘贴 AliExpress 令牌"
+
+#: includes/class-lafu-lantern-admin.php:1419
+msgid "Only when one-click sign-in is not possible, e.g. a token from your own AliExpress app."
+msgstr "仅在无法一键登录时使用，例如来自您自己的 AliExpress 应用的令牌。"
+
+#: includes/class-lafu-lantern-admin.php:1420
+msgid "Access token"
+msgstr "访问令牌"
+
+#: includes/class-lafu-lantern-admin.php:1421
+msgid "Refresh token"
+msgstr "刷新令牌"
+
+#: includes/class-lafu-lantern-admin.php:1421
+msgid "optional"
+msgstr "可选"
+
+#: includes/class-lafu-lantern-admin.php:1422
+msgid "Valid until"
+msgstr "有效期至"
+
+#: includes/class-lafu-lantern-admin.php:1423
+msgid "Save token"
+msgstr "保存令牌"
+
+#: includes/class-lafu-lantern-admin.php:1431 includes/class-lafu-lantern-orders.php:180
+msgid "Order on AliExpress"
+msgstr "在 AliExpress 订购"
+
+#: includes/class-lafu-lantern-admin.php:1435
+msgid "Import preview"
+msgstr "导入预览"
+
+#: includes/class-lafu-lantern-admin.php:1436 assets/admin.js:1045 assets/admin.js:1170
+msgid "Loading…"
+msgstr "加载中…"
+
+#: includes/class-lafu-lantern-admin.php:1444
+msgid "No category"
+msgstr "无分类"
+
+#: includes/class-lafu-lantern-admin.php:1486
+msgid "Licence removed from this shop."
+msgstr "已从此店铺移除许可证。"
+
+#: includes/class-lafu-lantern-admin.php:1502
+msgid "LAFU Lantern answered with an unexpected sign-in address. Try again in a moment."
+msgstr "LAFU Lantern 返回了意外的登录地址。请稍后再试。"
+
+#: includes/class-lafu-lantern-admin.php:1525
+msgid "Paste the access token."
+msgstr "请粘贴访问令牌。"
+
+#: includes/class-lafu-lantern-admin.php:1534
+msgid "Token saved."
+msgstr "令牌已保存。"
+
+#: includes/class-lafu-lantern-admin.php:1544
+msgid "AliExpress disconnected."
+msgstr "AliExpress 已断开连接。"
+
+#: includes/class-lafu-lantern-admin.php:1565
+msgid "The extension is disconnected."
+msgstr "扩展已断开连接。"
+
+#: includes/class-lafu-lantern-admin.php:1613
+msgid "Pricing saved. New imports use it now; your products follow on the hourly sync. Use Apply to all products below to see the changes and apply them at once."
+msgstr "定价已保存。新导入的商品立即使用；现有商品会在每小时同步时跟进。使用下方的“应用到所有商品”查看更改并一次性应用。"
+
+#: includes/class-lafu-lantern-admin.php:1623
+msgid "Sync settings saved."
+msgstr "同步设置已保存。"
+
+#: includes/class-lafu-lantern-admin.php:1636
+msgid "Map saved. Lantern is looking for attributes again in the background."
+msgstr "映射已保存。Lantern 正在后台重新查找属性。"
+
+#: includes/class-lafu-lantern-admin.php:1638
+msgid "Map saved."
+msgstr "映射已保存。"
+
+#: includes/class-lafu-lantern-admin.php:1655
+msgid "Unknown settings section."
+msgstr "未知的设置部分。"
+
+#: includes/class-lafu-lantern-admin.php:1664
+msgid "Settings saved."
+msgstr "设置已保存。"
+
+#: includes/class-lafu-lantern-api.php:42
+msgid "Enter your LAFU Lantern licence key first."
+msgstr "请先输入您的 LAFU Lantern 许可证密钥。"
+
+#: includes/class-lafu-lantern-api.php:54
+msgid "Connect your AliExpress account first."
+msgstr "请先连接您的 AliExpress 账户。"
+
+#: includes/class-lafu-lantern-api.php:70
+msgid "LAFU Lantern could not be reached. Try again in a moment."
+msgstr "无法连接 LAFU Lantern。请稍后重试。"
+
+#: includes/class-lafu-lantern-api.php:74
+msgid "LAFU Lantern answered with something unexpected. Try again in a moment."
+msgstr "LAFU Lantern 返回了意外的响应。请稍后重试。"
+
+#: includes/class-lafu-lantern-api.php:84
+msgid "Something went wrong."
+msgstr "出错了。"
+
+#. translators: %d: number of attributes
+#: includes/class-lafu-lantern-attributes.php:519
+msgid "Attribute map applied. Attributes changed: %d."
+msgstr "已应用属性映射。已更改属性：%d。"
+
+#. translators: %d: number of products
+#: includes/class-lafu-lantern-attributes.php:688
+msgid "Attribute map applied to products already in the shop. Products changed: %d."
+msgstr "已将属性映射应用于店铺中现有的商品。已更改商品：%d。"
+
+#: includes/class-lafu-lantern-bulk.php:100
+msgid "No products found on this store page."
+msgstr "此店铺页面上没有找到商品。"
+
+#: includes/class-lafu-lantern-bulk.php:140
+msgid "That store list has expired. Send it again from the browser extension."
+msgstr "该店铺列表已过期。请从浏览器扩展重新发送。"
+
+#: includes/class-lafu-lantern-bulk.php:198
+msgid "Search for something first."
+msgstr "请先搜索。"
+
+#: includes/class-lafu-lantern-bulk.php:203
+msgid "Pick a collection first."
+msgstr "请先选择一个精选集。"
+
+#: includes/class-lafu-lantern-bulk.php:216
+msgid "No AliExpress products found in that list."
+msgstr "该列表中没有找到 AliExpress 商品。"
+
+#: includes/class-lafu-lantern-bulk.php:225
+msgid "Unknown import source."
+msgstr "未知的导入来源。"
+
+#: includes/class-lafu-lantern-bulk.php:358
+msgid "No import is running."
+msgstr "没有正在运行的导入。"
+
+#. translators: 1: imported, 2: already in the shop, 3: failed
+#: includes/class-lafu-lantern-bulk.php:568
+msgid "Import all finished: %1$d imported, %2$d already in the shop, %3$d failed."
+msgstr "全部导入完成：已导入 %1$d 个，%2$d 个已在店铺中，%3$d 个失败。"
+
+#: includes/class-lafu-lantern-carriers.php:156 includes/class-lafu-lantern-carriers.php:159
+msgid "the origin country"
+msgstr "原产国"
+
+#: includes/class-lafu-lantern-email-shipped.php:37
+msgid "Order shipped (LAFU Lantern)"
+msgstr "订单已发货 (LAFU Lantern)"
+
+#: includes/class-lafu-lantern-email-shipped.php:38
+msgid "Sent to the customer when a parcel from AliExpress gets its tracking number."
+msgstr "当来自 AliExpress 的包裹获得跟踪号时发送给顾客。"
+
+#: includes/class-lafu-lantern-email-shipped.php:56
+msgid "Your {site_title} order {order_number} is on its way"
+msgstr "您在 {site_title} 的订单 {order_number} 已发货"
+
+#: includes/class-lafu-lantern-email-shipped.php:65
+msgid "Your order is on its way"
+msgstr "您的订单已发货"
+
+#: includes/class-lafu-lantern-email-shipped.php:74
+msgid "The tracking page may need a day before it shows the first scan."
+msgstr "跟踪页面可能需要一天才会显示第一条物流记录。"
+
+#: includes/class-lafu-lantern-extension.php:110
+msgid "This connection code is only for the LAFU Lantern extension."
+msgstr "此连接代码仅适用于 LAFU Lantern 扩展。"
+
+#: includes/class-lafu-lantern-extension.php:231
+msgid "Too many wrong keys. Try again in 10 minutes."
+msgstr "错误代码过多。请 10 分钟后重试。"
+
+#: includes/class-lafu-lantern-extension.php:233
+msgid "This connection code is not valid any more. Create a new one in LAFU Lantern > Settings > Connection."
+msgstr "此连接代码已失效。请在 LAFU Lantern > 设置 > 连接 中创建新代码。"
+
+#: includes/class-lafu-lantern-importer.php:222
+msgid "Missing AliExpress product id."
+msgstr "缺少 AliExpress 产品 ID。"
+
+#: includes/class-lafu-lantern-importer.php:266
+msgid "AliExpress lists no buyable variants for this product."
+msgstr "AliExpress 上此产品没有可购买的 SKU。"
+
+#: includes/class-lafu-lantern-importer.php:351
+msgid "WooCommerce could not save the product."
+msgstr "WooCommerce 无法保存该产品。"
+
+#: includes/class-lafu-lantern-importer.php:418
+msgid "Imported from AliExpress and published."
+msgstr "已从 AliExpress 导入并发布。"
+
+#: includes/class-lafu-lantern-importer.php:418
+msgid "Imported from AliExpress as a draft."
+msgstr "已从 AliExpress 导入为草稿。"
+
+#: includes/class-lafu-lantern-license.php:119
+msgid "That does not look like a LAFU licence key. It starts with oma_lic_."
+msgstr "这看起来不像 LAFU 许可证密钥。密钥以 oma_lic_ 开头。"
+
+#: includes/class-lafu-lantern-license.php:133
+msgid "Licence saved."
+msgstr "许可证已保存。"
+
+#: includes/class-lafu-lantern-license.php:157
+msgid "This licence key was not found."
+msgstr "未找到此许可证密钥。"
+
+#: includes/class-lafu-lantern-license.php:158
+msgid "This licence is suspended."
+msgstr "此许可证已被暂停。"
+
+#: includes/class-lafu-lantern-license.php:159
+msgid "This licence has expired."
+msgstr "此许可证已过期。"
+
+#: includes/class-lafu-lantern-license.php:160
+msgid "This key is for another LAFU product."
+msgstr "此密钥适用于其他 LAFU 产品。"
+
+#: includes/class-lafu-lantern-license.php:161
+msgid "All shops of this licence are in use. Free one in your LAFU account or upgrade."
+msgstr "此许可证的店铺名额已全部用完。请在 LAFU 账户中释放一个名额或升级。"
+
+#: includes/class-lafu-lantern-license.php:162
+msgid "This licence belongs to another shop."
+msgstr "此许可证属于其他店铺。"
+
+#: includes/class-lafu-lantern-license.php:164
+msgid "The licence could not be checked."
+msgstr "无法验证许可证。"
+
+#: includes/class-lafu-lantern-orders.php:127
+msgid "AliExpress (LAFU Lantern)"
+msgstr "AliExpress (LAFU Lantern)"
+
+#: includes/class-lafu-lantern-orders.php:148
+msgid "Check your AliExpress orders"
+msgstr "检查您的 AliExpress 订单"
+
+#: includes/class-lafu-lantern-orders.php:149
+msgid "Not ordered, try again"
+msgstr "未下单，重试"
+
+#: includes/class-lafu-lantern-orders.php:155
+msgid "Customer tax ID (required in this country)"
+msgstr "顾客税号（该国家必填）"
+
+#: includes/class-lafu-lantern-orders.php:155
+msgid "Customer tax or customs ID (helps customs)"
+msgstr "顾客税号或海关编码（便于清关）"
+
+#: includes/class-lafu-lantern-orders.php:171
+msgid "This item has no AliExpress variant. Re-import the product."
+msgstr "此商品没有 AliExpress SKU。请重新导入产品。"
+
+#: includes/class-lafu-lantern-orders.php:174
+msgid "Loading shipping methods…"
+msgstr "正在加载配送方式…"
+
+#: includes/class-lafu-lantern-orders.php:181
+msgid "Places the order with your AliExpress account and the customer's address. You pay AliExpress as usual."
+msgstr "使用您的 AliExpress 账户和顾客地址下单。照常向 AliExpress 付款。"
+
+#: includes/class-lafu-lantern-orders.php:183
+msgid "You can order on AliExpress once this order is paid."
+msgstr "此订单付款后即可在 AliExpress 下单。"
+
+#: includes/class-lafu-lantern-orders.php:189
+msgid "Check status now"
+msgstr "立即检查状态"
+
+#: includes/class-lafu-lantern-orders.php:207
+msgid "Not checked yet"
+msgstr "尚未检查"
+
+#. translators: %s: AliExpress order number
+#: includes/class-lafu-lantern-orders.php:209
+msgid "AliExpress %s"
+msgstr "AliExpress %s"
+
+#. translators: %s: time left, e.g. "2 hours"
+#: includes/class-lafu-lantern-orders.php:215
+msgid "closes in %s"
+msgstr "%s 后关闭"
+
+#: includes/class-lafu-lantern-orders.php:225
+msgid "AliExpress view"
+msgstr "AliExpress 视图"
+
+#: includes/class-lafu-lantern-orders.php:250
+msgid "Waiting for your payment"
+msgstr "等待您付款"
+
+#: includes/class-lafu-lantern-orders.php:251 includes/class-lafu-lantern-orders.php:1165
+msgid "Seller is preparing"
+msgstr "卖家备货中"
+
+#: includes/class-lafu-lantern-orders.php:252
+msgid "Partly shipped"
+msgstr "部分发货"
+
+#: includes/class-lafu-lantern-orders.php:253 includes/class-lafu-lantern-orders.php:1166
+msgid "Shipped"
+msgstr "已发货"
+
+#: includes/class-lafu-lantern-orders.php:254
+msgid "Completed"
+msgstr "已完成"
+
+#: includes/class-lafu-lantern-orders.php:255 includes/class-lafu-lantern-orders.php:1168
+msgid "Closed"
+msgstr "已关闭"
+
+#: includes/class-lafu-lantern-orders.php:256
+msgid "Being cancelled"
+msgstr "取消中"
+
+#: includes/class-lafu-lantern-orders.php:257 includes/class-lafu-lantern-orders.php:1162
+msgid "Needs attention"
+msgstr "需要处理"
+
+#: includes/class-lafu-lantern-orders.php:339
+msgid "The order is not paid yet."
+msgstr "此订单尚未付款。"
+
+#: includes/class-lafu-lantern-orders.php:342 includes/class-lafu-lantern-orders.php:393
+msgid "The last attempt may have reached AliExpress. Check your AliExpress orders, then press \"Not ordered, try again\" on the order."
+msgstr "上次尝试可能已到达 AliExpress。请先检查您的 AliExpress 订单，然后在订单上点击“未下单，重试”。"
+
+#: includes/class-lafu-lantern-orders.php:346
+msgid "This order is being sent to AliExpress right now."
+msgstr "此订单正在发送到 AliExpress。"
+
+#: includes/class-lafu-lantern-orders.php:411
+msgid "An item has no AliExpress variant. Sync or re-import the product."
+msgstr "有商品没有 AliExpress SKU。请同步或重新导入该产品。"
+
+#. translators: %s: product name
+#: includes/class-lafu-lantern-orders.php:419
+msgid "%s: AliExpress is busy for this product (asked too often). This passes in a few minutes; try again then."
+msgstr "%s：AliExpress 对该商品繁忙（查询过于频繁）。几分钟后会恢复，届时请重试。"
+
+#: includes/class-lafu-lantern-orders.php:433
+msgid "AliExpress offers no shipping for an item to this address."
+msgstr "AliExpress 无法将其中某件商品配送到此地址。"
+
+#: includes/class-lafu-lantern-orders.php:450
+msgid "Every AliExpress item of this order is already ordered."
+msgstr "此订单的所有 AliExpress 商品均已下单。"
+
+#: includes/class-lafu-lantern-orders.php:475
+msgid "AliExpress did not answer in time, so the order may or may not be placed. Check your AliExpress orders before you try again."
+msgstr "AliExpress 未及时响应，订单可能已下单，也可能没有。重试前请检查您的 AliExpress 订单。"
+
+#: includes/class-lafu-lantern-orders.php:482
+msgid "AliExpress returned an order that is already linked to this order, so nothing new was placed. Try again; if it repeats, order the item on AliExpress by hand."
+msgstr "AliExpress 返回了一个已关联到此订单的订单，因此没有下新订单。请重试；如果再次出现，请在 AliExpress 上手动订购该商品。"
+
+#. translators: %s: AliExpress order numbers
+#: includes/class-lafu-lantern-orders.php:516 assets/admin.js:1350
+msgid "Ordered on AliExpress: %s. Pay it in your AliExpress account."
+msgstr "已在 AliExpress 下单：%s。请在您的 AliExpress 账户中付款。"
+
+#. translators: %s: country name
+#: includes/class-lafu-lantern-orders.php:536
+msgid "AliExpress cannot deliver this to %s right now: the variant is sold out or the seller does not ship there. Leave it out and order the rest, or find it from another seller."
+msgstr "AliExpress 目前无法配送到%s：该变体已售罄或卖家不发往那里。去掉它并订购其余商品，或换个卖家。"
+
+#: includes/class-lafu-lantern-orders.php:539
+msgid "AliExpress no longer sells this product."
+msgstr "AliExpress 已不再销售此商品。"
+
+#: includes/class-lafu-lantern-orders.php:542
+msgid "Sold out on AliExpress."
+msgstr "AliExpress 已售罄。"
+
+#: includes/class-lafu-lantern-orders.php:569
+msgid "No AliExpress variant linked. Sync or re-import the product."
+msgstr "未关联 AliExpress 变体。请同步或重新导入商品。"
+
+#: includes/class-lafu-lantern-orders.php:595
+msgid "Sold out on AliExpress. Leave it out and order the rest, or find it from another seller."
+msgstr "AliExpress 已售罄。去掉它并订购其余商品，或换个卖家。"
+
+#. translators: 1: product name, 2: shipping method code, 3: method picked now
+#: includes/class-lafu-lantern-orders.php:654
+msgid "%1$s: the usual shipping (%2$s) is no longer offered; AliExpress now offers %3$s. Check the shipping and order by hand."
+msgstr "%1$s：常用配送方式（%2$s）已不再提供，AliExpress 现在提供 %3$s。请检查配送并手动下单。"
+
+#. translators: 1: product name, 2: shipping fee now, 3: shipping fee before
+#: includes/class-lafu-lantern-orders.php:658
+msgid "%1$s: shipping now costs %2$s instead of %3$s. Check the price and order by hand."
+msgstr "%1$s：运费现为 %2$s，之前为 %3$s。请检查价格并手动下单。"
+
+#: includes/class-lafu-lantern-orders.php:681 assets/admin.js:1347 assets/admin.js:1501
+msgid "The order failed."
+msgstr "订单失败。"
+
+#. translators: %s: reason
+#: includes/class-lafu-lantern-orders.php:684
+msgid "AliExpress order failed: %s"
+msgstr "AliExpress 订单失败：%s"
+
+#: includes/class-lafu-lantern-orders.php:875
+msgid "name"
+msgstr "姓名"
+
+#: includes/class-lafu-lantern-orders.php:876
+msgid "street address"
+msgstr "街道地址"
+
+#: includes/class-lafu-lantern-orders.php:877
+msgid "city"
+msgstr "城市"
+
+#: includes/class-lafu-lantern-orders.php:878
+msgid "postcode"
+msgstr "邮编"
+
+#: includes/class-lafu-lantern-orders.php:879
+msgid "country"
+msgstr "国家"
+
+#: includes/class-lafu-lantern-orders.php:880
+msgid "phone"
+msgstr "电话"
+
+#. translators: %s: missing fields, e.g. "city, phone"
+#: includes/class-lafu-lantern-orders.php:900
+msgid "The shipping address has no %s."
+msgstr "收货地址缺少：%s。"
+
+#: includes/class-lafu-lantern-orders.php:902
+msgid "Add the phone to the order, or set a phone to use under Settings > Orders."
+msgstr "请在订单中添加电话，或在 设置 > 订单 中设置备用电话。"
+
+#: includes/class-lafu-lantern-orders.php:907
+msgid "AliExpress accepts Latin letters only. Write the shipping address of this order in Latin letters (e.g. Cyrillic or Chinese characters are not accepted)."
+msgstr "AliExpress 只接受拉丁字母。请用拉丁字母填写此订单的收货地址（例如不接受西里尔字母或中文）。"
+
+#: includes/class-lafu-lantern-orders.php:912
+msgid "AliExpress needs the customer's tax ID for this country (Brazil: CPF or CNPJ, Chile: RUT). Type it in the box above."
+msgstr "AliExpress 要求提供该国家顾客的税号（巴西：CPF 或 CNPJ，智利：RUT）。请在上方输入框中填写。"
+
+#. translators: 1: time, 2: try number, 3: number of tries
+#: includes/class-lafu-lantern-orders.php:956
+msgid "LAFU Lantern tries the AliExpress order again at %1$s (retry %2$d of %3$d). If the shipping has changed by then, it stops and tells you."
+msgstr "LAFU Lantern 将于 %1$s 重试 AliExpress 订单（第 %2$d 次，共 %3$d 次）。如果届时配送已变化，它会停止并通知你。"
+
+#. translators: 1: reason, 2: number of tries
+#: includes/class-lafu-lantern-orders.php:973
+msgid "%1$s Stopped after %2$d automatic retries; order it by hand."
+msgstr "%1$s 自动重试 %2$d 次后已停止，请手动下单。"
+
+#. translators: %s: order number
+#: includes/class-lafu-lantern-orders.php:985
+msgid "Order %s could not be sent to AliExpress"
+msgstr "订单 %s 无法发送到 AliExpress"
+
+#. translators: 1: reason, 2: link to the order
+#: includes/class-lafu-lantern-orders.php:988
+msgid "LAFU Lantern could not order this on AliExpress:\n\n%1$s\n\nOpen the order: %2$s"
+msgstr "LAFU Lantern 无法在 AliExpress 下单：\n\n%1$s\n\n打开订单：%2$s"
+
+#: includes/class-lafu-lantern-orders.php:1003
+msgid "Order on AliExpress (LAFU Lantern)"
+msgstr "在 AliExpress 下单 (LAFU Lantern)"
+
+#. translators: 1: orders sent, 2: orders that failed
+#: includes/class-lafu-lantern-orders.php:1055
+msgid "LAFU Lantern: %1$d orders sent to AliExpress, %2$d failed (see the order notes)."
+msgstr "LAFU Lantern：已向 AliExpress 发送 %1$d 个订单，%2$d 个失败（请查看订单备注）。"
+
+#: includes/class-lafu-lantern-orders.php:1161
+msgid "To order"
+msgstr "待下单"
+
+#: includes/class-lafu-lantern-orders.php:1163
+msgid "Waiting for customer payment"
+msgstr "等待顾客付款"
+
+#: includes/class-lafu-lantern-orders.php:1167 includes/class-lafu-lantern-tracking.php:499
+msgid "Delivered"
+msgstr "已送达"
+
+#: includes/class-lafu-lantern-product-tab.php:77
+msgid "never"
+msgstr "从未"
+
+#. translators: %s: time, e.g. "2 hours"
+#: includes/class-lafu-lantern-product-tab.php:80
+msgid "%s ago"
+msgstr "%s前"
+
+#: includes/class-lafu-lantern-product-tab.php:94 includes/class-lafu-lantern-rest.php:521
+msgid "This product is not linked to AliExpress."
+msgstr "此商品未关联到 AliExpress。"
+
+#: includes/class-lafu-lantern-product-tab.php:95
+msgid "Link to an AliExpress product"
+msgstr "关联到 AliExpress 商品"
+
+#: includes/class-lafu-lantern-product-tab.php:95
+msgid "Link it"
+msgstr "关联"
+
+#: includes/class-lafu-lantern-product-tab.php:123
+msgid "AliExpress product"
+msgstr "AliExpress 商品"
+
+#: includes/class-lafu-lantern-product-tab.php:126
+msgid "Seller"
+msgstr "卖家"
+
+#: includes/class-lafu-lantern-product-tab.php:128
+msgid "Last sync"
+msgstr "上次同步"
+
+#: includes/class-lafu-lantern-product-tab.php:130
+msgid "Moved from"
+msgstr "迁移自"
+
+#: includes/class-lafu-lantern-product-tab.php:133 assets/admin.js:1091
+msgid "Sync now"
+msgstr "立即同步"
+
+#: includes/class-lafu-lantern-product-tab.php:137
+msgid "This product"
+msgstr "此商品"
+
+#: includes/class-lafu-lantern-product-tab.php:138
+msgid "Sync with AliExpress"
+msgstr "与 AliExpress 同步"
+
+#: includes/class-lafu-lantern-product-tab.php:138
+msgid "Off: Lantern leaves this product alone."
+msgstr "关闭：Lantern 不会改动此商品。"
+
+#: includes/class-lafu-lantern-product-tab.php:139
+msgid "Keep my prices"
+msgstr "保留我的价格"
+
+#: includes/class-lafu-lantern-product-tab.php:139
+msgid "Prices never change from sync. Single variants can be locked below."
+msgstr "同步从不改动价格。可在下方锁定单个变体。"
+
+#: includes/class-lafu-lantern-product-tab.php:140
+msgid "Keep my stock"
+msgstr "保留我的库存"
+
+#: includes/class-lafu-lantern-product-tab.php:140
+msgid "Stock never changes from sync, e.g. while you sell your own units."
+msgstr "同步从不改动库存，例如你在卖自己的存货时。"
+
+#: includes/class-lafu-lantern-product-tab.php:143
+msgid "Stock sync is off in the settings."
+msgstr "设置中已关闭库存同步。"
+
+#: includes/class-lafu-lantern-product-tab.php:146
+msgid "Price sync is off in the settings."
+msgstr "设置中已关闭价格同步。"
+
+#: includes/class-lafu-lantern-product-tab.php:154
+msgid "Shipping from AliExpress"
+msgstr "AliExpress 发货"
+
+#. translators: 1: fewest days, 2: most days
+#. translators: 1: fewest delivery days, 2: most delivery days
+#: includes/class-lafu-lantern-product-tab.php:157 assets/admin.js:401 assets/admin.js:405 assets/admin.js:1292 assets/admin.js:1455 assets/product.js:132
+msgid "%1$d–%2$d days"
+msgstr "%1$d–%2$d 天"
+
+#: includes/class-lafu-lantern-product-tab.php:160
+msgid "The rule from your order settings picks it."
+msgstr "由订单设置中的规则选择。"
+
+#: includes/class-lafu-lantern-product-tab.php:162
+msgid "See shipping options"
+msgstr "查看配送选项"
+
+#: includes/class-lafu-lantern-product-tab.php:166
+msgid "Variants"
+msgstr "变体"
+
+#: includes/class-lafu-lantern-product-tab.php:166
+msgid "Price and stock"
+msgstr "价格和库存"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Variant"
+msgstr "SKU"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335 assets/admin.js:374
+msgid "Your price"
+msgstr "您的售价"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Cost"
+msgstr "成本"
+
+#: includes/class-lafu-lantern-product-tab.php:168
+msgid "Margin"
+msgstr "利润率"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Stock"
+msgstr "库存"
+
+#: includes/class-lafu-lantern-product-tab.php:168 includes/class-lafu-lantern-product-tab.php:193 assets/admin.js:1086
+msgid "Lock price"
+msgstr "锁定价格"
+
+#: includes/class-lafu-lantern-product-tab.php:179 assets/admin.js:353
+msgid "Standard"
+msgstr "标准"
+
+#. translators: %s: AliExpress variant id
+#: includes/class-lafu-lantern-product-tab.php:182
+msgid "AliExpress variant %s"
+msgstr "AliExpress 变体 %s"
+
+#. translators: %s: AliExpress variant id
+#: includes/class-lafu-lantern-product-tab.php:182
+msgid "No AliExpress variant yet, matched on the next sync"
+msgstr "尚无 AliExpress 变体，将在下次同步时匹配"
+
+#. translators: 1: price now, 2: new price
+#: includes/class-lafu-lantern-product-tab.php:185
+msgid "Price held: would change %1$s → %2$s. Sync now takes the new price."
+msgstr "价格已保留：变化为 %1$s → %2$s。“立即同步”会采用新价格。"
+
+#. translators: 1: old cost, 2: new cost
+#: includes/class-lafu-lantern-product-tab.php:188
+msgid "Price held: AliExpress cost %1$s → %2$s. Sync now takes the new price."
+msgstr "价格已保留：AliExpress 成本 %1$s → %2$s。“立即同步”会采用新价格。"
+
+#: includes/class-lafu-lantern-product-tab.php:196
+msgid "Cost is what AliExpress charges you: the price at the last sync with shipping, VAT and duty as set in Pricing. Margin is what is left of your price after your own VAT and that cost."
+msgstr "成本是 AliExpress 向你收取的金额：按定价中的设置，包含运费、增值税和关税的上次同步价格。利润是你的售价扣除你自己的增值税和该成本后剩下的部分。"
+
+#: includes/class-lafu-lantern-product-tab.php:200 includes/class-lafu-lantern-product-tab.php:202
+msgid "Change supplier"
+msgstr "更换供应商"
+
+#: includes/class-lafu-lantern-product-tab.php:201
+msgid "Seller gone or too expensive? Link this product to another AliExpress product. Title, description, images, reviews and sales stay. Every variant must match, or nothing changes. Open orders get a note and order from the new seller."
+msgstr "卖家没了或太贵？将此商品关联到另一个 AliExpress 商品。标题、描述、图片、评价和销量保持不变。每个变体都必须匹配，否则不做任何改动。未完成的订单会添加备注，并向新卖家下单。"
+
+#: includes/class-lafu-lantern-product-tab.php:202
+msgid "New AliExpress product link"
+msgstr "新 AliExpress 商品链接"
+
+#: includes/class-lafu-lantern-product-tab.php:287
+msgid "Paste an AliExpress product link."
+msgstr "粘贴 AliExpress 商品链接。"
+
+#. translators: %d: product id
+#: includes/class-lafu-lantern-product-tab.php:292
+msgid "That AliExpress product is already linked to product #%d."
+msgstr "该 AliExpress 商品已关联到商品 #%d。"
+
+#. translators: %s: variant names
+#: includes/class-lafu-lantern-product-tab.php:320
+msgid "Nothing was changed: the new product has no match for %s. Pick a product that has every variant."
+msgstr "未做任何改动：新商品没有与 %s 匹配的项。请选择包含所有变体的商品。"
+
+#. translators: 1: old seller, 2: new seller
+#: includes/class-lafu-lantern-product-tab.php:343
+msgid "Supplier changed from %1$s to %2$s."
+msgstr "供应商已从 %1$s 更换为 %2$s。"
+
+#. translators: 1: seller, 2: number of variants
+#: includes/class-lafu-lantern-product-tab.php:348
+msgid "Now sold from %1$s: %2$d variant matched. Reloading…"
+msgid_plural "Now sold from %1$s: all %2$d variants matched. Reloading…"
+msgstr[0] "现由 %1$s 销售：%2$d 个变体已匹配。正在重新加载…"
+
+#. translators: 1: item, 2: seller, 3: AliExpress product id
+#: includes/class-lafu-lantern-product-tab.php:410
+msgid "Lantern: supplier changed for \"%1$s\" to %2$s (AliExpress %3$s). It will be ordered from the new supplier."
+msgstr "Lantern：“%1$s”的供应商已更换为 %2$s（AliExpress %3$s）。将向新供应商下单。"
+
+#. translators: 1: prices changed, 2: prices held
+#: includes/class-lafu-lantern-reprice.php:333
+msgid "Pricing applied to all products: %1$d prices changed, %2$d held for your review."
+msgstr "定价已应用到所有商品：%1$d 个价格已更改，%2$d 个已保留待你审核。"
+
+#: includes/class-lafu-lantern-rest.php:242
+msgid "Paste an AliExpress product link or number."
+msgstr "请粘贴 AliExpress 产品链接或编号。"
+
+#. translators: %s: country name
+#: includes/class-lafu-lantern-rest.php:324
+msgid "This seller does not deliver to %s. Customers there could not get it."
+msgstr "该卖家不配送到%s。那里的顾客无法收到商品。"
+
+#: includes/class-lafu-lantern-rest.php:471
+msgid "Product not found."
+msgstr "未找到产品。"
+
+#: includes/class-lafu-lantern-rest.php:708
+msgid "You cannot edit this product."
+msgstr "你无法编辑此商品。"
+
+#: includes/class-lafu-lantern-rest.php:722 includes/class-lafu-lantern-rest.php:745 includes/class-lafu-lantern-rest.php:766 includes/class-lafu-lantern-rest.php:846 includes/class-lafu-lantern-rest.php:863
+msgid "Order not found."
+msgstr "未找到订单。"
+
+#: includes/class-lafu-lantern-rest.php:849
+msgid "Checked on AliExpress: not ordered. The order can be sent again."
+msgstr "已在 AliExpress 核实：未下单。可以重新发送该订单。"
+
+#: includes/class-lafu-lantern-rest.php:875
+msgid "Daily limit reached. Try again tomorrow."
+msgstr "已达到每日上限。请明天再试。"
+
+#: includes/class-lafu-lantern-rest.php:875
+msgid "Status updated."
+msgstr "状态已更新。"
+
+#: includes/class-lafu-lantern-rest.php:899 includes/class-lafu-lantern-rest.php:913 includes/class-lafu-lantern-rest.php:928
+msgid "Unknown plugin."
+msgstr "未知插件。"
+
+#: includes/class-lafu-lantern-rest.php:940
+msgid "You can now deactivate the old plugin on the Plugins screen. Its data is kept, so you can go back."
+msgstr "现在可以在“插件”页面停用旧插件。其数据会保留，因此你可以随时切回。"
+
+#. translators: %d: days
+#: includes/class-lafu-lantern-storefront.php:60
+msgid "Delivery in about %d day"
+msgid_plural "Delivery in about %d days"
+msgstr[0] "约 %d 天送达"
+
+#. translators: 1: fewest days, 2: most days
+#: includes/class-lafu-lantern-storefront.php:63
+msgid "Delivery in %1$d–%2$d days"
+msgstr "%1$d–%2$d 天送达"
+
+#: includes/class-lafu-lantern-sync.php:245
+msgid "Sync failed."
+msgstr "同步失败。"
+
+#: includes/class-lafu-lantern-sync.php:295
+msgid "no longer on AliExpress, out of stock"
+msgstr "已从 AliExpress 下架，缺货"
+
+#. translators: 1: item, 2: price now, 3: new price
+#: includes/class-lafu-lantern-sync.php:304
+msgid "%1$s: price would change %2$s → %3$s, more than your limit, so it was kept. Press Sync now on the product, or Apply to all products in Pricing, to take it."
+msgstr "%1$s：价格将变为 %2$s → %3$s，超出你的上限，因此保留了原价。在商品上点“立即同步”，或在定价中点“应用到所有商品”，即可采用。"
+
+#. translators: 1: item, 2: old price, 3: new price
+#: includes/class-lafu-lantern-sync.php:328
+msgid "%1$s: price %2$s → %3$s"
+msgstr "%1$s：价格 %2$s → %3$s"
+
+#. translators: 1: item, 2: new stock
+#: includes/class-lafu-lantern-sync.php:332
+msgid "%1$s: stock %2$d"
+msgstr "%1$s：库存 %2$d"
+
+#: includes/class-lafu-lantern-sync.php:451
+msgid "AliExpress no longer sells this product. It is out of stock."
+msgstr "AliExpress 已不再销售此产品。已设为缺货。"
+
+#. translators: 1: AliExpress order number, 2: tracking numbers
+#: includes/class-lafu-lantern-tracking.php:328
+msgid "AliExpress order %1$s shipped. Tracking: %2$s"
+msgstr "AliExpress 订单 %1$s 已发货。跟踪号：%2$s"
+
+#: includes/class-lafu-lantern-tracking.php:467
+msgid "Every AliExpress parcel is delivered."
+msgstr "所有 AliExpress 包裹均已送达。"
+
+#: includes/class-lafu-lantern-tracking.php:467
+msgid "Every AliExpress parcel is on its way."
+msgstr "所有 AliExpress 包裹均已发出。"
+
+#: includes/class-lafu-lantern-tracking.php:496
+msgid "Being prepared"
+msgstr "备货中"
+
+#: includes/class-lafu-lantern-tracking.php:497
+msgid "On its way"
+msgstr "运输中"
+
+#: includes/class-lafu-lantern-tracking.php:498
+msgid "Ready for pick-up"
+msgstr "待取件"
+
+#: includes/class-lafu-lantern-tracking.php:542
+msgid "Your parcel"
+msgid_plural "Your parcels"
+msgstr[0] "您的包裹"
+
+#. translators: %s: date
+#: includes/class-lafu-lantern-tracking.php:552
+msgid "Estimated delivery %s"
+msgstr "预计送达 %s"
+
+#: includes/class-lafu-lantern-tracking.php:557 includes/class-lafu-lantern-tracking.php:614 includes/class-lafu-lantern-tracking.php:623
+msgid "Tracking number"
+msgid_plural "Tracking numbers"
+msgstr[0] "跟踪号"
+
+#: includes/class-lafu-lantern-tracking.php:560
+msgid "Carrier"
+msgstr "承运商"
+
+#: includes/class-lafu-lantern-tracking.php:573
+msgid "All tracking events"
+msgstr "所有物流动态"
+
+#: includes/class-lafu-lantern-tracking.php:679
+msgid "The form expired. Try again."
+msgstr "表单已过期。请重试。"
+
+#: includes/class-lafu-lantern-tracking.php:681
+msgid "Too many tries. Wait a minute and try again."
+msgstr "尝试次数过多。请等待一分钟后重试。"
+
+#: includes/class-lafu-lantern-tracking.php:686
+msgid "No order matches that number and email."
+msgstr "没有与该订单号和邮箱匹配的订单。"
+
+#: includes/class-lafu-lantern-tracking.php:694
+msgid "Order number"
+msgstr "订单号"
+
+#: includes/class-lafu-lantern-tracking.php:695
+msgid "Email used for the order"
+msgstr "下单时使用的邮箱"
+
+#: includes/class-lafu-lantern-tracking.php:696
+msgid "Track my order"
+msgstr "跟踪我的订单"
+
+#. translators: %s: order status
+#: includes/class-lafu-lantern-tracking.php:706
+msgid "Your order is %s. The tracking number shows here as soon as the parcel is sent."
+msgstr "您的订单状态为“%s”。包裹发出后，跟踪号会立即显示在这里。"
+
+#: includes/class-lafu-lantern-updater.php:220
+msgid "Dropshipping for AliExpress: search, import, price and stock sync, orders."
+msgstr "AliExpress 一件代发：搜索、导入、价格和库存同步、订单。"
+
+#: includes/class-lafu-lantern-updater.php:221
+msgid "No changes listed."
+msgstr "没有列出更改。"
+
+#: includes/class-lafu-lantern-updater.php:224
+msgid "Automatic updates come with a valid LAFU Lantern licence. Add or renew your licence key under Lantern → Connection, or download the new version from your LAFU account."
+msgstr "拥有有效的 LAFU Lantern 许可证即可自动更新。请在 Lantern → 连接 中添加或续订许可证密钥，或从您的 LAFU 账户下载新版本。"
+
+#: includes/class-lafu-lantern-updater.php:255
+msgid "This site has no valid LAFU Lantern licence, so the update cannot be installed automatically. Download it from your LAFU account."
+msgstr "此站点没有有效的 LAFU Lantern 许可证，因此无法自动安装更新。请从您的 LAFU 账户下载。"
+
+#: includes/class-lafu-lantern-updater.php:258
+msgid "The update could not be checked, so it was not installed. Try again later."
+msgstr "无法检查更新，因此未安装。请稍后重试。"
+
+#: includes/class-lafu-lantern-updater.php:267
+msgid "The downloaded update did not match its checksum and was not installed."
+msgstr "下载的更新与校验和不匹配，未安装。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:33
+msgid "AliDropship"
+msgstr "AliDropship"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:141
+msgid "Price rules are not moved from AliDropship. Set them in Pricing."
+msgstr "价格规则不会从 AliDropship 迁移。请在“定价”中设置。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:142
+msgid "Variant ids are filled in by the first sync. Order history stays in AliDropship."
+msgstr "SKU ID 会在首次同步时填写。订单历史保留在 AliDropship 中。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:41
+msgid "AliNext (Ali2Woo)"
+msgstr "AliNext (Ali2Woo)"
+
+#. translators: %d: number of rules
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:110
+msgid "%d price rule moves to LAFU Lantern pricing."
+msgid_plural "%d price rules move to LAFU Lantern pricing."
+msgstr[0] "%d 条价格规则将迁移到 LAFU Lantern 定价。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:112
+msgid "Your AliExpress connection moves over (no new sign-in needed)."
+msgstr "您的 AliExpress 连接会一并迁移（无需重新登录）。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:112
+msgid "No AliExpress connection found in AliNext. Connect AliExpress in LAFU Lantern after the migration."
+msgstr "在 AliNext 中未找到 AliExpress 连接。迁移后请在 LAFU Lantern 中连接 AliExpress。"
+
+#. translators: %d: variations
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:117
+msgid "%d variation has no AliExpress variant id. It keeps its price but cannot be ordered until the product is re-imported."
+msgid_plural "%d variations have no AliExpress variant id. They keep their prices but cannot be ordered until the products are re-imported."
+msgstr[0] "%d 个变体没有 AliExpress SKU ID。它们会保留价格，但在重新导入产品之前无法下单。"
+
+#. translators: %d: products
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:121
+msgid "%d product had syncing turned off in AliNext and stays off."
+msgid_plural "%d products had syncing turned off in AliNext and stay off."
+msgstr[0] "%d 个产品在 AliNext 中已关闭同步，迁移后仍保持关闭。"
+
+#. translators: %d: order items
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:277
+msgid "%d ordered item keeps its AliExpress order number."
+msgid_plural "%d ordered items keep their AliExpress order numbers."
+msgstr[0] "%d 个已下单商品保留其 AliExpress 订单号。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:282
+msgid "Price rules moved. Prices stay as they were; turn on the EU duty and rounding in Pricing when you are ready."
+msgstr "价格规则已迁移。价格保持不变；准备好后，请在“定价”中开启欧盟关税和取整。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:287
+msgid "AliExpress connection moved."
+msgstr "AliExpress 连接已迁移。"
+
+#. translators: %s: customer first name
+#: templates/emails/lafu-lantern-shipped.php:22 templates/emails/plain/lafu-lantern-shipped.php:22
+msgid "Hi %s,"
+msgstr "%s，您好："
+
+#. translators: %s: order number
+#: templates/emails/lafu-lantern-shipped.php:26 templates/emails/plain/lafu-lantern-shipped.php:28
+msgid "More of your order %s is on its way. Here is every parcel so far:"
+msgstr "您的订单 %s 又有包裹在路上了。目前所有包裹："
+
+#. translators: %s: order number
+#: templates/emails/lafu-lantern-shipped.php:30 templates/emails/plain/lafu-lantern-shipped.php:28
+msgid "Good news: a parcel of your order %s is on its way."
+msgid_plural "Good news: parcels of your order %s are on their way."
+msgstr[0] "好消息：您的订单 %s 的包裹已发出，正在路上。"
+
+#: assets/admin.js:28 assets/admin.js:1904
+msgid "The request failed. Check your connection and try again."
+msgstr "请求失败。请检查网络连接后重试。"
+
+#: assets/admin.js:117
+msgid "Copied."
+msgstr "已复制。"
+
+#. translators: %s: product title
+#: assets/admin.js:132
+msgid "Select %s"
+msgstr "选择 %s"
+
+#: assets/admin.js:142
+msgid "In your shop"
+msgstr "已在您的店铺中"
+
+#. translators: %s: AliExpress price
+#: assets/admin.js:153
+msgid "Cost %s"
+msgstr "成本 %s"
+
+#. translators: %s: number of orders
+#: assets/admin.js:158 assets/admin.js:254
+msgid "%s sold"
+msgstr "已售 %s"
+
+#: assets/admin.js:165
+msgid "All products of this store"
+msgstr "此店铺的所有商品"
+
+#: assets/admin.js:175
+msgid "Preview & import"
+msgstr "预览并导入"
+
+#: assets/admin.js:201
+msgid "Loading from AliExpress…"
+msgstr "正在从 AliExpress 加载…"
+
+#: assets/admin.js:205 assets/admin.js:1263
+msgid "AliExpress did not answer."
+msgstr "AliExpress 未响应。"
+
+#: assets/admin.js:221
+msgid "Images to import"
+msgstr "要导入的图片"
+
+#: assets/admin.js:228
+msgid "Main image"
+msgstr "主图"
+
+#: assets/admin.js:228
+msgid "Use as main image"
+msgstr "设为主图"
+
+#: assets/admin.js:237
+msgid "Remove image"
+msgstr "移除图片"
+
+#. translators: %s: store name
+#: assets/admin.js:261
+msgid "All products of %s"
+msgstr "%s 的所有商品"
+
+#: assets/admin.js:273
+msgid "Open on AliExpress"
+msgstr "在 AliExpress 上打开"
+
+#: assets/admin.js:282 assets/product.js:117
+msgid "AliExpress has no shipping to your country for this product."
+msgstr "AliExpress 无法将此产品配送到您所在的国家。"
+
+#: assets/admin.js:285
+msgid "This product is already in your shop."
+msgstr "此产品已在您的店铺中。"
+
+#: assets/admin.js:286
+msgid "Open it"
+msgstr "打开"
+
+#: assets/admin.js:290
+msgid "Title in your shop"
+msgstr "店铺中的标题"
+
+#: assets/admin.js:305
+msgid "Import as"
+msgstr "导入为"
+
+#: assets/admin.js:306 assets/admin.js:1060
+msgid "Draft"
+msgstr "草稿"
+
+#: assets/admin.js:306 assets/admin.js:1060
+msgid "Published"
+msgstr "已发布"
+
+#. translators: %d: number of variants
+#: assets/admin.js:327 assets/admin.js:1069
+msgid "%d variant"
+msgid_plural "%d variants"
+msgstr[0] "%d 个 SKU"
+
+#: assets/admin.js:330
+msgid "Select all variants"
+msgstr "选择所有 SKU"
+
+#: assets/admin.js:344
+msgid "Import this variant"
+msgstr "导入此 SKU"
+
+#: assets/admin.js:358
+msgid "Variant name in your shop"
+msgstr "店铺中的变体名称"
+
+#. translators: %s: country code
+#: assets/admin.js:368
+msgid "from %s, not for your shop"
+msgstr "从%s发货，不适用于你的店铺"
+
+#. translators: %s: country code
+#: assets/admin.js:368
+msgid "from %s"
+msgstr "从 %s 发货"
+
+#: assets/admin.js:371
+msgid "Out"
+msgstr "缺货"
+
+#: assets/admin.js:396
+msgid "Cost includes the cheapest shipping and customs duty when those are on in Pricing. A price you type here is locked: sync never changes it."
+msgstr "成本包含最便宜的运费，以及在“定价”中开启时的关税。在此输入的价格会被锁定：同步不会更改它。"
+
+#. translators: %s: cheapest shipping option
+#: assets/admin.js:402
+msgid "Shipping: %s"
+msgstr "配送：%s"
+
+#: assets/admin.js:402 assets/admin.js:406 assets/admin.js:1293 assets/admin.js:1455 assets/product.js:131
+msgid "free"
+msgstr "包邮"
+
+#: assets/admin.js:406 assets/admin.js:1293 assets/product.js:133
+msgid "tracked"
+msgstr "可跟踪"
+
+#: assets/admin.js:406 assets/admin.js:1293 assets/admin.js:1455 assets/product.js:133
+msgid "no tracking"
+msgstr "无跟踪"
+
+#. translators: %d: number of rows
+#: assets/admin.js:419
+msgid "Specifications (%d)"
+msgstr "规格（%d）"
+
+#: assets/admin.js:425
+msgid "Name"
+msgstr "名称"
+
+#: assets/admin.js:435
+msgid "Remove row"
+msgstr "删除此行"
+
+#: assets/admin.js:463
+msgid "Import and publish"
+msgstr "导入并发布"
+
+#: assets/admin.js:463
+msgid "Import as draft"
+msgstr "导入为草稿"
+
+#: assets/admin.js:481
+msgid "Pick at least one variant."
+msgstr "请至少选择一个 SKU。"
+
+#: assets/admin.js:486
+msgid "Yes, publish now"
+msgstr "是的，立即发布"
+
+#: assets/admin.js:487
+msgid "This seller does not deliver to your customers. Publish anyway?"
+msgstr "该卖家不配送给你的顾客。仍要发布吗？"
+
+#: assets/admin.js:487
+msgid "It goes live in your shop right away. Click again to confirm."
+msgstr "商品会立即在你的店铺上线。再次点击以确认。"
+
+#: assets/admin.js:491
+msgid "Importing… images take a moment."
+msgstr "正在导入…图片需要一点时间。"
+
+#: assets/admin.js:511
+msgid "Import failed."
+msgstr "导入失败。"
+
+#: assets/admin.js:514
+msgid "Imported and published."
+msgstr "已导入并发布。"
+
+#: assets/admin.js:514
+msgid "Imported as a draft."
+msgstr "已导入为草稿。"
+
+#: assets/admin.js:515
+msgid "Edit in WooCommerce"
+msgstr "在 WooCommerce 中编辑"
+
+#. translators: %d: selected products
+#: assets/admin.js:548
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "已选择 %d 个"
+
+#: assets/admin.js:555
+msgid "Search failed."
+msgstr "搜索失败。"
+
+#: assets/admin.js:565
+msgid "AliExpress found no products. Try other words."
+msgstr "AliExpress 未找到产品。请尝试其他关键词。"
+
+#. translators: 1: products found, 2: page
+#: assets/admin.js:568
+msgid "%1$s products · page %2$d"
+msgstr "%1$s 个产品 · 第 %2$d 页"
+
+#: assets/admin.js:583 assets/admin.js:1110
+msgid "Previous"
+msgstr "上一页"
+
+#: assets/admin.js:590 assets/admin.js:1118
+msgid "Next page"
+msgstr "下一页"
+
+#: assets/admin.js:604
+msgid "Searching AliExpress…"
+msgstr "正在搜索 AliExpress…"
+
+#: assets/admin.js:613
+msgid "Loading collection…"
+msgstr "正在加载精选集…"
+
+#. translators: %s: category name
+#: assets/admin.js:676
+msgid "All %s"
+msgstr "所有%s"
+
+#. translators: 1: imported, 2: failed
+#: assets/admin.js:727
+msgid "Imported %1$d products. %2$d failed."
+msgstr "已导入 %1$d 个产品。%2$d 个失败。"
+
+#. translators: %d: products left
+#: assets/admin.js:738
+msgid "Importing… %d left"
+msgstr "正在导入… 剩余 %d 个"
+
+#. translators: %s: store id
+#: assets/admin.js:799
+msgid "Store %s"
+msgstr "店铺 %s"
+
+#. translators: %s: store id
+#: assets/admin.js:802
+msgid "ID %s"
+msgstr "ID %s"
+
+#. translators: %d: products
+#: assets/admin.js:805
+msgid "%d product in your shop"
+msgid_plural "%d products in your shop"
+msgstr[0] "你的店铺中有 %d 个商品"
+
+#: assets/admin.js:811
+msgid "Open the store on AliExpress"
+msgstr "在 AliExpress 上打开店铺"
+
+#: assets/admin.js:813
+msgid "Not one of your stores yet: paste its link or ID to open it."
+msgstr "尚不是你的店铺：粘贴其链接或 ID 即可打开。"
+
+#: assets/admin.js:823
+msgid "Collecting products…"
+msgstr "正在收集商品…"
+
+#: assets/admin.js:824
+msgid "Importing…"
+msgstr "正在导入…"
+
+#: assets/admin.js:825
+msgid "Paused"
+msgstr "已暂停"
+
+#: assets/admin.js:826
+msgid "Waiting for tomorrow: your plan's calls for today are used. It continues by itself."
+msgstr "等待明天：你套餐今天的调用次数已用完。将自动继续。"
+
+#: assets/admin.js:828
+msgid "Cancelled"
+msgstr "已取消"
+
+#. translators: %d: seconds
+#: assets/admin.js:832
+msgid "AliExpress is busy, trying again in %d s."
+msgstr "AliExpress 繁忙，%d 秒后重试。"
+
+#. translators: %s: search words, collection or store
+#: assets/admin.js:845 assets/admin.js:921
+msgid "Import all: %s"
+msgstr "全部导入：%s"
+
+#: assets/admin.js:850
+msgid "Progress"
+msgstr "进度"
+
+#. translators: 1: imported, 2: already in the shop, 3: failed, 4: left
+#: assets/admin.js:852
+msgid "%1$d imported · %2$d already in your shop · %3$d failed · %4$d left"
+msgstr "已导入 %1$d · %2$d 已在你的店铺中 · %3$d 失败 · 剩余 %4$d"
+
+#. translators: %d: waiting imports
+#: assets/admin.js:857
+msgid "%d more import waits its turn."
+msgid_plural "%d more imports wait their turn."
+msgstr[0] "还有 %d 个导入在排队等候。"
+
+#: assets/admin.js:863
+msgid "Stop this import? Products already imported stay."
+msgstr "停止此次导入？已导入的商品会保留。"
+
+#: assets/admin.js:876
+msgid "Pause"
+msgstr "暂停"
+
+#: assets/admin.js:879
+msgid "Resume"
+msgstr "继续"
+
+#: assets/admin.js:890
+msgid "See the products"
+msgstr "查看商品"
+
+#: assets/admin.js:913
+msgid "Counting products and API calls…"
+msgstr "正在统计商品和 API 调用…"
+
+#: assets/admin.js:918
+msgid "Could not check the import."
+msgstr "无法检查导入。"
+
+#. translators: %d: products
+#: assets/admin.js:923
+msgid "%d product found"
+msgid_plural "%d products found"
+msgstr[0] "找到 %d 个商品"
+
+#. translators: %d: products
+#: assets/admin.js:924
+msgid "%d already in your shop (skipped)"
+msgid_plural "%d already in your shop (skipped)"
+msgstr[0] "%d 个已在你的店铺中（已跳过）"
+
+#. translators: 1: API calls, 2: minutes
+#: assets/admin.js:925
+msgid "About %1$d API calls, about %2$d minutes"
+msgstr "约 %1$d 次 API 调用，约 %2$d 分钟"
+
+#. translators: 1: calls left today, 2: days
+#: assets/admin.js:927
+msgid "%1$d calls left today: it pauses when they run out and continues the next day (about %2$d days)."
+msgstr "今天剩余 %1$d 次调用：用完后暂停，第二天继续（约 %2$d 天）。"
+
+#. translators: %d: calls left today
+#: assets/admin.js:927
+msgid "%d calls left today: enough."
+msgstr "今天剩余 %d 次调用：足够。"
+
+#. translators: %d: products
+#: assets/admin.js:931
+msgid "Import %d product as a draft"
+msgid_plural "Import %d products as drafts"
+msgstr[0] "将 %d 个商品导入为草稿"
+
+#: assets/admin.js:952
+msgid "It runs in the background, a product every few seconds, so AliExpress never blocks you. You can close this page."
+msgstr "在后台运行，每隔几秒导入一个商品，以免被 AliExpress 封锁。你可以关闭此页面。"
+
+#: assets/admin.js:973
+msgid "Paste the store's product links first, or use \"Import this store\" in the browser extension."
+msgstr "请先粘贴店铺的商品链接，或使用浏览器扩展中的“导入整个店铺”。"
+
+#: assets/admin.js:976
+msgid "pasted products"
+msgstr "粘贴的商品"
+
+#: assets/admin.js:1042
+msgid "In stock"
+msgstr "有货"
+
+#: assets/admin.js:1042
+msgid "On backorder"
+msgstr "延期交货"
+
+#. translators: %s: number of products
+#: assets/admin.js:1053
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s 个产品"
+
+#: assets/admin.js:1053
+msgid "No products here yet."
+msgstr "这里还没有产品。"
+
+#. translators: %s: date
+#: assets/admin.js:1070
+msgid "synced %s"
+msgstr "同步于 %s"
+
+#: assets/admin.js:1082
+msgid "A locked price stays as you set it; stock still follows AliExpress."
+msgstr "锁定的价格保持您设置的值，库存仍跟随 AliExpress。"
+
+#: assets/admin.js:1094 assets/admin.js:1152
+msgid "Syncing…"
+msgstr "正在同步…"
+
+#: assets/admin.js:1097
+msgid "Updated"
+msgstr "已更新"
+
+#: assets/admin.js:1097
+msgid "No changes"
+msgstr "无变化"
+
+#: assets/admin.js:1097
+msgid "Gone from AliExpress"
+msgstr "已从 AliExpress 下架"
+
+#: assets/admin.js:1097
+msgid "Daily limit reached"
+msgstr "已达到每日上限"
+
+#: assets/admin.js:1097
+msgid "Failed"
+msgstr "失败"
+
+#. translators: 1: products checked, 2: products changed
+#: assets/admin.js:1155
+msgid "%1$d checked, %2$d changed"
+msgstr "已检查 %1$d 个，%2$d 个有变化"
+
+#: assets/admin.js:1188
+msgid "Nothing here right now."
+msgstr "目前这里没有内容。"
+
+#: assets/admin.js:1217
+msgid "Order now"
+msgstr "立即下单"
+
+#: assets/admin.js:1226
+msgid "Check status"
+msgstr "检查状态"
+
+#. translators: %s: order number
+#: assets/admin.js:1256
+msgid "Order #%s on AliExpress"
+msgstr "AliExpress 订单 #%s"
+
+#: assets/admin.js:1259
+msgid "Checking stock and shipping on AliExpress…"
+msgstr "正在检查 AliExpress 库存和配送…"
+
+#: assets/admin.js:1268
+msgid "Ships to"
+msgstr "配送至"
+
+#. translators: %d: units in stock
+#: assets/admin.js:1286
+msgid "%d in stock"
+msgstr "库存 %d"
+
+#. translators: %d: number of items
+#: assets/admin.js:1320
+msgid "Order %d item on AliExpress"
+msgid_plural "Order %d items on AliExpress"
+msgstr[0] "在 AliExpress 订购 %d 件商品"
+
+#: assets/admin.js:1330
+msgid "Items left out stay in To order, so you can order them later or refund them."
+msgstr "未选的商品留在“待订购”中，你可以稍后订购或退款。"
+
+#: assets/admin.js:1343 assets/admin.js:1479
+msgid "Ordering on AliExpress…"
+msgstr "正在 AliExpress 下单…"
+
+#. translators: %d: number of the AliExpress order
+#: assets/admin.js:1352 assets/admin.js:1487
+msgid "Pay order %d on AliExpress"
+msgstr "在 AliExpress 支付订单 %d"
+
+#: assets/admin.js:1357
+msgid "ordered on AliExpress."
+msgstr "已在 AliExpress 下单。"
+
+#: assets/admin.js:1381
+msgid "Checking…"
+msgstr "正在检查…"
+
+#. translators: 1: products, 2: variations, 3: already moved, 4: ordered items
+#: assets/admin.js:1388
+msgid "%1$d products (%2$d variations) would move; %3$d are already in LAFU Lantern; %4$d ordered items keep their AliExpress order numbers."
+msgstr "将迁移 %1$d 个产品（%2$d 个变体）；%3$d 个已在 LAFU Lantern 中；%4$d 个已下单商品保留其 AliExpress 订单号。"
+
+#: assets/admin.js:1391
+msgid "Please note:"
+msgstr "请注意："
+
+#. translators: 1: products moved, 2: all products
+#: assets/admin.js:1409
+msgid "Moved %1$d of %2$d products…"
+msgstr "已迁移 %1$d / %2$d 个产品…"
+
+#: assets/admin.js:1418
+msgid "Moving order history…"
+msgstr "正在迁移订单历史…"
+
+#. translators: %d: products moved
+#: assets/admin.js:1427
+msgid "Done: %d products moved. They sync on the next runs."
+msgstr "完成：已迁移 %d 个产品。它们将在接下来的几次运行中同步。"
+
+#: assets/admin.js:1451
+msgid "No shipping to this country"
+msgstr "无法配送到此国家"
+
+#: assets/admin.js:1475
+msgid "Place this order on AliExpress now?"
+msgstr "要立即在 AliExpress 下这笔订单吗？"
+
+#. translators: %s: AliExpress order numbers
+#: assets/admin.js:1483
+msgid "Ordered: %s. Pay it in your AliExpress account."
+msgstr "已下单：%s。请在您的 AliExpress 账户中付款。"
+
+#: assets/admin.js:1510
+msgid "Did you check your AliExpress orders and this order is not there?"
+msgstr "您已检查过 AliExpress 订单，但此订单不在其中？"
+
+#: assets/admin.js:1522
+msgid "Checking AliExpress…"
+msgstr "正在检查 AliExpress…"
+
+#: assets/admin.js:1583
+msgid "The preview failed."
+msgstr "预览失败。"
+
+#: assets/admin.js:1587
+msgid "prices change"
+msgstr "个价格变化"
+
+#: assets/admin.js:1588
+msgid "go up"
+msgstr "上涨"
+
+#: assets/admin.js:1589
+msgid "go down"
+msgstr "下降"
+
+#: assets/admin.js:1590
+msgid "median change"
+msgstr "变化中位数"
+
+#: assets/admin.js:1591
+msgid "median margin now"
+msgstr "当前利润率中位数"
+
+#: assets/admin.js:1592
+msgid "median margin after"
+msgstr "之后利润率中位数"
+
+#: assets/admin.js:1593
+msgid "sold at a loss after"
+msgstr "之后亏本销售"
+
+#. translators: %d: percent
+#: assets/admin.js:1595
+msgid "change more than %d %%"
+msgstr "变化超过 %d %%"
+
+#. translators: 1: number sold at a loss today, 2: number of locked prices
+#: assets/admin.js:1598
+msgid "Margin is what is left after your VAT and what AliExpress really charges you (price, shipping, VAT and duty). Sold at a loss today: %1$d. Locked prices left as they are: %2$d."
+msgstr "利润率是扣除你的增值税和 AliExpress 实际向你收取的费用（价格、运费、增值税和关税）后剩下的部分。目前亏本销售：%1$d。保持不变的锁定价格：%2$d。"
+
+#: assets/admin.js:1602
+msgid "Biggest changes"
+msgstr "最大变化"
+
+#: assets/admin.js:1604
+msgid "Now"
+msgstr "当前"
+
+#: assets/admin.js:1604
+msgid "After"
+msgstr "之后"
+
+#: assets/admin.js:1639
+msgid "Working out every price…"
+msgstr "正在计算每个价格…"
+
+#. translators: 1: products done, 2: all products
+#: assets/admin.js:1664
+msgid "Working out every price… %1$d of %2$d products"
+msgstr "正在计算所有价格… %1$d / %2$d 件商品"
+
+#. translators: 1: items done, 2: all items, 3: prices changed, 4: prices held
+#: assets/admin.js:1690
+msgid "%1$d of %2$d checked, %3$d prices changed, %4$d held"
+msgstr "已检查 %1$d / %2$d，%3$d 个价格已更改，%4$d 个已保留"
+
+#. translators: 1: prices changed, 2: prices held
+#: assets/admin.js:1698
+msgid "Done: %1$d prices changed, %2$d held for your review."
+msgstr "完成：%1$d 个价格已更改，%2$d 个已保留待你审核。"
+
+#: assets/admin.js:1698 assets/admin.js:1943
+msgid "Stopped before the end."
+msgstr "在完成前停止了。"
+
+#: assets/admin.js:1703
+msgid "Save this pricing and change the prices of all your products now?"
+msgstr "保存此定价并立即更改你所有商品的价格？"
+
+#. translators: %d: number of values
+#: assets/admin.js:1809
+msgid "Values found: %d."
+msgstr "找到的值：%d。"
+
+#: assets/admin.js:1809
+msgid "No values found. A new one is made with the AliExpress name."
+msgstr "未找到值。将以速卖通名称新建一个。"
+
+#: assets/admin.js:1815
+msgid "Choose your attribute first."
+msgstr "请先选择您的属性。"
+
+#: assets/admin.js:1896
+msgid "Counting…"
+msgstr "正在统计…"
+
+#. translators: 1: products counted, 2: all products with variants
+#: assets/admin.js:1915
+msgid "Counting… %1$d of %2$d"
+msgstr "正在统计… %1$d / %2$d"
+
+#. translators: 1: products that change, 2: all products with variants, 3: attributes that change
+#: assets/admin.js:1921
+msgid "%1$d of %2$d products with variants would change (%3$d attributes)."
+msgstr "%2$d 个带变体的商品中有 %1$d 个会更改（%3$d 个属性）。"
+
+#. translators: 1: products done, 2: all products, 3: products changed
+#: assets/admin.js:1935
+msgid "%1$d of %2$d products checked, %3$d changed"
+msgstr "已检查 %2$d 个商品中的 %1$d 个，已更改 %3$d 个"
+
+#. translators: %d: products changed
+#: assets/admin.js:1943
+msgid "Done. Products changed: %d."
+msgstr "完成。已更改商品：%d。"
+
+#: assets/admin.js:1948
+msgid "Change the attributes of these products now?"
+msgstr "现在更改这些商品的属性吗？"
+
+#: assets/product.js:28
+msgid "No connection. Try again."
+msgstr "无连接。请重试。"
+
+#: assets/product.js:52
+msgid "Synced: prices or stock changed. Reloading…"
+msgstr "已同步：价格或库存有变化。正在重新加载…"
+
+#: assets/product.js:53
+msgid "Synced: nothing changed on AliExpress."
+msgstr "已同步：AliExpress 上没有变化。"
+
+#: assets/product.js:54
+msgid "AliExpress no longer sells this product. It is now out of stock."
+msgstr "AliExpress 已不再销售此商品。现已缺货。"
+
+#: assets/product.js:55
+msgid "Your Lantern plan has no calls left this month."
+msgstr "你的 Lantern 套餐本月已无剩余调用次数。"
+
+#: assets/product.js:56
+msgid "Sync failed. See the log on the Lantern page."
+msgstr "同步失败。请查看 Lantern 页面上的日志。"
+
+#: assets/product.js:65
+msgid "Syncing with AliExpress…"
+msgstr "正在与 AliExpress 同步…"
+
+#: assets/product.js:75
+msgid "just now"
+msgstr "刚刚"
+
+#: assets/product.js:112
+msgid "Asking AliExpress…"
+msgstr "正在询问 AliExpress…"
+
+#: assets/product.js:137
+msgid "Pick one and press Update. Orders use it, and the shipping cost goes into the price at the next sync when Pricing adds shipping."
+msgstr "选择一个并点击“更新”。订单会使用它；若定价添加运费，运费会在下次同步时计入价格。"
+
+#: assets/product.js:153
+msgid "Link this product to the new AliExpress product? Your title, description and images stay. Prices and stock follow the new product from now on."
+msgstr "将此商品关联到新的 AliExpress 商品？标题、描述和图片保持不变。从现在起价格和库存跟随新商品。"
+
+#: assets/product.js:157
+msgid "Linking…"
+msgstr "正在关联…"
+
+#: assets/product.js:160
+msgid "Linking failed."
+msgstr "关联失败。"

@@ -1,0 +1,2887 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: lafu-lantern.php
+msgid "LAFU Lantern – Dropshipping for AliExpress"
+msgstr "LAFU Lantern – AliExpress ドロップシッピング"
+
+#. Description of the plugin
+#: lafu-lantern.php
+msgid "Find AliExpress products, import them to WooCommerce with your own prices, keep price and stock in sync, send paid orders to AliExpress and show customers their tracking. Moves your products over from AliNext and AliDropship."
+msgstr "AliExpress の商品を探して、独自の価格で WooCommerce にインポート。価格と在庫を同期し、支払い済みの注文を AliExpress に送信して、お客様に配送状況を表示します。AliNext と AliDropship から商品を移行できます。"
+
+#. Author of the plugin
+#: lafu-lantern.php
+msgid "LAFU"
+msgstr "LAFU"
+
+#. Author URI of the plugin
+#: lafu-lantern.php
+msgid "https://lafu.fi"
+msgstr "https://lafu.fi"
+
+#: includes/class-lafu-lantern-account.php:156
+msgid "AliExpress no longer accepts the LAFU Lantern connection of your shop. Syncing, ordering and tracking are paused until you connect AliExpress again."
+msgstr "AliExpress がショップの LAFU Lantern 接続を受け付けなくなりました。AliExpress に再接続するまで、同期・発注・配送追跡は停止しています。"
+
+#. translators: %d: days left
+#: includes/class-lafu-lantern-account.php:159
+msgid "The AliExpress connection of LAFU Lantern runs out in %d day and could not be renewed by itself. Connect AliExpress again so syncing, ordering and tracking keep working."
+msgid_plural "The AliExpress connection of LAFU Lantern runs out in %d days and could not be renewed by itself. Connect AliExpress again so syncing, ordering and tracking keep working."
+msgstr[0] "LAFU Lantern の AliExpress 接続はあと %d 日で期限切れになり、自動更新できませんでした。同期・発注・配送追跡を続けるには AliExpress に再接続してください。"
+
+#. translators: %s: site name
+#: includes/class-lafu-lantern-account.php:164
+msgid "[%s] Connect AliExpress again in LAFU Lantern"
+msgstr "[%s] LAFU Lantern で AliExpress に再接続してください"
+
+#: includes/class-lafu-lantern-account.php:190
+msgid "The AliExpress sign-in could not be started."
+msgstr "AliExpress のサインインを開始できませんでした。"
+
+#: includes/class-lafu-lantern-account.php:270
+msgid "LAFU Lantern: the AliExpress connection has stopped. Syncing and orders are paused."
+msgstr "LAFU Lantern: AliExpress との接続が切れました。同期と注文は一時停止中です。"
+
+#. translators: %d: days left
+#: includes/class-lafu-lantern-account.php:273
+msgid "LAFU Lantern: the AliExpress connection runs out in %d day."
+msgid_plural "LAFU Lantern: the AliExpress connection runs out in %d days."
+msgstr[0] "LAFU Lantern: AliExpress との接続はあと %d 日で切れます。"
+
+#: includes/class-lafu-lantern-account.php:282
+msgid "Renew connection"
+msgstr "接続を更新"
+
+#: includes/class-lafu-lantern-account.php:283
+msgid "Later"
+msgstr "後で"
+
+#: includes/class-lafu-lantern-account.php:294 includes/class-lafu-lantern-admin.php:1464
+msgid "You are not allowed to do this."
+msgstr "この操作を行う権限がありません。"
+
+#: includes/class-lafu-lantern-admin.php:57 includes/class-lafu-lantern-admin.php:226 includes/class-lafu-lantern-product-tab.php:36
+msgid "Lantern"
+msgstr "Lantern"
+
+#: includes/class-lafu-lantern-admin.php:63 includes/class-lafu-lantern-admin.php:228
+msgid "LAFU Lantern"
+msgstr "LAFU Lantern"
+
+#: includes/class-lafu-lantern-admin.php:107 assets/admin.js:173
+msgid "Open"
+msgstr "開く"
+
+#: includes/class-lafu-lantern-admin.php:168
+msgid "Home"
+msgstr "ホーム"
+
+#: includes/class-lafu-lantern-admin.php:169 includes/class-lafu-lantern-admin.php:407 includes/class-lafu-lantern-admin.php:740
+msgid "Find products"
+msgstr "商品を探す"
+
+#: includes/class-lafu-lantern-admin.php:170 includes/class-lafu-lantern-admin.php:446 includes/class-lafu-lantern-admin.php:717 includes/class-lafu-lantern-admin.php:757
+msgid "Products"
+msgstr "商品"
+
+#: includes/class-lafu-lantern-admin.php:171 includes/class-lafu-lantern-admin.php:783 includes/class-lafu-lantern-admin.php:813
+msgid "Orders"
+msgstr "注文"
+
+#: includes/class-lafu-lantern-admin.php:172 includes/class-lafu-lantern-admin.php:828
+msgid "Settings"
+msgstr "設定"
+
+#: includes/class-lafu-lantern-admin.php:244 includes/class-lafu-lantern-admin.php:388 includes/class-lafu-lantern-admin.php:861
+msgid "Get a free key"
+msgstr "無料キーを取得"
+
+#. translators: 1: requests used today, 2: daily limit
+#: includes/class-lafu-lantern-admin.php:258
+msgid "%1$s / %2$s today"
+msgstr "本日 %1$s / %2$s"
+
+#: includes/class-lafu-lantern-admin.php:259
+msgid "Requests used today"
+msgstr "本日のリクエスト数"
+
+#: includes/class-lafu-lantern-admin.php:271
+msgid "Free"
+msgstr "無料"
+
+#: includes/class-lafu-lantern-admin.php:272
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/class-lafu-lantern-admin.php:273
+msgid "Growth"
+msgstr "Growth"
+
+#: includes/class-lafu-lantern-admin.php:274
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/class-lafu-lantern-admin.php:275
+msgid "Agency"
+msgstr "Agency"
+
+#: includes/class-lafu-lantern-admin.php:289
+msgid "AliExpress is connected."
+msgstr "AliExpress に接続しました。"
+
+#: includes/class-lafu-lantern-admin.php:289
+msgid "AliExpress was not connected. Try again."
+msgstr "AliExpress に接続できませんでした。もう一度お試しください。"
+
+#: includes/class-lafu-lantern-admin.php:386
+msgid "Add your licence key"
+msgstr "ライセンスキーを追加"
+
+#: includes/class-lafu-lantern-admin.php:387
+msgid "The free plan has every feature and 300 AliExpress requests a day."
+msgstr "無料プランはすべての機能が使え、AliExpress リクエストは1日300回までです。"
+
+#: includes/class-lafu-lantern-admin.php:388
+msgid "Add key"
+msgstr "キーを追加"
+
+#: includes/class-lafu-lantern-admin.php:392
+msgid "Connect your AliExpress account"
+msgstr "AliExpress アカウントを接続"
+
+#: includes/class-lafu-lantern-admin.php:393
+msgid "Sign in once. Orders go to AliExpress with your own account, and you pay them there."
+msgstr "サインインは一度だけ。注文はご自身のアカウントで AliExpress に送られ、支払いも AliExpress で行います。"
+
+#: includes/class-lafu-lantern-admin.php:399
+msgid "Set your prices"
+msgstr "価格を設定"
+
+#: includes/class-lafu-lantern-admin.php:400
+msgid "Pick your markup once. Every import and every sync uses it."
+msgstr "マークアップを一度決めるだけ。すべてのインポートと同期で使われます。"
+
+#: includes/class-lafu-lantern-admin.php:401
+msgid "Open pricing"
+msgstr "価格設定を開く"
+
+#: includes/class-lafu-lantern-admin.php:405
+msgid "Import your first product"
+msgstr "最初の商品をインポート"
+
+#: includes/class-lafu-lantern-admin.php:406
+msgid "Search AliExpress or paste a product link. You see your price before you import."
+msgstr "AliExpress を検索するか、商品リンクを貼り付けます。インポート前に販売価格を確認できます。"
+
+#: includes/class-lafu-lantern-admin.php:410
+msgid "Get started"
+msgstr "はじめる"
+
+#: includes/class-lafu-lantern-admin.php:410
+msgid "Your AliExpress store in four steps"
+msgstr "4ステップで AliExpress ストアを開設"
+
+#: includes/class-lafu-lantern-admin.php:412
+msgid "(done)"
+msgstr "(完了)"
+
+#: includes/class-lafu-lantern-admin.php:431
+msgid "Orders to place"
+msgstr "発注待ちの注文"
+
+#: includes/class-lafu-lantern-admin.php:433
+msgid "Auto-ordering is on"
+msgstr "自動発注はオンです"
+
+#: includes/class-lafu-lantern-admin.php:433
+msgid "Paid, waiting for you"
+msgstr "支払い済み、対応待ち"
+
+#: includes/class-lafu-lantern-admin.php:436 includes/class-lafu-lantern-orders.php:212 includes/class-lafu-lantern-orders.php:1164 assets/admin.js:1352 assets/admin.js:1487
+msgid "Pay on AliExpress"
+msgstr "AliExpress で支払う"
+
+#: includes/class-lafu-lantern-admin.php:438
+msgid "Placed, not paid yet"
+msgstr "発注済み、未払い"
+
+#: includes/class-lafu-lantern-admin.php:441
+msgid "On the way"
+msgstr "配送中"
+
+#: includes/class-lafu-lantern-admin.php:443
+msgid "Customers can follow them"
+msgstr "お客様が追跡できます"
+
+#: includes/class-lafu-lantern-admin.php:453 includes/class-lafu-lantern-admin.php:610
+msgid "Recent changes"
+msgstr "最近の変更"
+
+#: includes/class-lafu-lantern-admin.php:455
+msgid "Show all changes"
+msgstr "すべての変更を表示"
+
+#: includes/class-lafu-lantern-admin.php:458
+msgid "Quick start"
+msgstr "クイックスタート"
+
+#: includes/class-lafu-lantern-admin.php:460
+msgid "Find products or paste an AliExpress link"
+msgstr "商品を探すか AliExpress のリンクを貼り付け"
+
+#: includes/class-lafu-lantern-admin.php:461
+msgid "Browse collections with EU stock (faster delivery, no customs)"
+msgstr "EU 在庫のコレクションを見る(配送が速く、関税なし)"
+
+#: includes/class-lafu-lantern-admin.php:462 includes/class-lafu-lantern-admin.php:1325
+msgid "Tracking for your customers"
+msgstr "お客様向けの配送追跡"
+
+#: includes/class-lafu-lantern-admin.php:463
+msgid "Move your products from AliNext or AliDropship"
+msgstr "AliNext または AliDropship から商品を移行"
+
+#: includes/class-lafu-lantern-admin.php:478
+msgid "Your shop does not use HTTPS. Turn on SSL: AliExpress sign-in and payments need a secure address."
+msgstr "ショップが HTTPS を使っていません。SSL を有効にしてください。AliExpress へのサインインと支払いには安全なアドレスが必要です。"
+
+#: includes/class-lafu-lantern-admin.php:481
+msgid "Permalinks are set to \"Plain\". Choose another structure under Settings > Permalinks so the AliExpress sign-in can come back to your shop."
+msgstr "パーマリンクが「基本」に設定されています。AliExpress のサインイン後にショップへ戻れるよう、設定 > パーマリンクで別の構造を選んでください。"
+
+#: includes/class-lafu-lantern-admin.php:484
+msgid "WP-Cron is turned off. Make sure a real cron job runs wp-cron.php every few minutes, or syncing, tracking and connection renewal stop."
+msgstr "WP-Cron がオフになっています。実際の cron ジョブが数分ごとに wp-cron.php を実行するようにしてください。そうしないと同期、配送追跡、接続の更新が止まります。"
+
+#. translators: %s: WooCommerce version
+#: includes/class-lafu-lantern-admin.php:488
+msgid "LAFU Lantern needs WooCommerce 8.5 or newer. This shop has %s."
+msgstr "LAFU Lantern には WooCommerce 8.5 以降が必要です。このショップは %s です。"
+
+#: includes/class-lafu-lantern-admin.php:501
+msgid "Check these first"
+msgstr "まずここを確認"
+
+#: includes/class-lafu-lantern-admin.php:532
+msgid "Stock and prices in sync"
+msgstr "在庫と価格を同期中"
+
+#: includes/class-lafu-lantern-admin.php:535
+msgid "Stock in sync, prices stay"
+msgstr "在庫は同期、価格はそのまま"
+
+#: includes/class-lafu-lantern-admin.php:538
+msgid "Prices in sync, stock stays"
+msgstr "価格は同期、在庫はそのまま"
+
+#: includes/class-lafu-lantern-admin.php:540
+msgid "Sync is off"
+msgstr "同期はオフです"
+
+#: includes/class-lafu-lantern-admin.php:596 includes/class-lafu-lantern-admin.php:606
+msgid "Nothing yet. Price and stock changes from AliExpress show up here."
+msgstr "まだありません。AliExpress からの価格と在庫の変更がここに表示されます。"
+
+#: includes/class-lafu-lantern-admin.php:610
+msgid "When"
+msgstr "日時"
+
+#: includes/class-lafu-lantern-admin.php:610 assets/admin.js:1604
+msgid "Product"
+msgstr "商品"
+
+#: includes/class-lafu-lantern-admin.php:610 assets/admin.js:1604
+msgid "Change"
+msgstr "変更内容"
+
+#: includes/class-lafu-lantern-admin.php:624 includes/class-lafu-lantern-admin.php:903
+msgid "Connect AliExpress"
+msgstr "AliExpress に接続"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Connect first"
+msgstr "先に接続してください"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Add your licence key and connect your AliExpress account to search, import and order."
+msgstr "検索、インポート、発注を行うには、ライセンスキーを追加して AliExpress アカウントを接続してください。"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Open the setup"
+msgstr "セットアップを開く"
+
+#: includes/class-lafu-lantern-admin.php:674
+msgid "How to find products"
+msgstr "商品の探し方"
+
+#: includes/class-lafu-lantern-admin.php:675 includes/class-lafu-lantern-admin.php:691
+msgid "Search"
+msgstr "検索"
+
+#: includes/class-lafu-lantern-admin.php:676
+msgid "Collections"
+msgstr "コレクション"
+
+#: includes/class-lafu-lantern-admin.php:677
+msgid "Stores"
+msgstr "ストア"
+
+#: includes/class-lafu-lantern-admin.php:680 includes/class-lafu-lantern-admin.php:681
+msgid "Search AliExpress or paste a product link"
+msgstr "AliExpress を検索するか商品リンクを貼り付け"
+
+#: includes/class-lafu-lantern-admin.php:682 assets/admin.js:297
+msgid "Category"
+msgstr "カテゴリー"
+
+#: includes/class-lafu-lantern-admin.php:683
+msgid "All categories"
+msgstr "すべてのカテゴリー"
+
+#: includes/class-lafu-lantern-admin.php:684 includes/class-lafu-lantern-admin.php:785
+msgid "Order"
+msgstr "注文"
+
+#: includes/class-lafu-lantern-admin.php:686
+msgid "Best match"
+msgstr "関連度順"
+
+#: includes/class-lafu-lantern-admin.php:687
+msgid "Most ordered"
+msgstr "注文数の多い順"
+
+#: includes/class-lafu-lantern-admin.php:688
+msgid "Price, low to high"
+msgstr "価格の安い順"
+
+#: includes/class-lafu-lantern-admin.php:689
+msgid "Price, high to low"
+msgstr "価格の高い順"
+
+#: includes/class-lafu-lantern-admin.php:694
+msgid "Ready-made AliExpress collections. Local stock ships from a warehouse in that country: faster, and no customs inside the EU."
+msgstr "既製の AliExpress コレクション。現地在庫はその国の倉庫から発送されるため、配送が速く、EU 域内なら関税もかかりません。"
+
+#: includes/class-lafu-lantern-admin.php:695
+msgid "Loading collections…"
+msgstr "コレクションを読み込み中…"
+
+#: includes/class-lafu-lantern-admin.php:699 includes/class-lafu-lantern-admin.php:700
+msgid "Store name, ID or link"
+msgstr "ストア名、ID またはリンク"
+
+#: includes/class-lafu-lantern-admin.php:704
+msgid "Products of the store"
+msgstr "ストアの商品"
+
+#: includes/class-lafu-lantern-admin.php:704
+msgid "AliExpress does not let apps list a store's products. Open the store with the Lantern browser extension and press \"Import this store\", or paste product links or IDs here, one per line."
+msgstr "AliExpress ではアプリがストアの商品一覧を取得できません。Lantern ブラウザ拡張機能でストアを開いて「このストアをインポート」を押すか、ここに商品リンクか ID を 1 行に 1 つずつ貼り付けてください。"
+
+#: includes/class-lafu-lantern-admin.php:706 includes/class-lafu-lantern-admin.php:711
+msgid "Import all"
+msgstr "すべてインポート"
+
+#: includes/class-lafu-lantern-admin.php:712
+msgid "Layout"
+msgstr "レイアウト"
+
+#: includes/class-lafu-lantern-admin.php:713
+msgid "Grid"
+msgstr "グリッド"
+
+#: includes/class-lafu-lantern-admin.php:714
+msgid "List"
+msgstr "リスト"
+
+#: includes/class-lafu-lantern-admin.php:721
+msgid "Import selected"
+msgstr "選択した商品をインポート"
+
+#: includes/class-lafu-lantern-admin.php:722
+msgid "Clear"
+msgstr "クリア"
+
+#: includes/class-lafu-lantern-admin.php:736
+msgid "Products from AliExpress"
+msgstr "AliExpress の商品"
+
+#: includes/class-lafu-lantern-admin.php:738 includes/class-lafu-lantern-admin.php:1427
+msgid "Change log"
+msgstr "変更履歴"
+
+#: includes/class-lafu-lantern-admin.php:739
+msgid "Sync a batch now"
+msgstr "今すぐ一括同期"
+
+#: includes/class-lafu-lantern-admin.php:745 includes/class-lafu-lantern-admin.php:779
+msgid "Show"
+msgstr "表示"
+
+#: includes/class-lafu-lantern-admin.php:746
+msgid "All"
+msgstr "すべて"
+
+#: includes/class-lafu-lantern-admin.php:747
+msgid "Drafts"
+msgstr "下書き"
+
+#: includes/class-lafu-lantern-admin.php:748 assets/admin.js:1042
+msgid "Out of stock"
+msgstr "在庫切れ"
+
+#: includes/class-lafu-lantern-admin.php:749
+msgid "Sync paused"
+msgstr "同期一時停止中"
+
+#: includes/class-lafu-lantern-admin.php:752 includes/class-lafu-lantern-admin.php:753
+msgid "Search products"
+msgstr "商品を検索"
+
+#: includes/class-lafu-lantern-admin.php:772
+msgid "AliExpress orders"
+msgstr "AliExpress 注文"
+
+#: includes/class-lafu-lantern-admin.php:774
+msgid "Your AliExpress orders"
+msgstr "AliExpress 注文一覧"
+
+#: includes/class-lafu-lantern-admin.php:775
+msgid "Order settings"
+msgstr "注文設定"
+
+#: includes/class-lafu-lantern-admin.php:786
+msgid "Customer"
+msgstr "顧客"
+
+#: includes/class-lafu-lantern-admin.php:787
+msgid "AliExpress items"
+msgstr "AliExpress 商品"
+
+#: includes/class-lafu-lantern-admin.php:788 includes/class-lafu-lantern-orders.php:1070 includes/class-lafu-lantern-orders.php:1074 assets/admin.js:181 assets/admin.js:1103
+msgid "AliExpress"
+msgstr "AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:789
+msgid "Total"
+msgstr "合計"
+
+#: includes/class-lafu-lantern-admin.php:790
+msgid "Actions"
+msgstr "操作"
+
+#: includes/class-lafu-lantern-admin.php:808
+msgid "Connection"
+msgstr "接続"
+
+#: includes/class-lafu-lantern-admin.php:809
+msgid "Pricing"
+msgstr "価格設定"
+
+#: includes/class-lafu-lantern-admin.php:810 includes/class-lafu-lantern-admin.php:1097
+msgid "Import"
+msgstr "インポート"
+
+#: includes/class-lafu-lantern-admin.php:811 includes/class-lafu-lantern-admin.php:1168
+msgid "Attributes"
+msgstr "属性"
+
+#: includes/class-lafu-lantern-admin.php:812 assets/admin.js:1077
+msgid "Sync"
+msgstr "同期"
+
+#: includes/class-lafu-lantern-admin.php:814 includes/class-lafu-lantern-shipment-tracking.php:86
+msgid "Tracking"
+msgstr "追跡"
+
+#: includes/class-lafu-lantern-admin.php:815 includes/class-lafu-lantern-admin.php:1370
+msgid "Storefront"
+msgstr "ストアフロント"
+
+#: includes/class-lafu-lantern-admin.php:816
+msgid "Move from another plugin"
+msgstr "他のプラグインから移行"
+
+#: includes/class-lafu-lantern-admin.php:843 includes/class-lafu-lantern-admin.php:1241
+msgid "Save changes"
+msgstr "変更を保存"
+
+#: includes/class-lafu-lantern-admin.php:856
+msgid "Licence"
+msgstr "ライセンス"
+
+#: includes/class-lafu-lantern-admin.php:858
+msgid "Every plan has every feature. The free plan gives 300 AliExpress requests a day for one shop."
+msgstr "すべてのプランですべての機能が使えます。無料プランは1ショップにつき AliExpress リクエストが1日300回までです。"
+
+#: includes/class-lafu-lantern-admin.php:860
+msgid "Add licence key"
+msgstr "ライセンスキーを追加"
+
+#: includes/class-lafu-lantern-admin.php:865 includes/class-lafu-lantern-admin.php:1411
+msgid "Key"
+msgstr "キー"
+
+#: includes/class-lafu-lantern-admin.php:867
+msgid "Plan"
+msgstr "プラン"
+
+#: includes/class-lafu-lantern-admin.php:868
+msgid "Requests a day"
+msgstr "1日のリクエスト数"
+
+#: includes/class-lafu-lantern-admin.php:869
+msgid "Shops"
+msgstr "ショップ数"
+
+#: includes/class-lafu-lantern-admin.php:871
+msgid "Renews"
+msgstr "更新日"
+
+#: includes/class-lafu-lantern-admin.php:874
+msgid "Status"
+msgstr "ステータス"
+
+#: includes/class-lafu-lantern-admin.php:878
+msgid "Plans and upgrades"
+msgstr "プランとアップグレード"
+
+#: includes/class-lafu-lantern-admin.php:879
+msgid "Change key"
+msgstr "キーを変更"
+
+#: includes/class-lafu-lantern-admin.php:881
+msgid "Remove the licence from this shop? Searching, syncing and ordering stop until you add a key again."
+msgstr "このショップからライセンスを削除しますか？キーを再度追加するまで、検索、同期、発注は停止します。"
+
+#: includes/class-lafu-lantern-admin.php:881
+msgid "Remove from this shop"
+msgstr "このショップから削除"
+
+#: includes/class-lafu-lantern-admin.php:887
+msgid "Your AliExpress account"
+msgstr "AliExpress アカウント"
+
+#: includes/class-lafu-lantern-admin.php:888
+msgid "Orders are placed with your own AliExpress account, and you pay them there as usual. Use the account that has the AliExpress Dropshipping Center."
+msgstr "注文はご自身の AliExpress アカウントで行われ、支払いもいつも通り AliExpress で行います。AliExpress Dropshipping Center を利用しているアカウントを使ってください。"
+
+#: includes/class-lafu-lantern-admin.php:891 includes/class-lafu-lantern-admin.php:929
+msgid "Connected"
+msgstr "接続済み"
+
+#: includes/class-lafu-lantern-admin.php:891
+msgid "Expired"
+msgstr "期限切れ"
+
+#. translators: 1: account, 2: days
+#: includes/class-lafu-lantern-admin.php:895
+msgid "%1$s · renews by itself, %2$d days left if renewal fails"
+msgstr "%1$s · 自動更新されます。更新に失敗した場合は残り %2$d 日です"
+
+#. translators: 1: account, 2: days
+#: includes/class-lafu-lantern-admin.php:895
+msgid "your account"
+msgstr "ご利用のアカウント"
+
+#: includes/class-lafu-lantern-admin.php:903
+msgid "Connect again"
+msgstr "再接続"
+
+#: includes/class-lafu-lantern-admin.php:906
+msgid "Paste a token instead"
+msgstr "代わりにトークンを貼り付け"
+
+#: includes/class-lafu-lantern-admin.php:909
+msgid "Disconnect AliExpress? Syncing and ordering stop until you connect again."
+msgstr "AliExpress との接続を解除しますか？再接続するまで同期と発注は停止します。"
+
+#: includes/class-lafu-lantern-admin.php:909
+msgid "Disconnect"
+msgstr "接続を解除"
+
+#: includes/class-lafu-lantern-admin.php:926
+msgid "Chrome extension"
+msgstr "Chrome 拡張機能"
+
+#: includes/class-lafu-lantern-admin.php:927
+msgid "With the LAFU Lantern for AliExpress extension you see your own price on AliExpress, and import a product to this shop from the page you are on. Connect it with a code from here."
+msgstr "LAFU Lantern for AliExpress 拡張機能を使うと、AliExpress 上で自分の販売価格を確認でき、開いているページから商品をこのショップにインポートできます。ここで発行するコードで接続してください。"
+
+#. translators: %s: time ago, e.g. "5 minutes"
+#: includes/class-lafu-lantern-admin.php:934
+msgid "last used %s ago"
+msgstr "最終使用：%s前"
+
+#: includes/class-lafu-lantern-admin.php:935
+msgid "not used yet"
+msgstr "未使用"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a new code? The extension stops working with the old one until you paste the new code."
+msgstr "新しいコードを作成しますか？新しいコードを貼り付けるまで、拡張機能は古いコードでは動作しなくなります。"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a connection code"
+msgstr "接続コードを作成"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a new code"
+msgstr "新しいコードを作成"
+
+#: includes/class-lafu-lantern-admin.php:946
+msgid "Disconnect the Chrome extension from this shop?"
+msgstr "このショップから Chrome 拡張機能の接続を解除しますか？"
+
+#: includes/class-lafu-lantern-admin.php:946
+msgid "Disconnect the extension"
+msgstr "拡張機能の接続を解除"
+
+#: includes/class-lafu-lantern-admin.php:953
+msgid "Connection code"
+msgstr "接続コード"
+
+#: includes/class-lafu-lantern-admin.php:953 includes/class-lafu-lantern-admin.php:1409 includes/class-lafu-lantern-admin.php:1417 includes/class-lafu-lantern-admin.php:1427 includes/class-lafu-lantern-admin.php:1431 includes/class-lafu-lantern-admin.php:1435 assets/admin.js:884
+msgid "Close"
+msgstr "閉じる"
+
+#: includes/class-lafu-lantern-admin.php:955
+msgid "Copy this code and paste it in the extension under Your shops > Add a shop. It is shown only now; you can always create a new one."
+msgstr "このコードをコピーし、拡張機能の「ショップ一覧 > ショップを追加」に貼り付けてください。表示されるのは今だけですが、新しいコードはいつでも作成できます。"
+
+#: includes/class-lafu-lantern-admin.php:956
+msgid "Code"
+msgstr "コード"
+
+#: includes/class-lafu-lantern-admin.php:957
+msgid "Copy code"
+msgstr "コードをコピー"
+
+#: includes/class-lafu-lantern-admin.php:957 assets/admin.js:827
+msgid "Done"
+msgstr "完了"
+
+#: includes/class-lafu-lantern-admin.php:983 includes/class-lafu-lantern-admin.php:996
+msgid "Multiply by"
+msgstr "倍率を掛ける"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:985
+msgid "Add (%s)"
+msgstr "金額を加算 (%s)"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:987
+msgid "Fixed price (%s)"
+msgstr "固定価格 (%s)"
+
+#: includes/class-lafu-lantern-admin.php:991
+msgid "How your prices are made"
+msgstr "価格の決まり方"
+
+#: includes/class-lafu-lantern-admin.php:992
+msgid "Cost = AliExpress price + cheapest shipping (when included) + EU customs duty per item from outside the EU (when included). The first rule whose range holds the cost sets the price; otherwise the default rule."
+msgstr "原価 = AliExpress 価格 + 最安送料(含める場合)+ EU 域外からの商品1点あたりの EU 関税(含める場合)。原価が範囲内に入る最初のルールで価格が決まり、該当がなければデフォルトルールが使われます。"
+
+#: includes/class-lafu-lantern-admin.php:994
+msgid "Default rule"
+msgstr "デフォルトルール"
+
+#: includes/class-lafu-lantern-admin.php:999 includes/class-lafu-lantern-admin.php:1009 includes/class-lafu-lantern-admin.php:1021 assets/admin.js:426
+msgid "Value"
+msgstr "値"
+
+#: includes/class-lafu-lantern-admin.php:1002
+msgid "Price ranges (optional)"
+msgstr "価格帯(任意)"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:1005
+msgid "Cost from (%s)"
+msgstr "原価の下限 (%s)"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:1007
+msgid "to (%s, empty = no limit)"
+msgstr "上限 (%s、空欄 = 上限なし)"
+
+#: includes/class-lafu-lantern-admin.php:1008 includes/class-lafu-lantern-admin.php:1016
+msgid "Rule"
+msgstr "ルール"
+
+#: includes/class-lafu-lantern-admin.php:1014
+msgid "From"
+msgstr "下限"
+
+#: includes/class-lafu-lantern-admin.php:1015
+msgid "To"
+msgstr "上限"
+
+#: includes/class-lafu-lantern-admin.php:1026
+msgid "Save to get another empty row. Leave a row empty to remove it."
+msgstr "保存すると空の行が追加されます。行を空にすると削除されます。"
+
+#: includes/class-lafu-lantern-admin.php:1028
+msgid "Round up to"
+msgstr "端数の切り上げ"
+
+#: includes/class-lafu-lantern-admin.php:1036
+msgid "No rounding"
+msgstr "端数処理なし"
+
+#: includes/class-lafu-lantern-admin.php:1042
+msgid "Compare-at price factor"
+msgstr "比較用価格の係数"
+
+#: includes/class-lafu-lantern-admin.php:1042
+msgid "0 = off, 1.3 = shows a 30 % higher \"was\" price"
+msgstr "0 = オフ、1.3 = 30% 高い「元の価格」を表示"
+
+#: includes/class-lafu-lantern-admin.php:1044
+msgid "Most customers are in"
+msgstr "主な顧客の所在国"
+
+#: includes/class-lafu-lantern-admin.php:1044
+msgid "shipping is priced to this country"
+msgstr "送料はこの国宛てで計算されます"
+
+#: includes/class-lafu-lantern-admin.php:1052
+msgid "Include the cheapest AliExpress shipping in the cost"
+msgstr "AliExpress の最安送料を原価に含める"
+
+#: includes/class-lafu-lantern-admin.php:1053
+msgid "Shipping when AliExpress gives none"
+msgstr "AliExpress が送料を返さないときの送料"
+
+#: includes/class-lafu-lantern-admin.php:1053
+msgid "Lantern checks each product's real shipping once a week, with the method your orders use. This fee is used only until then, e.g. 2.99"
+msgstr "Lantern は各商品の実際の送料を週に一度、注文と同じ配送方法で確認します。この金額はそれまでの間だけ使われます(例: 2.99)"
+
+#: includes/class-lafu-lantern-admin.php:1054
+msgid "Include the VAT AliExpress charges you"
+msgstr "AliExpress が請求する VAT を含める"
+
+#: includes/class-lafu-lantern-admin.php:1054
+msgid "AliExpress adds VAT for EU addresses at checkout; your shop VAT comes on top of your price."
+msgstr "AliExpress は EU の住所に対してチェックアウト時に VAT を加算します。ストアの VAT は販売価格に上乗せされます。"
+
+#: includes/class-lafu-lantern-admin.php:1055
+msgid "Include the EU customs duty on items from outside the EU"
+msgstr "EU 域外からの商品に EU 関税を含める"
+
+#: includes/class-lafu-lantern-admin.php:1055
+msgid "3 € per item from 1 July 2026. Leave on when you sell in the EU."
+msgstr "2026年7月1日から商品1点につき3 €。EU で販売する場合はオンのままにしてください。"
+
+#: includes/class-lafu-lantern-admin.php:1056
+msgid "Save pricing"
+msgstr "価格設定を保存"
+
+#: includes/class-lafu-lantern-admin.php:1071
+msgid "Apply to all products"
+msgstr "すべての商品に適用"
+
+#: includes/class-lafu-lantern-admin.php:1072
+msgid "Saved pricing reaches your products on the hourly sync. See first what the pricing above would change, then apply it to every product at once. Products with a locked price never change."
+msgstr "保存した価格設定は、1 時間ごとの同期で商品に反映されます。まず上の価格設定で何が変わるかを確認してから、すべての商品にまとめて適用できます。価格をロックした商品は変わりません。"
+
+#. translators: %d: number of prices
+#: includes/class-lafu-lantern-admin.php:1075
+msgid "%d price is held because it would change more than your limit."
+msgid_plural "%d prices are held because they would change more than your limit."
+msgstr[0] "%d 件の価格は、変動が上限を超えるため保留されています。"
+
+#: includes/class-lafu-lantern-admin.php:1077
+msgid "Preview changes"
+msgstr "変更をプレビュー"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1082
+msgid "Hold prices that would change more than %d %% for my review"
+msgstr "%d %% を超えて変わる価格は確認用に保留する"
+
+#: includes/class-lafu-lantern-admin.php:1084
+msgid "Save and apply to all products"
+msgstr "保存してすべての商品に適用"
+
+#: includes/class-lafu-lantern-admin.php:1086 includes/class-lafu-lantern-admin.php:1258 assets/admin.js:882
+msgid "Stop"
+msgstr "停止"
+
+#: includes/class-lafu-lantern-admin.php:1101
+msgid "New products are"
+msgstr "新しい商品の状態"
+
+#: includes/class-lafu-lantern-admin.php:1103
+msgid "Drafts (check first)"
+msgstr "下書き(先に確認)"
+
+#: includes/class-lafu-lantern-admin.php:1104
+msgid "Published right away"
+msgstr "すぐに公開"
+
+#: includes/class-lafu-lantern-admin.php:1107
+msgid "Default category"
+msgstr "デフォルトのカテゴリー"
+
+#: includes/class-lafu-lantern-admin.php:1113
+msgid "None"
+msgstr "なし"
+
+#: includes/class-lafu-lantern-admin.php:1120
+msgid "Images per product"
+msgstr "商品あたりの画像数"
+
+#: includes/class-lafu-lantern-admin.php:1121
+msgid "Import every variant (colour, size…)"
+msgstr "すべてのバリアントをインポート(色、サイズ…)"
+
+#: includes/class-lafu-lantern-admin.php:1121
+msgid "Off: only the cheapest variant in stock, as a simple product."
+msgstr "オフ：在庫のある最安のバリアントのみを、シンプル商品としてインポートします。"
+
+#: includes/class-lafu-lantern-admin.php:1122
+msgid "Import the AliExpress description"
+msgstr "AliExpress の商品説明をインポート"
+
+#: includes/class-lafu-lantern-admin.php:1123
+msgid "Put the specifications in the short description"
+msgstr "仕様を商品の簡単な説明に入れる"
+
+#: includes/class-lafu-lantern-admin.php:1124
+msgid "Skip unbranded mains chargers and adapters"
+msgstr "ノーブランドの電源充電器とアダプターをスキップ"
+
+#: includes/class-lafu-lantern-admin.php:1124
+msgid "EU product-safety authorities treat them as a fire risk. Branded devices are always fine."
+msgstr "EU の製品安全当局は、これらを火災の危険があるものとして扱っています。ブランド品は常に問題ありません。"
+
+#: includes/class-lafu-lantern-admin.php:1125
+msgid "Products already in your shop"
+msgstr "すでにショップにある商品"
+
+#: includes/class-lafu-lantern-admin.php:1126
+msgid "Lantern never makes a second copy of an AliExpress product, also when it came from AliNext or AliDropship."
+msgstr "Lantern は AliExpress 商品の 2 つ目のコピーを作りません。AliNext や AliDropship から来た商品でも同じです。"
+
+#: includes/class-lafu-lantern-admin.php:1130
+msgid "When it is already in the shop"
+msgstr "すでにショップにある場合"
+
+#: includes/class-lafu-lantern-admin.php:1132 includes/class-lafu-lantern-admin.php:1141
+msgid "Skip it"
+msgstr "スキップ"
+
+#: includes/class-lafu-lantern-admin.php:1133
+msgid "Update its price and stock"
+msgstr "価格と在庫を更新"
+
+#: includes/class-lafu-lantern-admin.php:1139
+msgid "When it is in the bin"
+msgstr "ゴミ箱にある場合"
+
+#: includes/class-lafu-lantern-admin.php:1142
+msgid "Import it again"
+msgstr "もう一度インポート"
+
+#: includes/class-lafu-lantern-admin.php:1169
+msgid "AliExpress sellers name the same thing in many ways: Color, Colour, Main Color. Map each name to one of your own attributes, so customers can filter by it and every product looks the same. New imports use the map. Products already in your shop change only when you apply it below."
+msgstr "AliExpress の販売者は同じものをさまざまな名前で呼びます（Color、Colour、Main Color など）。各名前をショップ独自の属性に割り当てると、お客様がその属性で絞り込めて、すべての商品の表示がそろいます。新しいインポートはこのマップを使います。ショップにある商品は、下で適用したときだけ変わります。"
+
+#: includes/class-lafu-lantern-admin.php:1171
+msgid "Your shop has no attributes of its own yet. Add them first, for example Colour and Size."
+msgstr "ショップにはまだ独自の属性がありません。まず「色」や「サイズ」などを追加してください。"
+
+#: includes/class-lafu-lantern-admin.php:1171
+msgid "Add attributes"
+msgstr "属性を追加"
+
+#. translators: 1: products read, 2: all products with variants
+#: includes/class-lafu-lantern-admin.php:1177
+msgid "Reading the attributes of your products in the background: %1$d of %2$d. Reload this page in a moment to see them all."
+msgstr "商品の属性をバックグラウンドで読み込んでいます：%2$d 件中 %1$d 件。すべて表示するには、少ししてからこのページを再読み込みしてください。"
+
+#: includes/class-lafu-lantern-admin.php:1183
+msgid "No AliExpress attributes yet. They appear here when you import products with variants."
+msgstr "AliExpress の属性はまだありません。バリエーションのある商品をインポートするとここに表示されます。"
+
+#: includes/class-lafu-lantern-admin.php:1185
+msgid "Type to find a value of your attribute. Leave it empty to use a value with the same name, made for you when it is missing."
+msgstr "入力して属性の値を探します。空欄にすると同じ名前の値を使い、なければ作成します。"
+
+#. translators: %d: number of products
+#: includes/class-lafu-lantern-admin.php:1195
+msgid "Products: %d"
+msgstr "商品：%d"
+
+#: includes/class-lafu-lantern-admin.php:1203
+msgid "Attribute in your shop"
+msgstr "ショップでの属性"
+
+#: includes/class-lafu-lantern-admin.php:1205
+msgid "Keep as is"
+msgstr "そのまま"
+
+#: includes/class-lafu-lantern-admin.php:1206
+msgid "Use my attribute"
+msgstr "自分の属性を使う"
+
+#: includes/class-lafu-lantern-admin.php:1207
+msgid "Leave out"
+msgstr "含めない"
+
+#: includes/class-lafu-lantern-admin.php:1211
+msgid "Your attribute"
+msgstr "あなたの属性"
+
+#: includes/class-lafu-lantern-admin.php:1211
+msgid "Choose…"
+msgstr "選択…"
+
+#: includes/class-lafu-lantern-admin.php:1223
+msgid "AliExpress value"
+msgstr "AliExpress の値"
+
+#: includes/class-lafu-lantern-admin.php:1223
+msgid "Value in your shop"
+msgstr "ショップでの値"
+
+#: includes/class-lafu-lantern-admin.php:1241
+msgid "Save and look for attributes again"
+msgstr "保存して属性を再検索"
+
+#: includes/class-lafu-lantern-admin.php:1253
+msgid "Apply to products already in your shop"
+msgstr "ショップにある商品に適用"
+
+#: includes/class-lafu-lantern-admin.php:1254
+msgid "Uses the saved map. Save your changes first. Variants keep their AliExpress link, so sync and orders work as before. Running it again changes nothing more."
+msgstr "保存したマップを使うので、先に変更を保存してください。バリエーションは AliExpress とのリンクを保つため、同期と注文はこれまでどおり動きます。もう一度実行しても何も変わりません。"
+
+#: includes/class-lafu-lantern-admin.php:1255
+msgid "Count products"
+msgstr "商品を数える"
+
+#: includes/class-lafu-lantern-admin.php:1257
+msgid "Apply to these products"
+msgstr "これらの商品に適用"
+
+#: includes/class-lafu-lantern-admin.php:1268
+msgid "Price and stock sync"
+msgstr "価格と在庫の同期"
+
+#: includes/class-lafu-lantern-admin.php:1269
+msgid "Sync stock"
+msgstr "在庫を同期"
+
+#: includes/class-lafu-lantern-admin.php:1269
+msgid "Stock follows AliExpress. A product AliExpress no longer sells goes out of stock; it is never deleted."
+msgstr "在庫は AliExpress に合わせて更新されます。AliExpress で販売終了した商品は在庫切れになり、削除されることはありません。"
+
+#: includes/class-lafu-lantern-admin.php:1270
+msgid "Sync prices"
+msgstr "価格を同期"
+
+#: includes/class-lafu-lantern-admin.php:1270
+msgid "Prices follow the AliExpress cost through your pricing rules. A product with a locked price never changes."
+msgstr "価格は価格ルールに沿って AliExpress の原価に合わせて更新されます。価格をロックした商品は変わりません。"
+
+#: includes/class-lafu-lantern-admin.php:1271
+msgid "Hold a price when the AliExpress cost jumps more than"
+msgstr "AliExpress の原価がこの割合を超えて変わったら価格を保留"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1274
+msgid "Never hold"
+msgstr "保留しない"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1274
+msgid "%d%%"
+msgstr "%d%%"
+
+#: includes/class-lafu-lantern-admin.php:1278
+msgid "A held price stays as it is and shows in the change log. Press Sync now on the product to take the new price."
+msgstr "保留した価格はそのまま残り、変更履歴に表示されます。新しい価格にするには商品の「今すぐ同期」を押してください。"
+
+#: includes/class-lafu-lantern-admin.php:1279
+msgid "Run every"
+msgstr "実行間隔"
+
+#. translators: %d: hours
+#: includes/class-lafu-lantern-admin.php:1282
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d 時間"
+
+#: includes/class-lafu-lantern-admin.php:1284
+msgid "Products per run"
+msgstr "1回あたりの商品数"
+
+#: includes/class-lafu-lantern-admin.php:1285
+msgid "A run never uses more than half of the requests left today, so searching and ordering always have room."
+msgstr "1回の実行で使うのは本日残りのリクエストの半分までなので、検索や発注の分は常に残ります。"
+
+#: includes/class-lafu-lantern-admin.php:1297
+msgid "Orders to AliExpress"
+msgstr "AliExpress への発注"
+
+#: includes/class-lafu-lantern-admin.php:1298
+msgid "Order on AliExpress by itself when an order is paid"
+msgstr "注文が支払われたら自動で AliExpress に発注する"
+
+#: includes/class-lafu-lantern-admin.php:1298
+msgid "You still pay each AliExpress order in your AliExpress account."
+msgstr "各 AliExpress 注文の支払いは、引き続き AliExpress アカウントで行います。"
+
+#: includes/class-lafu-lantern-admin.php:1302 includes/class-lafu-lantern-orders.php:173 assets/admin.js:1290 assets/product.js:121
+msgid "Shipping method"
+msgstr "配送方法"
+
+#: includes/class-lafu-lantern-admin.php:1304
+msgid "Cheapest with tracking"
+msgstr "追跡付きで最安"
+
+#: includes/class-lafu-lantern-admin.php:1305
+msgid "Cheapest"
+msgstr "最安"
+
+#: includes/class-lafu-lantern-admin.php:1306
+msgid "Fastest"
+msgstr "最速"
+
+#: includes/class-lafu-lantern-admin.php:1307
+msgid "The one saved on the product"
+msgstr "商品に保存されている方法"
+
+#: includes/class-lafu-lantern-admin.php:1310
+msgid "Note to the seller"
+msgstr "販売者へのメモ"
+
+#: includes/class-lafu-lantern-admin.php:1310
+msgid "e.g. \"No invoice or price in the parcel, please.\""
+msgstr "例：「荷物に請求書や価格を入れないでください。」"
+
+#: includes/class-lafu-lantern-admin.php:1311
+msgid "Your phone for AliExpress orders"
+msgstr "AliExpress 注文用の電話番号"
+
+#: includes/class-lafu-lantern-admin.php:1311
+msgid "Used when the customer gave none. AliExpress needs a phone on every order."
+msgstr "お客様が番号を入力しなかった場合に使います。AliExpress はすべての注文に電話番号が必要です。"
+
+#: includes/class-lafu-lantern-admin.php:1312
+msgid "Use my phone on every AliExpress order"
+msgstr "すべての AliExpress 注文に自分の番号を使う"
+
+#: includes/class-lafu-lantern-admin.php:1312
+msgid "Carrier texts (pickup code, last pickup day, customs) then come to you, not the customer. Forward them to the customer, or they may miss their parcel."
+msgstr "配送業者の SMS(受取コード、受取期限、税関)はお客様ではなくあなたに届きます。お客様に転送しないと、荷物を受け取り損ねる可能性があります。"
+
+#: includes/class-lafu-lantern-admin.php:1313
+msgid "Email me when an automatic order fails"
+msgstr "自動発注に失敗したらメールで知らせる"
+
+#: includes/class-lafu-lantern-admin.php:1326
+msgid "LAFU Lantern checks your AliExpress orders every hour. When a parcel gets its tracking number, the order gets a note and the number appears where you choose here."
+msgstr "LAFU Lantern は AliExpress 注文を1時間ごとに確認します。荷物に追跡番号が付くと、注文にメモが追加され、ここで選んだ場所に番号が表示されます。"
+
+#: includes/class-lafu-lantern-admin.php:1327
+msgid "Show tracking on the order page in My Account and in order emails"
+msgstr "マイアカウントの注文ページと注文メールに配送追跡を表示"
+
+#: includes/class-lafu-lantern-admin.php:1328
+msgid "Send the customer an \"on its way\" email"
+msgstr "お客様に「発送のお知らせ」メールを送る"
+
+#: includes/class-lafu-lantern-admin.php:1332
+msgid "Tracking links open"
+msgstr "追跡リンクの開き先"
+
+#: includes/class-lafu-lantern-admin.php:1336
+msgid "Cainiao (AliExpress)"
+msgstr "Cainiao (AliExpress)"
+
+#: includes/class-lafu-lantern-admin.php:1339
+msgid "Open the local carrier's page when Lantern knows the carrier"
+msgstr "Lantern が配送業者を判別できたら現地の配送業者のページを開く"
+
+#: includes/class-lafu-lantern-admin.php:1339
+msgid "Posti, Matkahuolto, PostNord, Bring, DHL, UPS, GLS, DPD. Other numbers open the site above."
+msgstr "Posti, Matkahuolto, PostNord, Bring, DHL, UPS, GLS, DPD. その他の番号は上のサイトで開きます。"
+
+#: includes/class-lafu-lantern-admin.php:1340
+msgid "Hide AliExpress and China in what customers see"
+msgstr "お客様に表示する内容で AliExpress と中国を隠す"
+
+#: includes/class-lafu-lantern-admin.php:1340
+msgid "Carrier names and tracking events without AliExpress, Cainiao, China or Chinese cities."
+msgstr "AliExpress、Cainiao、中国、中国の都市名を含まない配送業者名と追跡イベント。"
+
+#. translators: %s: plugin name, e.g. WooCommerce Shipment Tracking
+#: includes/class-lafu-lantern-admin.php:1344
+msgid "Add tracking numbers to %s"
+msgstr "追跡番号を %s に追加"
+
+#. translators: %s: plugin name, e.g. WooCommerce Shipment Tracking
+#: includes/class-lafu-lantern-admin.php:1344
+msgid "Every AliExpress parcel is added to the order's list there, a second parcel after the first. Customers still see each number once."
+msgstr "AliExpress の荷物はすべてそちらの注文リストに追加され、2 つ目の荷物は 1 つ目の後に続きます。お客様には各番号が 1 回だけ表示されます。"
+
+#: includes/class-lafu-lantern-admin.php:1349
+msgid "Mark the order Completed"
+msgstr "注文を「完了」にする"
+
+#: includes/class-lafu-lantern-admin.php:1351
+msgid "Myself"
+msgstr "自分で"
+
+#: includes/class-lafu-lantern-admin.php:1352
+msgid "When every parcel is sent"
+msgstr "すべての荷物が発送されたとき"
+
+#: includes/class-lafu-lantern-admin.php:1353
+msgid "When every parcel is delivered"
+msgstr "すべての荷物が配達されたとき"
+
+#. translators: %s: shortcode
+#: includes/class-lafu-lantern-admin.php:1357
+msgid "A tracking page for guests: put %s on any page. Customers enter their order number and email."
+msgstr "ゲスト向けの追跡ページ：任意のページに %s を配置します。お客様は注文番号とメールアドレスを入力します。"
+
+#: includes/class-lafu-lantern-admin.php:1358
+msgid "Edit the \"on its way\" email"
+msgstr "「発送のお知らせ」メールを編集"
+
+#: includes/class-lafu-lantern-admin.php:1371
+msgid "Show the delivery time on product pages"
+msgstr "商品ページに配送日数を表示"
+
+#: includes/class-lafu-lantern-admin.php:1371
+msgid "From the AliExpress shipping method, e.g. \"Delivery in 7–12 days\"."
+msgstr "AliExpress の配送方法から取得します。例：「7–12日でお届け」。"
+
+#: includes/class-lafu-lantern-admin.php:1382
+msgid "Move your products to LAFU Lantern"
+msgstr "LAFU Lantern に商品を移行"
+
+#: includes/class-lafu-lantern-admin.php:1383
+msgid "LAFU Lantern reads the other plugin's saved data and adds its own next to it. Nothing of the other plugin is changed or deleted, so you can go back. Start with a dry run."
+msgstr "LAFU Lantern は他のプラグインの保存データを読み取り、その横に独自のデータを追加します。他のプラグインのデータは変更も削除もされないため、元に戻せます。まずはテスト実行から始めてください。"
+
+#: includes/class-lafu-lantern-admin.php:1385
+msgid "No products from AliNext (Ali2Woo) or AliDropship were found in this shop."
+msgstr "このショップには AliNext (Ali2Woo) または AliDropship の商品が見つかりませんでした。"
+
+#: includes/class-lafu-lantern-admin.php:1392
+msgid "Dry run"
+msgstr "テスト実行"
+
+#: includes/class-lafu-lantern-admin.php:1393
+msgid "Move products"
+msgstr "商品を移行"
+
+#: includes/class-lafu-lantern-admin.php:1409
+msgid "Licence key"
+msgstr "ライセンスキー"
+
+#: includes/class-lafu-lantern-admin.php:1412
+msgid "You find it in your LAFU account under Licences."
+msgstr "LAFU アカウントの「ライセンス」で確認できます。"
+
+#: includes/class-lafu-lantern-admin.php:1412
+msgid "Open my account"
+msgstr "マイアカウントを開く"
+
+#: includes/class-lafu-lantern-admin.php:1413
+msgid "Save key"
+msgstr "キーを保存"
+
+#: includes/class-lafu-lantern-admin.php:1413 includes/class-lafu-lantern-admin.php:1423 assets/admin.js:472 assets/admin.js:944 assets/admin.js:1333
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: includes/class-lafu-lantern-admin.php:1417
+msgid "Paste an AliExpress token"
+msgstr "AliExpress トークンを貼り付け"
+
+#: includes/class-lafu-lantern-admin.php:1419
+msgid "Only when one-click sign-in is not possible, e.g. a token from your own AliExpress app."
+msgstr "ワンクリックのサインインができない場合のみ。例：ご自身の AliExpress アプリのトークン。"
+
+#: includes/class-lafu-lantern-admin.php:1420
+msgid "Access token"
+msgstr "アクセストークン"
+
+#: includes/class-lafu-lantern-admin.php:1421
+msgid "Refresh token"
+msgstr "リフレッシュトークン"
+
+#: includes/class-lafu-lantern-admin.php:1421
+msgid "optional"
+msgstr "任意"
+
+#: includes/class-lafu-lantern-admin.php:1422
+msgid "Valid until"
+msgstr "有効期限"
+
+#: includes/class-lafu-lantern-admin.php:1423
+msgid "Save token"
+msgstr "トークンを保存"
+
+#: includes/class-lafu-lantern-admin.php:1431 includes/class-lafu-lantern-orders.php:180
+msgid "Order on AliExpress"
+msgstr "AliExpress で注文"
+
+#: includes/class-lafu-lantern-admin.php:1435
+msgid "Import preview"
+msgstr "インポートのプレビュー"
+
+#: includes/class-lafu-lantern-admin.php:1436 assets/admin.js:1045 assets/admin.js:1170
+msgid "Loading…"
+msgstr "読み込み中…"
+
+#: includes/class-lafu-lantern-admin.php:1444
+msgid "No category"
+msgstr "カテゴリーなし"
+
+#: includes/class-lafu-lantern-admin.php:1486
+msgid "Licence removed from this shop."
+msgstr "このショップからライセンスを削除しました。"
+
+#: includes/class-lafu-lantern-admin.php:1502
+msgid "LAFU Lantern answered with an unexpected sign-in address. Try again in a moment."
+msgstr "LAFU Lantern から予期しないサインインアドレスが返されました。しばらくしてからもう一度お試しください。"
+
+#: includes/class-lafu-lantern-admin.php:1525
+msgid "Paste the access token."
+msgstr "アクセストークンを貼り付けてください。"
+
+#: includes/class-lafu-lantern-admin.php:1534
+msgid "Token saved."
+msgstr "トークンを保存しました。"
+
+#: includes/class-lafu-lantern-admin.php:1544
+msgid "AliExpress disconnected."
+msgstr "AliExpress との接続を解除しました。"
+
+#: includes/class-lafu-lantern-admin.php:1565
+msgid "The extension is disconnected."
+msgstr "拡張機能の接続を解除しました。"
+
+#: includes/class-lafu-lantern-admin.php:1613
+msgid "Pricing saved. New imports use it now; your products follow on the hourly sync. Use Apply to all products below to see the changes and apply them at once."
+msgstr "価格設定を保存しました。新しいインポートにはすぐに使われ、既存の商品は 1 時間ごとの同期で反映されます。下の「すべての商品に適用」で変更を確認し、まとめて適用できます。"
+
+#: includes/class-lafu-lantern-admin.php:1623
+msgid "Sync settings saved."
+msgstr "同期設定を保存しました。"
+
+#: includes/class-lafu-lantern-admin.php:1636
+msgid "Map saved. Lantern is looking for attributes again in the background."
+msgstr "マップを保存しました。Lantern がバックグラウンドで属性を再検索しています。"
+
+#: includes/class-lafu-lantern-admin.php:1638
+msgid "Map saved."
+msgstr "マップを保存しました。"
+
+#: includes/class-lafu-lantern-admin.php:1655
+msgid "Unknown settings section."
+msgstr "不明な設定セクションです。"
+
+#: includes/class-lafu-lantern-admin.php:1664
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: includes/class-lafu-lantern-api.php:42
+msgid "Enter your LAFU Lantern licence key first."
+msgstr "先に LAFU Lantern のライセンスキーを入力してください。"
+
+#: includes/class-lafu-lantern-api.php:54
+msgid "Connect your AliExpress account first."
+msgstr "先に AliExpress アカウントを接続してください。"
+
+#: includes/class-lafu-lantern-api.php:70
+msgid "LAFU Lantern could not be reached. Try again in a moment."
+msgstr "LAFU Lantern に接続できませんでした。しばらくしてからもう一度お試しください。"
+
+#: includes/class-lafu-lantern-api.php:74
+msgid "LAFU Lantern answered with something unexpected. Try again in a moment."
+msgstr "LAFU Lantern から予期しない応答がありました。しばらくしてからもう一度お試しください。"
+
+#: includes/class-lafu-lantern-api.php:84
+msgid "Something went wrong."
+msgstr "問題が発生しました。"
+
+#. translators: %d: number of attributes
+#: includes/class-lafu-lantern-attributes.php:519
+msgid "Attribute map applied. Attributes changed: %d."
+msgstr "属性マップを適用しました。変更した属性：%d"
+
+#. translators: %d: number of products
+#: includes/class-lafu-lantern-attributes.php:688
+msgid "Attribute map applied to products already in the shop. Products changed: %d."
+msgstr "ショップにある商品に属性マップを適用しました。変更した商品：%d"
+
+#: includes/class-lafu-lantern-bulk.php:100
+msgid "No products found on this store page."
+msgstr "このストアページに商品が見つかりません。"
+
+#: includes/class-lafu-lantern-bulk.php:140
+msgid "That store list has expired. Send it again from the browser extension."
+msgstr "このストアの一覧は期限切れです。ブラウザ拡張機能からもう一度送信してください。"
+
+#: includes/class-lafu-lantern-bulk.php:198
+msgid "Search for something first."
+msgstr "先に検索してください。"
+
+#: includes/class-lafu-lantern-bulk.php:203
+msgid "Pick a collection first."
+msgstr "先にコレクションを選んでください。"
+
+#: includes/class-lafu-lantern-bulk.php:216
+msgid "No AliExpress products found in that list."
+msgstr "その一覧に AliExpress の商品が見つかりません。"
+
+#: includes/class-lafu-lantern-bulk.php:225
+msgid "Unknown import source."
+msgstr "不明なインポート元です。"
+
+#: includes/class-lafu-lantern-bulk.php:358
+msgid "No import is running."
+msgstr "実行中のインポートはありません。"
+
+#. translators: 1: imported, 2: already in the shop, 3: failed
+#: includes/class-lafu-lantern-bulk.php:568
+msgid "Import all finished: %1$d imported, %2$d already in the shop, %3$d failed."
+msgstr "すべてインポート完了: %1$d 件インポート、%2$d 件はストアに登録済み、%3$d 件失敗。"
+
+#: includes/class-lafu-lantern-carriers.php:156 includes/class-lafu-lantern-carriers.php:159
+msgid "the origin country"
+msgstr "発送元の国"
+
+#: includes/class-lafu-lantern-email-shipped.php:37
+msgid "Order shipped (LAFU Lantern)"
+msgstr "注文発送 (LAFU Lantern)"
+
+#: includes/class-lafu-lantern-email-shipped.php:38
+msgid "Sent to the customer when a parcel from AliExpress gets its tracking number."
+msgstr "AliExpress からの荷物に追跡番号が付いたときにお客様に送信されます。"
+
+#: includes/class-lafu-lantern-email-shipped.php:56
+msgid "Your {site_title} order {order_number} is on its way"
+msgstr "{site_title} のご注文 {order_number} を発送しました"
+
+#: includes/class-lafu-lantern-email-shipped.php:65
+msgid "Your order is on its way"
+msgstr "ご注文の商品を発送しました"
+
+#: includes/class-lafu-lantern-email-shipped.php:74
+msgid "The tracking page may need a day before it shows the first scan."
+msgstr "追跡ページに最初の記録が表示されるまで1日ほどかかる場合があります。"
+
+#: includes/class-lafu-lantern-extension.php:110
+msgid "This connection code is only for the LAFU Lantern extension."
+msgstr "この接続コードは LAFU Lantern 拡張機能専用です。"
+
+#: includes/class-lafu-lantern-extension.php:231
+msgid "Too many wrong keys. Try again in 10 minutes."
+msgstr "誤ったコードが多すぎます。10 分後にもう一度お試しください。"
+
+#: includes/class-lafu-lantern-extension.php:233
+msgid "This connection code is not valid any more. Create a new one in LAFU Lantern > Settings > Connection."
+msgstr "この接続コードは無効になりました。LAFU Lantern > 設定 > 接続 で新しいコードを作成してください。"
+
+#: includes/class-lafu-lantern-importer.php:222
+msgid "Missing AliExpress product id."
+msgstr "AliExpress の商品 ID がありません。"
+
+#: includes/class-lafu-lantern-importer.php:266
+msgid "AliExpress lists no buyable variants for this product."
+msgstr "この商品には AliExpress で購入可能なバリアントがありません。"
+
+#: includes/class-lafu-lantern-importer.php:351
+msgid "WooCommerce could not save the product."
+msgstr "WooCommerce で商品を保存できませんでした。"
+
+#: includes/class-lafu-lantern-importer.php:418
+msgid "Imported from AliExpress and published."
+msgstr "AliExpress からインポートして公開しました。"
+
+#: includes/class-lafu-lantern-importer.php:418
+msgid "Imported from AliExpress as a draft."
+msgstr "AliExpress から下書きとしてインポートしました。"
+
+#: includes/class-lafu-lantern-license.php:119
+msgid "That does not look like a LAFU licence key. It starts with oma_lic_."
+msgstr "LAFU のライセンスキーではないようです。キーは oma_lic_ で始まります。"
+
+#: includes/class-lafu-lantern-license.php:133
+msgid "Licence saved."
+msgstr "ライセンスを保存しました。"
+
+#: includes/class-lafu-lantern-license.php:157
+msgid "This licence key was not found."
+msgstr "このライセンスキーは見つかりませんでした。"
+
+#: includes/class-lafu-lantern-license.php:158
+msgid "This licence is suspended."
+msgstr "このライセンスは停止されています。"
+
+#: includes/class-lafu-lantern-license.php:159
+msgid "This licence has expired."
+msgstr "このライセンスは期限切れです。"
+
+#: includes/class-lafu-lantern-license.php:160
+msgid "This key is for another LAFU product."
+msgstr "このキーは別の LAFU 製品用です。"
+
+#: includes/class-lafu-lantern-license.php:161
+msgid "All shops of this licence are in use. Free one in your LAFU account or upgrade."
+msgstr "このライセンスのショップ枠はすべて使用中です。LAFU アカウントで枠を空けるか、アップグレードしてください。"
+
+#: includes/class-lafu-lantern-license.php:162
+msgid "This licence belongs to another shop."
+msgstr "このライセンスは別のショップに属しています。"
+
+#: includes/class-lafu-lantern-license.php:164
+msgid "The licence could not be checked."
+msgstr "ライセンスを確認できませんでした。"
+
+#: includes/class-lafu-lantern-orders.php:127
+msgid "AliExpress (LAFU Lantern)"
+msgstr "AliExpress (LAFU Lantern)"
+
+#: includes/class-lafu-lantern-orders.php:148
+msgid "Check your AliExpress orders"
+msgstr "AliExpress 注文を確認"
+
+#: includes/class-lafu-lantern-orders.php:149
+msgid "Not ordered, try again"
+msgstr "未発注、再試行"
+
+#: includes/class-lafu-lantern-orders.php:155
+msgid "Customer tax ID (required in this country)"
+msgstr "顧客の納税者番号 (この国では必須)"
+
+#: includes/class-lafu-lantern-orders.php:155
+msgid "Customer tax or customs ID (helps customs)"
+msgstr "顧客の納税者番号または通関番号 (通関に役立ちます)"
+
+#: includes/class-lafu-lantern-orders.php:171
+msgid "This item has no AliExpress variant. Re-import the product."
+msgstr "この商品には AliExpress のバリアントがありません。商品を再インポートしてください。"
+
+#: includes/class-lafu-lantern-orders.php:174
+msgid "Loading shipping methods…"
+msgstr "配送方法を読み込み中…"
+
+#: includes/class-lafu-lantern-orders.php:181
+msgid "Places the order with your AliExpress account and the customer's address. You pay AliExpress as usual."
+msgstr "ご自身の AliExpress アカウントとお客様の住所で発注します。支払いはいつも通り AliExpress で行います。"
+
+#: includes/class-lafu-lantern-orders.php:183
+msgid "You can order on AliExpress once this order is paid."
+msgstr "この注文が支払われると、AliExpress で発注できます。"
+
+#: includes/class-lafu-lantern-orders.php:189
+msgid "Check status now"
+msgstr "今すぐステータスを確認"
+
+#: includes/class-lafu-lantern-orders.php:207
+msgid "Not checked yet"
+msgstr "未確認"
+
+#. translators: %s: AliExpress order number
+#: includes/class-lafu-lantern-orders.php:209
+msgid "AliExpress %s"
+msgstr "AliExpress %s"
+
+#. translators: %s: time left, e.g. "2 hours"
+#: includes/class-lafu-lantern-orders.php:215
+msgid "closes in %s"
+msgstr "あと %s で終了"
+
+#: includes/class-lafu-lantern-orders.php:225
+msgid "AliExpress view"
+msgstr "AliExpress 表示"
+
+#: includes/class-lafu-lantern-orders.php:250
+msgid "Waiting for your payment"
+msgstr "お支払い待ち"
+
+#: includes/class-lafu-lantern-orders.php:251 includes/class-lafu-lantern-orders.php:1165
+msgid "Seller is preparing"
+msgstr "販売者が準備中"
+
+#: includes/class-lafu-lantern-orders.php:252
+msgid "Partly shipped"
+msgstr "一部発送済み"
+
+#: includes/class-lafu-lantern-orders.php:253 includes/class-lafu-lantern-orders.php:1166
+msgid "Shipped"
+msgstr "発送済み"
+
+#: includes/class-lafu-lantern-orders.php:254
+msgid "Completed"
+msgstr "完了"
+
+#: includes/class-lafu-lantern-orders.php:255 includes/class-lafu-lantern-orders.php:1168
+msgid "Closed"
+msgstr "クローズ"
+
+#: includes/class-lafu-lantern-orders.php:256
+msgid "Being cancelled"
+msgstr "キャンセル処理中"
+
+#: includes/class-lafu-lantern-orders.php:257 includes/class-lafu-lantern-orders.php:1162
+msgid "Needs attention"
+msgstr "要対応"
+
+#: includes/class-lafu-lantern-orders.php:339
+msgid "The order is not paid yet."
+msgstr "この注文はまだ支払われていません。"
+
+#: includes/class-lafu-lantern-orders.php:342 includes/class-lafu-lantern-orders.php:393
+msgid "The last attempt may have reached AliExpress. Check your AliExpress orders, then press \"Not ordered, try again\" on the order."
+msgstr "前回の試行が AliExpress に届いている可能性があります。AliExpress 注文を確認してから、注文の「未発注、再試行」を押してください。"
+
+#: includes/class-lafu-lantern-orders.php:346
+msgid "This order is being sent to AliExpress right now."
+msgstr "この注文は現在 AliExpress に送信中です。"
+
+#: includes/class-lafu-lantern-orders.php:411
+msgid "An item has no AliExpress variant. Sync or re-import the product."
+msgstr "AliExpress のバリアントがない商品があります。商品を同期または再インポートしてください。"
+
+#. translators: %s: product name
+#: includes/class-lafu-lantern-orders.php:419
+msgid "%s: AliExpress is busy for this product (asked too often). This passes in a few minutes; try again then."
+msgstr "%s: この商品について AliExpress が混雑しています（問い合わせが多すぎます）。数分で解消されるので、その後もう一度お試しください。"
+
+#: includes/class-lafu-lantern-orders.php:433
+msgid "AliExpress offers no shipping for an item to this address."
+msgstr "この住所へは AliExpress で配送できない商品があります。"
+
+#: includes/class-lafu-lantern-orders.php:450
+msgid "Every AliExpress item of this order is already ordered."
+msgstr "この注文の AliExpress 商品はすべて発注済みです。"
+
+#: includes/class-lafu-lantern-orders.php:475
+msgid "AliExpress did not answer in time, so the order may or may not be placed. Check your AliExpress orders before you try again."
+msgstr "AliExpress から時間内に応答がなかったため、発注されたかどうか不明です。再試行する前に AliExpress 注文を確認してください。"
+
+#: includes/class-lafu-lantern-orders.php:482
+msgid "AliExpress returned an order that is already linked to this order, so nothing new was placed. Try again; if it repeats, order the item on AliExpress by hand."
+msgstr "AliExpress がこの注文に既に紐づいている注文を返したため、新しい注文はされていません。もう一度お試しください。繰り返す場合は AliExpress で手動で注文してください。"
+
+#. translators: %s: AliExpress order numbers
+#: includes/class-lafu-lantern-orders.php:516 assets/admin.js:1350
+msgid "Ordered on AliExpress: %s. Pay it in your AliExpress account."
+msgstr "AliExpress で発注しました：%s。AliExpress アカウントで支払ってください。"
+
+#. translators: %s: country name
+#: includes/class-lafu-lantern-orders.php:536
+msgid "AliExpress cannot deliver this to %s right now: the variant is sold out or the seller does not ship there. Leave it out and order the rest, or find it from another seller."
+msgstr "AliExpress は現在 %s へこれを配送できません。バリエーションが売り切れか、出品者がそこへ発送していません。外して残りを注文するか、別の出品者で探してください。"
+
+#: includes/class-lafu-lantern-orders.php:539
+msgid "AliExpress no longer sells this product."
+msgstr "AliExpress はこの商品の販売を終了しました。"
+
+#: includes/class-lafu-lantern-orders.php:542
+msgid "Sold out on AliExpress."
+msgstr "AliExpress で売り切れ。"
+
+#: includes/class-lafu-lantern-orders.php:569
+msgid "No AliExpress variant linked. Sync or re-import the product."
+msgstr "AliExpress のバリエーションが紐づいていません。同期するか再取り込みしてください。"
+
+#: includes/class-lafu-lantern-orders.php:595
+msgid "Sold out on AliExpress. Leave it out and order the rest, or find it from another seller."
+msgstr "AliExpress で売り切れ。外して残りを注文するか、別の出品者で探してください。"
+
+#. translators: 1: product name, 2: shipping method code, 3: method picked now
+#: includes/class-lafu-lantern-orders.php:654
+msgid "%1$s: the usual shipping (%2$s) is no longer offered; AliExpress now offers %3$s. Check the shipping and order by hand."
+msgstr "%1$s: いつもの配送方法（%2$s）は提供されなくなり、AliExpress は現在 %3$s を提供しています。配送を確認して手動で注文してください。"
+
+#. translators: 1: product name, 2: shipping fee now, 3: shipping fee before
+#: includes/class-lafu-lantern-orders.php:658
+msgid "%1$s: shipping now costs %2$s instead of %3$s. Check the price and order by hand."
+msgstr "%1$s: 送料が %3$s から %2$s に上がりました。価格を確認して手動で注文してください。"
+
+#: includes/class-lafu-lantern-orders.php:681 assets/admin.js:1347 assets/admin.js:1501
+msgid "The order failed."
+msgstr "注文に失敗しました。"
+
+#. translators: %s: reason
+#: includes/class-lafu-lantern-orders.php:684
+msgid "AliExpress order failed: %s"
+msgstr "AliExpress への発注に失敗しました：%s"
+
+#: includes/class-lafu-lantern-orders.php:875
+msgid "name"
+msgstr "氏名"
+
+#: includes/class-lafu-lantern-orders.php:876
+msgid "street address"
+msgstr "住所"
+
+#: includes/class-lafu-lantern-orders.php:877
+msgid "city"
+msgstr "市区町村"
+
+#: includes/class-lafu-lantern-orders.php:878
+msgid "postcode"
+msgstr "郵便番号"
+
+#: includes/class-lafu-lantern-orders.php:879
+msgid "country"
+msgstr "国"
+
+#: includes/class-lafu-lantern-orders.php:880
+msgid "phone"
+msgstr "電話番号"
+
+#. translators: %s: missing fields, e.g. "city, phone"
+#: includes/class-lafu-lantern-orders.php:900
+msgid "The shipping address has no %s."
+msgstr "配送先住所に次の項目がありません：%s。"
+
+#: includes/class-lafu-lantern-orders.php:902
+msgid "Add the phone to the order, or set a phone to use under Settings > Orders."
+msgstr "注文に電話番号を追加するか、設定 > 注文で使用する電話番号を設定してください。"
+
+#: includes/class-lafu-lantern-orders.php:907
+msgid "AliExpress accepts Latin letters only. Write the shipping address of this order in Latin letters (e.g. Cyrillic or Chinese characters are not accepted)."
+msgstr "AliExpress はラテン文字のみ受け付けます。この注文の配送先住所をラテン文字で入力してください (キリル文字や漢字などは使えません)。"
+
+#: includes/class-lafu-lantern-orders.php:912
+msgid "AliExpress needs the customer's tax ID for this country (Brazil: CPF or CNPJ, Chile: RUT). Type it in the box above."
+msgstr "この国では AliExpress に顧客の納税者番号が必要です (ブラジル: CPF または CNPJ、チリ: RUT)。上の欄に入力してください。"
+
+#. translators: 1: time, 2: try number, 3: number of tries
+#: includes/class-lafu-lantern-orders.php:956
+msgid "LAFU Lantern tries the AliExpress order again at %1$s (retry %2$d of %3$d). If the shipping has changed by then, it stops and tells you."
+msgstr "LAFU Lantern は %1$s に AliExpress の注文を再試行します（%3$d 回中 %2$d 回目）。それまでに配送が変わっていた場合は停止してお知らせします。"
+
+#. translators: 1: reason, 2: number of tries
+#: includes/class-lafu-lantern-orders.php:973
+msgid "%1$s Stopped after %2$d automatic retries; order it by hand."
+msgstr "%1$s 自動再試行 %2$d 回の後に停止しました。手動で注文してください。"
+
+#. translators: %s: order number
+#: includes/class-lafu-lantern-orders.php:985
+msgid "Order %s could not be sent to AliExpress"
+msgstr "注文 %s を AliExpress に送信できませんでした"
+
+#. translators: 1: reason, 2: link to the order
+#: includes/class-lafu-lantern-orders.php:988
+msgid "LAFU Lantern could not order this on AliExpress:\n\n%1$s\n\nOpen the order: %2$s"
+msgstr "LAFU Lantern はこの注文を AliExpress で発注できませんでした：\n\n%1$s\n\n注文を開く：%2$s"
+
+#: includes/class-lafu-lantern-orders.php:1003
+msgid "Order on AliExpress (LAFU Lantern)"
+msgstr "AliExpress で発注 (LAFU Lantern)"
+
+#. translators: 1: orders sent, 2: orders that failed
+#: includes/class-lafu-lantern-orders.php:1055
+msgid "LAFU Lantern: %1$d orders sent to AliExpress, %2$d failed (see the order notes)."
+msgstr "LAFU Lantern：%1$d 件の注文を AliExpress に送信、%2$d 件が失敗しました(注文メモを参照)。"
+
+#: includes/class-lafu-lantern-orders.php:1161
+msgid "To order"
+msgstr "発注待ち"
+
+#: includes/class-lafu-lantern-orders.php:1163
+msgid "Waiting for customer payment"
+msgstr "お客様の支払い待ち"
+
+#: includes/class-lafu-lantern-orders.php:1167 includes/class-lafu-lantern-tracking.php:499
+msgid "Delivered"
+msgstr "配達済み"
+
+#: includes/class-lafu-lantern-product-tab.php:77
+msgid "never"
+msgstr "なし"
+
+#. translators: %s: time, e.g. "2 hours"
+#: includes/class-lafu-lantern-product-tab.php:80
+msgid "%s ago"
+msgstr "%s前"
+
+#: includes/class-lafu-lantern-product-tab.php:94 includes/class-lafu-lantern-rest.php:521
+msgid "This product is not linked to AliExpress."
+msgstr "この商品は AliExpress に紐づいていません。"
+
+#: includes/class-lafu-lantern-product-tab.php:95
+msgid "Link to an AliExpress product"
+msgstr "AliExpress の商品に紐づける"
+
+#: includes/class-lafu-lantern-product-tab.php:95
+msgid "Link it"
+msgstr "紐づける"
+
+#: includes/class-lafu-lantern-product-tab.php:123
+msgid "AliExpress product"
+msgstr "AliExpress の商品"
+
+#: includes/class-lafu-lantern-product-tab.php:126
+msgid "Seller"
+msgstr "出品者"
+
+#: includes/class-lafu-lantern-product-tab.php:128
+msgid "Last sync"
+msgstr "最終同期"
+
+#: includes/class-lafu-lantern-product-tab.php:130
+msgid "Moved from"
+msgstr "移行元"
+
+#: includes/class-lafu-lantern-product-tab.php:133 assets/admin.js:1091
+msgid "Sync now"
+msgstr "今すぐ同期"
+
+#: includes/class-lafu-lantern-product-tab.php:137
+msgid "This product"
+msgstr "この商品"
+
+#: includes/class-lafu-lantern-product-tab.php:138
+msgid "Sync with AliExpress"
+msgstr "AliExpress と同期"
+
+#: includes/class-lafu-lantern-product-tab.php:138
+msgid "Off: Lantern leaves this product alone."
+msgstr "オフ: Lantern はこの商品を変更しません。"
+
+#: includes/class-lafu-lantern-product-tab.php:139
+msgid "Keep my prices"
+msgstr "自分の価格を維持"
+
+#: includes/class-lafu-lantern-product-tab.php:139
+msgid "Prices never change from sync. Single variants can be locked below."
+msgstr "同期で価格は変わりません。個別のバリエーションは下でロックできます。"
+
+#: includes/class-lafu-lantern-product-tab.php:140
+msgid "Keep my stock"
+msgstr "自分の在庫を維持"
+
+#: includes/class-lafu-lantern-product-tab.php:140
+msgid "Stock never changes from sync, e.g. while you sell your own units."
+msgstr "同期で在庫は変わりません。自分の在庫を販売しているときなどに。"
+
+#: includes/class-lafu-lantern-product-tab.php:143
+msgid "Stock sync is off in the settings."
+msgstr "設定で在庫の同期がオフになっています。"
+
+#: includes/class-lafu-lantern-product-tab.php:146
+msgid "Price sync is off in the settings."
+msgstr "設定で価格の同期がオフになっています。"
+
+#: includes/class-lafu-lantern-product-tab.php:154
+msgid "Shipping from AliExpress"
+msgstr "AliExpress からの配送"
+
+#. translators: 1: fewest days, 2: most days
+#. translators: 1: fewest delivery days, 2: most delivery days
+#: includes/class-lafu-lantern-product-tab.php:157 assets/admin.js:401 assets/admin.js:405 assets/admin.js:1292 assets/admin.js:1455 assets/product.js:132
+msgid "%1$d–%2$d days"
+msgstr "%1$d–%2$d 日"
+
+#: includes/class-lafu-lantern-product-tab.php:160
+msgid "The rule from your order settings picks it."
+msgstr "注文設定のルールで選ばれます。"
+
+#: includes/class-lafu-lantern-product-tab.php:162
+msgid "See shipping options"
+msgstr "配送オプションを見る"
+
+#: includes/class-lafu-lantern-product-tab.php:166
+msgid "Variants"
+msgstr "バリエーション"
+
+#: includes/class-lafu-lantern-product-tab.php:166
+msgid "Price and stock"
+msgstr "価格と在庫"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Variant"
+msgstr "バリアント"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335 assets/admin.js:374
+msgid "Your price"
+msgstr "販売価格"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Cost"
+msgstr "原価"
+
+#: includes/class-lafu-lantern-product-tab.php:168
+msgid "Margin"
+msgstr "利益率"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Stock"
+msgstr "在庫"
+
+#: includes/class-lafu-lantern-product-tab.php:168 includes/class-lafu-lantern-product-tab.php:193 assets/admin.js:1086
+msgid "Lock price"
+msgstr "価格をロック"
+
+#: includes/class-lafu-lantern-product-tab.php:179 assets/admin.js:353
+msgid "Standard"
+msgstr "標準"
+
+#. translators: %s: AliExpress variant id
+#: includes/class-lafu-lantern-product-tab.php:182
+msgid "AliExpress variant %s"
+msgstr "AliExpress のバリエーション %s"
+
+#. translators: %s: AliExpress variant id
+#: includes/class-lafu-lantern-product-tab.php:182
+msgid "No AliExpress variant yet, matched on the next sync"
+msgstr "AliExpress のバリエーションはまだありません。次回の同期で照合されます"
+
+#. translators: 1: price now, 2: new price
+#: includes/class-lafu-lantern-product-tab.php:185
+msgid "Price held: would change %1$s → %2$s. Sync now takes the new price."
+msgstr "価格を保留: %1$s → %2$s に変わる予定です。「今すぐ同期」で新しい価格になります。"
+
+#. translators: 1: old cost, 2: new cost
+#: includes/class-lafu-lantern-product-tab.php:188
+msgid "Price held: AliExpress cost %1$s → %2$s. Sync now takes the new price."
+msgstr "価格を保持: AliExpress の原価 %1$s → %2$s。「今すぐ同期」で新しい価格になります。"
+
+#: includes/class-lafu-lantern-product-tab.php:196
+msgid "Cost is what AliExpress charges you: the price at the last sync with shipping, VAT and duty as set in Pricing. Margin is what is left of your price after your own VAT and that cost."
+msgstr "原価は AliExpress から請求される金額で、価格設定に従い送料、VAT、関税を含む前回同期時の価格です。利益は、販売価格から自分の VAT とその原価を引いた残りです。"
+
+#: includes/class-lafu-lantern-product-tab.php:200 includes/class-lafu-lantern-product-tab.php:202
+msgid "Change supplier"
+msgstr "仕入先を変更"
+
+#: includes/class-lafu-lantern-product-tab.php:201
+msgid "Seller gone or too expensive? Link this product to another AliExpress product. Title, description, images, reviews and sales stay. Every variant must match, or nothing changes. Open orders get a note and order from the new seller."
+msgstr "出品者がいなくなった、または高すぎる？この商品を別の AliExpress 商品に紐づけます。タイトル、説明、画像、レビュー、販売実績はそのままです。すべてのバリエーションが一致しないと何も変わりません。未処理の注文にはメモが付き、新しい出品者から注文されます。"
+
+#: includes/class-lafu-lantern-product-tab.php:202
+msgid "New AliExpress product link"
+msgstr "新しい AliExpress 商品のリンク"
+
+#: includes/class-lafu-lantern-product-tab.php:287
+msgid "Paste an AliExpress product link."
+msgstr "AliExpress の商品リンクを貼り付けてください。"
+
+#. translators: %d: product id
+#: includes/class-lafu-lantern-product-tab.php:292
+msgid "That AliExpress product is already linked to product #%d."
+msgstr "その AliExpress 商品はすでに商品 #%d に紐づいています。"
+
+#. translators: %s: variant names
+#: includes/class-lafu-lantern-product-tab.php:320
+msgid "Nothing was changed: the new product has no match for %s. Pick a product that has every variant."
+msgstr "何も変更されていません: 新しい商品に %s に一致するものがありません。すべてのバリエーションがある商品を選んでください。"
+
+#. translators: 1: old seller, 2: new seller
+#: includes/class-lafu-lantern-product-tab.php:343
+msgid "Supplier changed from %1$s to %2$s."
+msgstr "仕入先を %1$s から %2$s に変更しました。"
+
+#. translators: 1: seller, 2: number of variants
+#: includes/class-lafu-lantern-product-tab.php:348
+msgid "Now sold from %1$s: %2$d variant matched. Reloading…"
+msgid_plural "Now sold from %1$s: all %2$d variants matched. Reloading…"
+msgstr[0] "%1$s から販売中: %2$d 件のバリエーションが一致しました。再読み込み中…"
+
+#. translators: 1: item, 2: seller, 3: AliExpress product id
+#: includes/class-lafu-lantern-product-tab.php:410
+msgid "Lantern: supplier changed for \"%1$s\" to %2$s (AliExpress %3$s). It will be ordered from the new supplier."
+msgstr "Lantern: 「%1$s」の仕入先を %2$s (AliExpress %3$s) に変更しました。新しい仕入先から注文されます。"
+
+#. translators: 1: prices changed, 2: prices held
+#: includes/class-lafu-lantern-reprice.php:333
+msgid "Pricing applied to all products: %1$d prices changed, %2$d held for your review."
+msgstr "すべての商品に価格設定を適用しました: %1$d 件の価格を変更、%2$d 件を確認用に保留。"
+
+#: includes/class-lafu-lantern-rest.php:242
+msgid "Paste an AliExpress product link or number."
+msgstr "AliExpress の商品リンクまたは番号を貼り付けてください。"
+
+#. translators: %s: country name
+#: includes/class-lafu-lantern-rest.php:324
+msgid "This seller does not deliver to %s. Customers there could not get it."
+msgstr "この出品者は %s へ配送していません。そこのお客様は受け取れません。"
+
+#: includes/class-lafu-lantern-rest.php:471
+msgid "Product not found."
+msgstr "商品が見つかりません。"
+
+#: includes/class-lafu-lantern-rest.php:708
+msgid "You cannot edit this product."
+msgstr "この商品は編集できません。"
+
+#: includes/class-lafu-lantern-rest.php:722 includes/class-lafu-lantern-rest.php:745 includes/class-lafu-lantern-rest.php:766 includes/class-lafu-lantern-rest.php:846 includes/class-lafu-lantern-rest.php:863
+msgid "Order not found."
+msgstr "注文が見つかりません。"
+
+#: includes/class-lafu-lantern-rest.php:849
+msgid "Checked on AliExpress: not ordered. The order can be sent again."
+msgstr "AliExpress で確認しました：未発注です。注文を再送信できます。"
+
+#: includes/class-lafu-lantern-rest.php:875
+msgid "Daily limit reached. Try again tomorrow."
+msgstr "1日の上限に達しました。明日もう一度お試しください。"
+
+#: includes/class-lafu-lantern-rest.php:875
+msgid "Status updated."
+msgstr "ステータスを更新しました。"
+
+#: includes/class-lafu-lantern-rest.php:899 includes/class-lafu-lantern-rest.php:913 includes/class-lafu-lantern-rest.php:928
+msgid "Unknown plugin."
+msgstr "不明なプラグインです。"
+
+#: includes/class-lafu-lantern-rest.php:940
+msgid "You can now deactivate the old plugin on the Plugins screen. Its data is kept, so you can go back."
+msgstr "プラグイン画面で古いプラグインを無効化できます。データは残っているため、元に戻せます。"
+
+#. translators: %d: days
+#: includes/class-lafu-lantern-storefront.php:60
+msgid "Delivery in about %d day"
+msgid_plural "Delivery in about %d days"
+msgstr[0] "約 %d 日でお届け"
+
+#. translators: 1: fewest days, 2: most days
+#: includes/class-lafu-lantern-storefront.php:63
+msgid "Delivery in %1$d–%2$d days"
+msgstr "%1$d–%2$d 日でお届け"
+
+#: includes/class-lafu-lantern-sync.php:245
+msgid "Sync failed."
+msgstr "同期に失敗しました。"
+
+#: includes/class-lafu-lantern-sync.php:295
+msgid "no longer on AliExpress, out of stock"
+msgstr "AliExpress で販売終了、在庫切れ"
+
+#. translators: 1: item, 2: price now, 3: new price
+#: includes/class-lafu-lantern-sync.php:304
+msgid "%1$s: price would change %2$s → %3$s, more than your limit, so it was kept. Press Sync now on the product, or Apply to all products in Pricing, to take it."
+msgstr "%1$s: 価格が %2$s → %3$s に変わり上限を超えるため、元の価格を保持しました。新しい価格にするには、商品の「今すぐ同期」か、価格設定の「すべての商品に適用」を押してください。"
+
+#. translators: 1: item, 2: old price, 3: new price
+#: includes/class-lafu-lantern-sync.php:328
+msgid "%1$s: price %2$s → %3$s"
+msgstr "%1$s：価格 %2$s → %3$s"
+
+#. translators: 1: item, 2: new stock
+#: includes/class-lafu-lantern-sync.php:332
+msgid "%1$s: stock %2$d"
+msgstr "%1$s：在庫 %2$d"
+
+#: includes/class-lafu-lantern-sync.php:451
+msgid "AliExpress no longer sells this product. It is out of stock."
+msgstr "AliExpress でこの商品の販売が終了しました。在庫切れになっています。"
+
+#. translators: 1: AliExpress order number, 2: tracking numbers
+#: includes/class-lafu-lantern-tracking.php:328
+msgid "AliExpress order %1$s shipped. Tracking: %2$s"
+msgstr "AliExpress 注文 %1$s が発送されました。追跡番号：%2$s"
+
+#: includes/class-lafu-lantern-tracking.php:467
+msgid "Every AliExpress parcel is delivered."
+msgstr "すべての AliExpress の荷物が配達されました。"
+
+#: includes/class-lafu-lantern-tracking.php:467
+msgid "Every AliExpress parcel is on its way."
+msgstr "すべての AliExpress の荷物が発送されました。"
+
+#: includes/class-lafu-lantern-tracking.php:496
+msgid "Being prepared"
+msgstr "準備中"
+
+#: includes/class-lafu-lantern-tracking.php:497
+msgid "On its way"
+msgstr "配送中"
+
+#: includes/class-lafu-lantern-tracking.php:498
+msgid "Ready for pick-up"
+msgstr "受け取り可能"
+
+#: includes/class-lafu-lantern-tracking.php:542
+msgid "Your parcel"
+msgid_plural "Your parcels"
+msgstr[0] "お荷物"
+
+#. translators: %s: date
+#: includes/class-lafu-lantern-tracking.php:552
+msgid "Estimated delivery %s"
+msgstr "お届け予定日 %s"
+
+#: includes/class-lafu-lantern-tracking.php:557 includes/class-lafu-lantern-tracking.php:614 includes/class-lafu-lantern-tracking.php:623
+msgid "Tracking number"
+msgid_plural "Tracking numbers"
+msgstr[0] "追跡番号"
+
+#: includes/class-lafu-lantern-tracking.php:560
+msgid "Carrier"
+msgstr "配送業者"
+
+#: includes/class-lafu-lantern-tracking.php:573
+msgid "All tracking events"
+msgstr "すべての配送履歴"
+
+#: includes/class-lafu-lantern-tracking.php:679
+msgid "The form expired. Try again."
+msgstr "フォームの有効期限が切れました。もう一度お試しください。"
+
+#: includes/class-lafu-lantern-tracking.php:681
+msgid "Too many tries. Wait a minute and try again."
+msgstr "試行回数が多すぎます。1分待ってからもう一度お試しください。"
+
+#: includes/class-lafu-lantern-tracking.php:686
+msgid "No order matches that number and email."
+msgstr "その番号とメールアドレスに一致する注文はありません。"
+
+#: includes/class-lafu-lantern-tracking.php:694
+msgid "Order number"
+msgstr "注文番号"
+
+#: includes/class-lafu-lantern-tracking.php:695
+msgid "Email used for the order"
+msgstr "注文時のメールアドレス"
+
+#: includes/class-lafu-lantern-tracking.php:696
+msgid "Track my order"
+msgstr "注文を追跡"
+
+#. translators: %s: order status
+#: includes/class-lafu-lantern-tracking.php:706
+msgid "Your order is %s. The tracking number shows here as soon as the parcel is sent."
+msgstr "ご注文のステータス：%s。荷物が発送されるとすぐに、ここに追跡番号が表示されます。"
+
+#: includes/class-lafu-lantern-updater.php:220
+msgid "Dropshipping for AliExpress: search, import, price and stock sync, orders."
+msgstr "AliExpress ドロップシッピング：検索、インポート、価格と在庫の同期、注文。"
+
+#: includes/class-lafu-lantern-updater.php:221
+msgid "No changes listed."
+msgstr "変更点はありません。"
+
+#: includes/class-lafu-lantern-updater.php:224
+msgid "Automatic updates come with a valid LAFU Lantern licence. Add or renew your licence key under Lantern → Connection, or download the new version from your LAFU account."
+msgstr "自動更新には有効な LAFU Lantern ライセンスが必要です。Lantern → 接続 でライセンスキーを追加または更新するか、LAFU アカウントから新しいバージョンをダウンロードしてください。"
+
+#: includes/class-lafu-lantern-updater.php:255
+msgid "This site has no valid LAFU Lantern licence, so the update cannot be installed automatically. Download it from your LAFU account."
+msgstr "このサイトには有効な LAFU Lantern ライセンスがないため、更新を自動でインストールできません。LAFU アカウントからダウンロードしてください。"
+
+#: includes/class-lafu-lantern-updater.php:258
+msgid "The update could not be checked, so it was not installed. Try again later."
+msgstr "更新を確認できなかったため、インストールされませんでした。後でもう一度お試しください。"
+
+#: includes/class-lafu-lantern-updater.php:267
+msgid "The downloaded update did not match its checksum and was not installed."
+msgstr "ダウンロードした更新のチェックサムが一致しなかったため、インストールされませんでした。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:33
+msgid "AliDropship"
+msgstr "AliDropship"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:141
+msgid "Price rules are not moved from AliDropship. Set them in Pricing."
+msgstr "価格ルールは AliDropship から移行されません。「価格設定」で設定してください。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:142
+msgid "Variant ids are filled in by the first sync. Order history stays in AliDropship."
+msgstr "バリアント ID は最初の同期で入力されます。注文履歴は AliDropship に残ります。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:41
+msgid "AliNext (Ali2Woo)"
+msgstr "AliNext (Ali2Woo)"
+
+#. translators: %d: number of rules
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:110
+msgid "%d price rule moves to LAFU Lantern pricing."
+msgid_plural "%d price rules move to LAFU Lantern pricing."
+msgstr[0] "%d 件の価格ルールが LAFU Lantern の価格設定に移行されます。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:112
+msgid "Your AliExpress connection moves over (no new sign-in needed)."
+msgstr "AliExpress の接続も移行されます(再サインイン不要)。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:112
+msgid "No AliExpress connection found in AliNext. Connect AliExpress in LAFU Lantern after the migration."
+msgstr "AliNext に AliExpress の接続が見つかりません。移行後に LAFU Lantern で AliExpress に接続してください。"
+
+#. translators: %d: variations
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:117
+msgid "%d variation has no AliExpress variant id. It keeps its price but cannot be ordered until the product is re-imported."
+msgid_plural "%d variations have no AliExpress variant id. They keep their prices but cannot be ordered until the products are re-imported."
+msgstr[0] "%d 件のバリエーションに AliExpress のバリアント ID がありません。価格はそのままですが、商品を再インポートするまで発注できません。"
+
+#. translators: %d: products
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:121
+msgid "%d product had syncing turned off in AliNext and stays off."
+msgid_plural "%d products had syncing turned off in AliNext and stay off."
+msgstr[0] "AliNext で同期がオフになっていた %d 件の商品は、オフのままになります。"
+
+#. translators: %d: order items
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:277
+msgid "%d ordered item keeps its AliExpress order number."
+msgid_plural "%d ordered items keep their AliExpress order numbers."
+msgstr[0] "発注済みの %d 件の商品は AliExpress の注文番号を保持します。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:282
+msgid "Price rules moved. Prices stay as they were; turn on the EU duty and rounding in Pricing when you are ready."
+msgstr "価格ルールを移行しました。価格はそのままです。準備ができたら「価格設定」で EU 関税と端数処理をオンにしてください。"
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:287
+msgid "AliExpress connection moved."
+msgstr "AliExpress の接続を移行しました。"
+
+#. translators: %s: customer first name
+#: templates/emails/lafu-lantern-shipped.php:22 templates/emails/plain/lafu-lantern-shipped.php:22
+msgid "Hi %s,"
+msgstr "%s 様"
+
+#. translators: %s: order number
+#: templates/emails/lafu-lantern-shipped.php:26 templates/emails/plain/lafu-lantern-shipped.php:28
+msgid "More of your order %s is on its way. Here is every parcel so far:"
+msgstr "ご注文 %s の別の荷物が発送されました。これまでのすべての荷物:"
+
+#. translators: %s: order number
+#: templates/emails/lafu-lantern-shipped.php:30 templates/emails/plain/lafu-lantern-shipped.php:28
+msgid "Good news: a parcel of your order %s is on its way."
+msgid_plural "Good news: parcels of your order %s are on their way."
+msgstr[0] "うれしいお知らせです。ご注文 %s のお荷物を発送しました。"
+
+#: assets/admin.js:28 assets/admin.js:1904
+msgid "The request failed. Check your connection and try again."
+msgstr "リクエストに失敗しました。接続を確認してもう一度お試しください。"
+
+#: assets/admin.js:117
+msgid "Copied."
+msgstr "コピーしました。"
+
+#. translators: %s: product title
+#: assets/admin.js:132
+msgid "Select %s"
+msgstr "%s を選択"
+
+#: assets/admin.js:142
+msgid "In your shop"
+msgstr "ショップに登録済み"
+
+#. translators: %s: AliExpress price
+#: assets/admin.js:153
+msgid "Cost %s"
+msgstr "原価 %s"
+
+#. translators: %s: number of orders
+#: assets/admin.js:158 assets/admin.js:254
+msgid "%s sold"
+msgstr "%s 件販売"
+
+#: assets/admin.js:165
+msgid "All products of this store"
+msgstr "このストアのすべての商品"
+
+#: assets/admin.js:175
+msgid "Preview & import"
+msgstr "プレビューしてインポート"
+
+#: assets/admin.js:201
+msgid "Loading from AliExpress…"
+msgstr "AliExpress から読み込み中…"
+
+#: assets/admin.js:205 assets/admin.js:1263
+msgid "AliExpress did not answer."
+msgstr "AliExpress から応答がありませんでした。"
+
+#: assets/admin.js:221
+msgid "Images to import"
+msgstr "取り込む画像"
+
+#: assets/admin.js:228
+msgid "Main image"
+msgstr "メイン画像"
+
+#: assets/admin.js:228
+msgid "Use as main image"
+msgstr "メイン画像にする"
+
+#: assets/admin.js:237
+msgid "Remove image"
+msgstr "画像を外す"
+
+#. translators: %s: store name
+#: assets/admin.js:261
+msgid "All products of %s"
+msgstr "%s のすべての商品"
+
+#: assets/admin.js:273
+msgid "Open on AliExpress"
+msgstr "AliExpress で開く"
+
+#: assets/admin.js:282 assets/product.js:117
+msgid "AliExpress has no shipping to your country for this product."
+msgstr "この商品は、ショップの国へ AliExpress から配送できません。"
+
+#: assets/admin.js:285
+msgid "This product is already in your shop."
+msgstr "この商品はすでにショップにあります。"
+
+#: assets/admin.js:286
+msgid "Open it"
+msgstr "開く"
+
+#: assets/admin.js:290
+msgid "Title in your shop"
+msgstr "ショップでのタイトル"
+
+#: assets/admin.js:305
+msgid "Import as"
+msgstr "インポート時の状態"
+
+#: assets/admin.js:306 assets/admin.js:1060
+msgid "Draft"
+msgstr "下書き"
+
+#: assets/admin.js:306 assets/admin.js:1060
+msgid "Published"
+msgstr "公開済み"
+
+#. translators: %d: number of variants
+#: assets/admin.js:327 assets/admin.js:1069
+msgid "%d variant"
+msgid_plural "%d variants"
+msgstr[0] "%d 個のバリアント"
+
+#: assets/admin.js:330
+msgid "Select all variants"
+msgstr "すべてのバリアントを選択"
+
+#: assets/admin.js:344
+msgid "Import this variant"
+msgstr "このバリアントをインポート"
+
+#: assets/admin.js:358
+msgid "Variant name in your shop"
+msgstr "ショップでのバリエーション名"
+
+#. translators: %s: country code
+#: assets/admin.js:368
+msgid "from %s, not for your shop"
+msgstr "%s から発送、このショップでは不可"
+
+#. translators: %s: country code
+#: assets/admin.js:368
+msgid "from %s"
+msgstr "%s から発送"
+
+#: assets/admin.js:371
+msgid "Out"
+msgstr "在庫切れ"
+
+#: assets/admin.js:396
+msgid "Cost includes the cheapest shipping and customs duty when those are on in Pricing. A price you type here is locked: sync never changes it."
+msgstr "原価には、価格設定で有効な場合の最安送料と関税が含まれます。ここで入力した価格はロックされ、同期で変わりません。"
+
+#. translators: %s: cheapest shipping option
+#: assets/admin.js:402
+msgid "Shipping: %s"
+msgstr "配送: %s"
+
+#: assets/admin.js:402 assets/admin.js:406 assets/admin.js:1293 assets/admin.js:1455 assets/product.js:131
+msgid "free"
+msgstr "送料無料"
+
+#: assets/admin.js:406 assets/admin.js:1293 assets/product.js:133
+msgid "tracked"
+msgstr "追跡あり"
+
+#: assets/admin.js:406 assets/admin.js:1293 assets/admin.js:1455 assets/product.js:133
+msgid "no tracking"
+msgstr "追跡なし"
+
+#. translators: %d: number of rows
+#: assets/admin.js:419
+msgid "Specifications (%d)"
+msgstr "仕様 (%d)"
+
+#: assets/admin.js:425
+msgid "Name"
+msgstr "名前"
+
+#: assets/admin.js:435
+msgid "Remove row"
+msgstr "行を削除"
+
+#: assets/admin.js:463
+msgid "Import and publish"
+msgstr "取り込んで公開"
+
+#: assets/admin.js:463
+msgid "Import as draft"
+msgstr "下書きとして取り込む"
+
+#: assets/admin.js:481
+msgid "Pick at least one variant."
+msgstr "バリアントを1つ以上選択してください。"
+
+#: assets/admin.js:486
+msgid "Yes, publish now"
+msgstr "はい、今すぐ公開"
+
+#: assets/admin.js:487
+msgid "This seller does not deliver to your customers. Publish anyway?"
+msgstr "この出品者はお客様に配送していません。それでも公開しますか?"
+
+#: assets/admin.js:487
+msgid "It goes live in your shop right away. Click again to confirm."
+msgstr "すぐにショップに公開されます。もう一度クリックして確定してください。"
+
+#: assets/admin.js:491
+msgid "Importing… images take a moment."
+msgstr "インポート中…画像の処理に少し時間がかかります。"
+
+#: assets/admin.js:511
+msgid "Import failed."
+msgstr "インポートに失敗しました。"
+
+#: assets/admin.js:514
+msgid "Imported and published."
+msgstr "取り込んで公開しました。"
+
+#: assets/admin.js:514
+msgid "Imported as a draft."
+msgstr "下書きとして取り込みました。"
+
+#: assets/admin.js:515
+msgid "Edit in WooCommerce"
+msgstr "WooCommerce で編集"
+
+#. translators: %d: selected products
+#: assets/admin.js:548
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d 件選択中"
+
+#: assets/admin.js:555
+msgid "Search failed."
+msgstr "検索に失敗しました。"
+
+#: assets/admin.js:565
+msgid "AliExpress found no products. Try other words."
+msgstr "AliExpress で商品が見つかりませんでした。別のキーワードでお試しください。"
+
+#. translators: 1: products found, 2: page
+#: assets/admin.js:568
+msgid "%1$s products · page %2$d"
+msgstr "%1$s 件の商品 · %2$d ページ"
+
+#: assets/admin.js:583 assets/admin.js:1110
+msgid "Previous"
+msgstr "前へ"
+
+#: assets/admin.js:590 assets/admin.js:1118
+msgid "Next page"
+msgstr "次のページ"
+
+#: assets/admin.js:604
+msgid "Searching AliExpress…"
+msgstr "AliExpress を検索中…"
+
+#: assets/admin.js:613
+msgid "Loading collection…"
+msgstr "コレクションを読み込み中…"
+
+#. translators: %s: category name
+#: assets/admin.js:676
+msgid "All %s"
+msgstr "すべての%s"
+
+#. translators: 1: imported, 2: failed
+#: assets/admin.js:727
+msgid "Imported %1$d products. %2$d failed."
+msgstr "%1$d 件の商品をインポートしました。%2$d 件が失敗しました。"
+
+#. translators: %d: products left
+#: assets/admin.js:738
+msgid "Importing… %d left"
+msgstr "インポート中… 残り %d 件"
+
+#. translators: %s: store id
+#: assets/admin.js:799
+msgid "Store %s"
+msgstr "ストア %s"
+
+#. translators: %s: store id
+#: assets/admin.js:802
+msgid "ID %s"
+msgstr "ID %s"
+
+#. translators: %d: products
+#: assets/admin.js:805
+msgid "%d product in your shop"
+msgid_plural "%d products in your shop"
+msgstr[0] "ストアに %d 件の商品"
+
+#: assets/admin.js:811
+msgid "Open the store on AliExpress"
+msgstr "AliExpress でストアを開く"
+
+#: assets/admin.js:813
+msgid "Not one of your stores yet: paste its link or ID to open it."
+msgstr "まだ登録済みのストアではありません。開くにはリンクか ID を貼り付けてください。"
+
+#: assets/admin.js:823
+msgid "Collecting products…"
+msgstr "商品を収集中…"
+
+#: assets/admin.js:824
+msgid "Importing…"
+msgstr "インポート中…"
+
+#: assets/admin.js:825
+msgid "Paused"
+msgstr "一時停止中"
+
+#: assets/admin.js:826
+msgid "Waiting for tomorrow: your plan's calls for today are used. It continues by itself."
+msgstr "明日まで待機中: プランの本日分の呼び出しを使い切りました。自動で再開します。"
+
+#: assets/admin.js:828
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+#. translators: %d: seconds
+#: assets/admin.js:832
+msgid "AliExpress is busy, trying again in %d s."
+msgstr "AliExpress が混雑しています。%d 秒後に再試行します。"
+
+#. translators: %s: search words, collection or store
+#: assets/admin.js:845 assets/admin.js:921
+msgid "Import all: %s"
+msgstr "すべてインポート: %s"
+
+#: assets/admin.js:850
+msgid "Progress"
+msgstr "進行状況"
+
+#. translators: 1: imported, 2: already in the shop, 3: failed, 4: left
+#: assets/admin.js:852
+msgid "%1$d imported · %2$d already in your shop · %3$d failed · %4$d left"
+msgstr "%1$d 件インポート · %2$d 件はストアに登録済み · %3$d 件失敗 · 残り %4$d 件"
+
+#. translators: %d: waiting imports
+#: assets/admin.js:857
+msgid "%d more import waits its turn."
+msgid_plural "%d more imports wait their turn."
+msgstr[0] "あと %d 件のインポートが順番待ちです。"
+
+#: assets/admin.js:863
+msgid "Stop this import? Products already imported stay."
+msgstr "このインポートを停止しますか？インポート済みの商品はそのまま残ります。"
+
+#: assets/admin.js:876
+msgid "Pause"
+msgstr "一時停止"
+
+#: assets/admin.js:879
+msgid "Resume"
+msgstr "再開"
+
+#: assets/admin.js:890
+msgid "See the products"
+msgstr "商品を見る"
+
+#: assets/admin.js:913
+msgid "Counting products and API calls…"
+msgstr "商品と API 呼び出しを数えています…"
+
+#: assets/admin.js:918
+msgid "Could not check the import."
+msgstr "インポートを確認できませんでした。"
+
+#. translators: %d: products
+#: assets/admin.js:923
+msgid "%d product found"
+msgid_plural "%d products found"
+msgstr[0] "%d 件の商品が見つかりました"
+
+#. translators: %d: products
+#: assets/admin.js:924
+msgid "%d already in your shop (skipped)"
+msgid_plural "%d already in your shop (skipped)"
+msgstr[0] "%d 件はストアに登録済み（スキップ）"
+
+#. translators: 1: API calls, 2: minutes
+#: assets/admin.js:925
+msgid "About %1$d API calls, about %2$d minutes"
+msgstr "約 %1$d 回の API 呼び出し、約 %2$d 分"
+
+#. translators: 1: calls left today, 2: days
+#: assets/admin.js:927
+msgid "%1$d calls left today: it pauses when they run out and continues the next day (about %2$d days)."
+msgstr "本日の残り呼び出し %1$d 回: 使い切ると一時停止し、翌日に再開します（約 %2$d 日）。"
+
+#. translators: %d: calls left today
+#: assets/admin.js:927
+msgid "%d calls left today: enough."
+msgstr "本日の残り呼び出し %d 回: 十分です。"
+
+#. translators: %d: products
+#: assets/admin.js:931
+msgid "Import %d product as a draft"
+msgid_plural "Import %d products as drafts"
+msgstr[0] "%d 件の商品を下書きとしてインポート"
+
+#: assets/admin.js:952
+msgid "It runs in the background, a product every few seconds, so AliExpress never blocks you. You can close this page."
+msgstr "AliExpress にブロックされないよう、数秒ごとに 1 商品ずつバックグラウンドで実行します。このページは閉じてもかまいません。"
+
+#: assets/admin.js:973
+msgid "Paste the store's product links first, or use \"Import this store\" in the browser extension."
+msgstr "先にストアの商品リンクを貼り付けるか、ブラウザ拡張機能の「このストアをインポート」を使ってください。"
+
+#: assets/admin.js:976
+msgid "pasted products"
+msgstr "貼り付けた商品"
+
+#: assets/admin.js:1042
+msgid "In stock"
+msgstr "在庫あり"
+
+#: assets/admin.js:1042
+msgid "On backorder"
+msgstr "入荷待ち"
+
+#. translators: %s: number of products
+#: assets/admin.js:1053
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s 件の商品"
+
+#: assets/admin.js:1053
+msgid "No products here yet."
+msgstr "まだ商品がありません。"
+
+#. translators: %s: date
+#: assets/admin.js:1070
+msgid "synced %s"
+msgstr "%s に同期"
+
+#: assets/admin.js:1082
+msgid "A locked price stays as you set it; stock still follows AliExpress."
+msgstr "ロックした価格は設定したまま変わりません。在庫は引き続き AliExpress に連動します。"
+
+#: assets/admin.js:1094 assets/admin.js:1152
+msgid "Syncing…"
+msgstr "同期中…"
+
+#: assets/admin.js:1097
+msgid "Updated"
+msgstr "更新済み"
+
+#: assets/admin.js:1097
+msgid "No changes"
+msgstr "変更なし"
+
+#: assets/admin.js:1097
+msgid "Gone from AliExpress"
+msgstr "AliExpress から削除"
+
+#: assets/admin.js:1097
+msgid "Daily limit reached"
+msgstr "1日の上限に達しました"
+
+#: assets/admin.js:1097
+msgid "Failed"
+msgstr "失敗"
+
+#. translators: 1: products checked, 2: products changed
+#: assets/admin.js:1155
+msgid "%1$d checked, %2$d changed"
+msgstr "%1$d 件確認、%2$d 件変更"
+
+#: assets/admin.js:1188
+msgid "Nothing here right now."
+msgstr "現在、表示する項目はありません。"
+
+#: assets/admin.js:1217
+msgid "Order now"
+msgstr "今すぐ発注"
+
+#: assets/admin.js:1226
+msgid "Check status"
+msgstr "ステータスを確認"
+
+#. translators: %s: order number
+#: assets/admin.js:1256
+msgid "Order #%s on AliExpress"
+msgstr "AliExpress での注文 #%s"
+
+#: assets/admin.js:1259
+msgid "Checking stock and shipping on AliExpress…"
+msgstr "AliExpress の在庫と配送を確認中…"
+
+#: assets/admin.js:1268
+msgid "Ships to"
+msgstr "配送先"
+
+#. translators: %d: units in stock
+#: assets/admin.js:1286
+msgid "%d in stock"
+msgstr "在庫 %d"
+
+#. translators: %d: number of items
+#: assets/admin.js:1320
+msgid "Order %d item on AliExpress"
+msgid_plural "Order %d items on AliExpress"
+msgstr[0] "AliExpress で %d 点を注文"
+
+#: assets/admin.js:1330
+msgid "Items left out stay in To order, so you can order them later or refund them."
+msgstr "外した商品は「注文待ち」に残るので、後で注文するか返金できます。"
+
+#: assets/admin.js:1343 assets/admin.js:1479
+msgid "Ordering on AliExpress…"
+msgstr "AliExpress で注文中…"
+
+#. translators: %d: number of the AliExpress order
+#: assets/admin.js:1352 assets/admin.js:1487
+msgid "Pay order %d on AliExpress"
+msgstr "AliExpress で注文 %d を支払う"
+
+#: assets/admin.js:1357
+msgid "ordered on AliExpress."
+msgstr "AliExpress で注文しました。"
+
+#: assets/admin.js:1381
+msgid "Checking…"
+msgstr "確認中…"
+
+#. translators: 1: products, 2: variations, 3: already moved, 4: ordered items
+#: assets/admin.js:1388
+msgid "%1$d products (%2$d variations) would move; %3$d are already in LAFU Lantern; %4$d ordered items keep their AliExpress order numbers."
+msgstr "%1$d 件の商品(%2$d 件のバリエーション)が移行対象です。%3$d 件はすでに LAFU Lantern にあります。発注済みの %4$d 件の商品は AliExpress の注文番号を保持します。"
+
+#: assets/admin.js:1391
+msgid "Please note:"
+msgstr "注意："
+
+#. translators: 1: products moved, 2: all products
+#: assets/admin.js:1409
+msgid "Moved %1$d of %2$d products…"
+msgstr "%2$d 件中 %1$d 件の商品を移行しました…"
+
+#: assets/admin.js:1418
+msgid "Moving order history…"
+msgstr "注文履歴を移行中…"
+
+#. translators: %d: products moved
+#: assets/admin.js:1427
+msgid "Done: %d products moved. They sync on the next runs."
+msgstr "完了：%d 件の商品を移行しました。次回以降の実行で同期されます。"
+
+#: assets/admin.js:1451
+msgid "No shipping to this country"
+msgstr "この国への配送なし"
+
+#: assets/admin.js:1475
+msgid "Place this order on AliExpress now?"
+msgstr "この注文を今すぐ AliExpress に発注しますか？"
+
+#. translators: %s: AliExpress order numbers
+#: assets/admin.js:1483
+msgid "Ordered: %s. Pay it in your AliExpress account."
+msgstr "発注しました：%s。AliExpress アカウントで支払ってください。"
+
+#: assets/admin.js:1510
+msgid "Did you check your AliExpress orders and this order is not there?"
+msgstr "AliExpress 注文を確認しても、この注文が見つかりませんでしたか？"
+
+#: assets/admin.js:1522
+msgid "Checking AliExpress…"
+msgstr "AliExpress を確認中…"
+
+#: assets/admin.js:1583
+msgid "The preview failed."
+msgstr "プレビューに失敗しました。"
+
+#: assets/admin.js:1587
+msgid "prices change"
+msgstr "件の価格が変更"
+
+#: assets/admin.js:1588
+msgid "go up"
+msgstr "値上げ"
+
+#: assets/admin.js:1589
+msgid "go down"
+msgstr "値下げ"
+
+#: assets/admin.js:1590
+msgid "median change"
+msgstr "変動の中央値"
+
+#: assets/admin.js:1591
+msgid "median margin now"
+msgstr "現在の利益率の中央値"
+
+#: assets/admin.js:1592
+msgid "median margin after"
+msgstr "適用後の利益率の中央値"
+
+#: assets/admin.js:1593
+msgid "sold at a loss after"
+msgstr "適用後に赤字"
+
+#. translators: %d: percent
+#: assets/admin.js:1595
+msgid "change more than %d %%"
+msgstr "%d %% 超の変動"
+
+#. translators: 1: number sold at a loss today, 2: number of locked prices
+#: assets/admin.js:1598
+msgid "Margin is what is left after your VAT and what AliExpress really charges you (price, shipping, VAT and duty). Sold at a loss today: %1$d. Locked prices left as they are: %2$d."
+msgstr "利益率は、販売価格からあなたの VAT と AliExpress に実際に支払う額(価格、送料、VAT、関税)を引いた残りです。現在赤字で販売中: %1$d。そのままのロック価格: %2$d。"
+
+#: assets/admin.js:1602
+msgid "Biggest changes"
+msgstr "大きな変更"
+
+#: assets/admin.js:1604
+msgid "Now"
+msgstr "現在"
+
+#: assets/admin.js:1604
+msgid "After"
+msgstr "適用後"
+
+#: assets/admin.js:1639
+msgid "Working out every price…"
+msgstr "すべての価格を計算中…"
+
+#. translators: 1: products done, 2: all products
+#: assets/admin.js:1664
+msgid "Working out every price… %1$d of %2$d products"
+msgstr "すべての価格を計算中… %2$d 件中 %1$d 件の商品"
+
+#. translators: 1: items done, 2: all items, 3: prices changed, 4: prices held
+#: assets/admin.js:1690
+msgid "%1$d of %2$d checked, %3$d prices changed, %4$d held"
+msgstr "%2$d 件中 %1$d 件を確認、%3$d 件の価格を変更、%4$d 件を保留"
+
+#. translators: 1: prices changed, 2: prices held
+#: assets/admin.js:1698
+msgid "Done: %1$d prices changed, %2$d held for your review."
+msgstr "完了: %1$d 件の価格を変更、%2$d 件を確認用に保留しました。"
+
+#: assets/admin.js:1698 assets/admin.js:1943
+msgid "Stopped before the end."
+msgstr "最後まで終わる前に停止しました。"
+
+#: assets/admin.js:1703
+msgid "Save this pricing and change the prices of all your products now?"
+msgstr "この価格設定を保存して、すべての商品の価格を今すぐ変更しますか?"
+
+#. translators: %d: number of values
+#: assets/admin.js:1809
+msgid "Values found: %d."
+msgstr "見つかった値：%d"
+
+#: assets/admin.js:1809
+msgid "No values found. A new one is made with the AliExpress name."
+msgstr "値が見つかりません。AliExpress の名前で新しい値を作成します。"
+
+#: assets/admin.js:1815
+msgid "Choose your attribute first."
+msgstr "先に属性を選んでください。"
+
+#: assets/admin.js:1896
+msgid "Counting…"
+msgstr "集計中…"
+
+#. translators: 1: products counted, 2: all products with variants
+#: assets/admin.js:1915
+msgid "Counting… %1$d of %2$d"
+msgstr "カウント中… %2$d 件中 %1$d 件"
+
+#. translators: 1: products that change, 2: all products with variants, 3: attributes that change
+#: assets/admin.js:1921
+msgid "%1$d of %2$d products with variants would change (%3$d attributes)."
+msgstr "バリエーションのある商品 %2$d 件中 %1$d 件が変わります（属性 %3$d 件）。"
+
+#. translators: 1: products done, 2: all products, 3: products changed
+#: assets/admin.js:1935
+msgid "%1$d of %2$d products checked, %3$d changed"
+msgstr "%2$d 件中 %1$d 件を確認、%3$d 件を変更"
+
+#. translators: %d: products changed
+#: assets/admin.js:1943
+msgid "Done. Products changed: %d."
+msgstr "完了しました。変更した商品：%d"
+
+#: assets/admin.js:1948
+msgid "Change the attributes of these products now?"
+msgstr "これらの商品の属性を今すぐ変更しますか？"
+
+#: assets/product.js:28
+msgid "No connection. Try again."
+msgstr "接続できません。もう一度お試しください。"
+
+#: assets/product.js:52
+msgid "Synced: prices or stock changed. Reloading…"
+msgstr "同期しました: 価格または在庫が変わりました。再読み込み中…"
+
+#: assets/product.js:53
+msgid "Synced: nothing changed on AliExpress."
+msgstr "同期しました: AliExpress で変更はありません。"
+
+#: assets/product.js:54
+msgid "AliExpress no longer sells this product. It is now out of stock."
+msgstr "AliExpress はこの商品の販売を終了しました。在庫切れになりました。"
+
+#: assets/product.js:55
+msgid "Your Lantern plan has no calls left this month."
+msgstr "Lantern プランの今月の呼び出し回数が残っていません。"
+
+#: assets/product.js:56
+msgid "Sync failed. See the log on the Lantern page."
+msgstr "同期に失敗しました。Lantern ページのログを確認してください。"
+
+#: assets/product.js:65
+msgid "Syncing with AliExpress…"
+msgstr "AliExpress と同期中…"
+
+#: assets/product.js:75
+msgid "just now"
+msgstr "たった今"
+
+#: assets/product.js:112
+msgid "Asking AliExpress…"
+msgstr "AliExpress に問い合わせ中…"
+
+#: assets/product.js:137
+msgid "Pick one and press Update. Orders use it, and the shipping cost goes into the price at the next sync when Pricing adds shipping."
+msgstr "1つ選んで「更新」を押してください。注文に使われ、価格設定で送料を加える場合は次回の同期で送料が価格に入ります。"
+
+#: assets/product.js:153
+msgid "Link this product to the new AliExpress product? Your title, description and images stay. Prices and stock follow the new product from now on."
+msgstr "この商品を新しい AliExpress 商品に紐づけますか？タイトル、説明、画像はそのままです。今後、価格と在庫は新しい商品に従います。"
+
+#: assets/product.js:157
+msgid "Linking…"
+msgstr "紐づけ中…"
+
+#: assets/product.js:160
+msgid "Linking failed."
+msgstr "紐づけに失敗しました。"

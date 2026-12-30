@@ -1,0 +1,188 @@
+/* Lantern tab in the product data box. */
+#woocommerce-product-data ul.wc-tabs li.lafu_lantern_options a::before {
+	content: "\f339";
+}
+
+.lafu-ln-pt {
+	padding: 0 0 8px;
+}
+
+.lafu-ln-pt__sec {
+	padding: 14px 16px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.lafu-ln-pt__sec:last-child {
+	border-bottom: 0;
+}
+
+.lafu-ln-pt__sec h4 {
+	margin: 0 0 10px;
+	font-size: 13px;
+}
+
+.lafu-ln-pt__lead {
+	margin: 0 0 10px;
+	font-weight: 600;
+}
+
+.lafu-ln-pt__facts {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	gap: 10px 16px;
+	margin: 0 0 12px;
+}
+
+.lafu-ln-pt__facts dt {
+	color: #646970;
+	font-size: 11px;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+}
+
+.lafu-ln-pt__facts dd {
+	margin: 2px 0 0;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+.lafu-ln-pt .lafu-ln-pt__actions,
+.lafu-ln-pt__sec > p {
+	margin: 0 0 8px;
+	padding: 0;
+}
+
+.lafu-ln-pt__status {
+	margin-left: 8px;
+	font-weight: 600;
+}
+
+.lafu-ln-pt__check {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	margin: 0 0 10px;
+	cursor: pointer;
+}
+
+.lafu-ln-pt__check input {
+	margin-top: 2px;
+}
+
+.lafu-ln-pt__check small,
+.lafu-ln-pt__sku,
+.lafu-ln-pt__held {
+	display: block;
+	color: #646970;
+	font-size: 12px;
+}
+
+.lafu-ln-pt__held {
+	color: #996800;
+	font-weight: 600;
+}
+
+.lafu-ln-pt__note,
+.lafu-ln-pt__muted {
+	color: #646970;
+	font-size: 12px;
+}
+
+.lafu-ln-pt__err {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.lafu-ln-pt__scroll {
+	max-height: 360px;
+	overflow: auto;
+}
+
+.lafu-ln-pt__table th,
+.lafu-ln-pt__table td {
+	padding: 6px 8px;
+	vertical-align: middle;
+}
+
+.lafu-ln-pt__table td:not(:first-child),
+.lafu-ln-pt__table th:not(:first-child) {
+	white-space: nowrap;
+}
+
+.lafu-ln-pt__low {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.lafu-ln-pt__ships {
+	display: grid;
+	gap: 6px;
+	margin: 0 0 8px;
+}
+
+.lafu-ln-pt__ship {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+	align-items: center;
+	gap: 10px;
+	padding: 6px 10px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.lafu-ln-pt__relink {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 8px;
+}
+
+.lafu-ln-pt__relink label {
+	display: grid;
+	flex: 1 1 320px;
+	gap: 4px;
+	margin: 0;
+	float: none;
+	width: auto;
+}
+
+.lafu-ln-pt .lafu-ln-pt__relink input[type="url"] {
+	width: 100%;
+	float: none;
+}
+
+/* WooCommerce floats every label in options panels 150px to the left; undo it inside the Lantern tab. */
+#woocommerce-product-data .lafu-ln-pt label,
+#woocommerce-product-data .lafu-ln-pt legend {
+	float: none;
+	width: auto;
+	margin: 0;
+	padding: 0;
+}
+
+#woocommerce-product-data .lafu-ln-pt .lafu-ln-pt__check {
+	display: flex;
+	margin: 0 0 10px;
+}
+
+#woocommerce-product-data .lafu-ln-pt .lafu-ln-pt__relink label {
+	display: grid;
+	flex: 1 1 320px;
+}
+
+#woocommerce-product-data .lafu-ln-pt .lafu-ln-pt__ship {
+	display: grid;
+}
+
+#woocommerce-product-data .lafu-ln-pt p,
+#woocommerce-product-data .lafu-ln-pt .lafu-ln-pt__sec > p {
+	margin: 0 0 8px;
+	padding: 0;
+}
+
+#woocommerce-product-data .lafu-ln-pt input[type="checkbox"],
+#woocommerce-product-data .lafu-ln-pt input[type="radio"] {
+	float: none;
+	margin: 2px 0 0;
+}

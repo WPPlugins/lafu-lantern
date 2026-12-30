@@ -1,0 +1,2887 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id_ID\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: lafu-lantern.php
+msgid "LAFU Lantern – Dropshipping for AliExpress"
+msgstr "LAFU Lantern – Dropshipping untuk AliExpress"
+
+#. Description of the plugin
+#: lafu-lantern.php
+msgid "Find AliExpress products, import them to WooCommerce with your own prices, keep price and stock in sync, send paid orders to AliExpress and show customers their tracking. Moves your products over from AliNext and AliDropship."
+msgstr "Cari produk AliExpress, impor ke WooCommerce dengan harga Anda sendiri, jaga harga dan stok tetap sinkron, kirim pesanan yang sudah dibayar ke AliExpress, dan tampilkan pelacakan kepada pelanggan. Memindahkan produk Anda dari AliNext dan AliDropship."
+
+#. Author of the plugin
+#: lafu-lantern.php
+msgid "LAFU"
+msgstr "LAFU"
+
+#. Author URI of the plugin
+#: lafu-lantern.php
+msgid "https://lafu.fi"
+msgstr "https://lafu.fi"
+
+#: includes/class-lafu-lantern-account.php:156
+msgid "AliExpress no longer accepts the LAFU Lantern connection of your shop. Syncing, ordering and tracking are paused until you connect AliExpress again."
+msgstr "AliExpress tidak lagi menerima koneksi LAFU Lantern dari toko Anda. Sinkronisasi, pemesanan, dan pelacakan dijeda sampai Anda menghubungkan AliExpress lagi."
+
+#. translators: %d: days left
+#: includes/class-lafu-lantern-account.php:159
+msgid "The AliExpress connection of LAFU Lantern runs out in %d day and could not be renewed by itself. Connect AliExpress again so syncing, ordering and tracking keep working."
+msgid_plural "The AliExpress connection of LAFU Lantern runs out in %d days and could not be renewed by itself. Connect AliExpress again so syncing, ordering and tracking keep working."
+msgstr[0] "Koneksi AliExpress LAFU Lantern berakhir dalam %d hari dan tidak bisa diperpanjang otomatis. Hubungkan AliExpress lagi agar sinkronisasi, pemesanan, dan pelacakan tetap berjalan."
+
+#. translators: %s: site name
+#: includes/class-lafu-lantern-account.php:164
+msgid "[%s] Connect AliExpress again in LAFU Lantern"
+msgstr "[%s] Hubungkan AliExpress lagi di LAFU Lantern"
+
+#: includes/class-lafu-lantern-account.php:190
+msgid "The AliExpress sign-in could not be started."
+msgstr "Login AliExpress tidak dapat dimulai."
+
+#: includes/class-lafu-lantern-account.php:270
+msgid "LAFU Lantern: the AliExpress connection has stopped. Syncing and orders are paused."
+msgstr "LAFU Lantern: koneksi AliExpress terhenti. Sinkronisasi dan pesanan dijeda."
+
+#. translators: %d: days left
+#: includes/class-lafu-lantern-account.php:273
+msgid "LAFU Lantern: the AliExpress connection runs out in %d day."
+msgid_plural "LAFU Lantern: the AliExpress connection runs out in %d days."
+msgstr[0] "LAFU Lantern: koneksi AliExpress berakhir dalam %d hari."
+
+#: includes/class-lafu-lantern-account.php:282
+msgid "Renew connection"
+msgstr "Perbarui koneksi"
+
+#: includes/class-lafu-lantern-account.php:283
+msgid "Later"
+msgstr "Nanti"
+
+#: includes/class-lafu-lantern-account.php:294 includes/class-lafu-lantern-admin.php:1464
+msgid "You are not allowed to do this."
+msgstr "Anda tidak diizinkan melakukan ini."
+
+#: includes/class-lafu-lantern-admin.php:57 includes/class-lafu-lantern-admin.php:226 includes/class-lafu-lantern-product-tab.php:36
+msgid "Lantern"
+msgstr "Lantern"
+
+#: includes/class-lafu-lantern-admin.php:63 includes/class-lafu-lantern-admin.php:228
+msgid "LAFU Lantern"
+msgstr "LAFU Lantern"
+
+#: includes/class-lafu-lantern-admin.php:107 assets/admin.js:173
+msgid "Open"
+msgstr "Buka"
+
+#: includes/class-lafu-lantern-admin.php:168
+msgid "Home"
+msgstr "Beranda"
+
+#: includes/class-lafu-lantern-admin.php:169 includes/class-lafu-lantern-admin.php:407 includes/class-lafu-lantern-admin.php:740
+msgid "Find products"
+msgstr "Cari produk"
+
+#: includes/class-lafu-lantern-admin.php:170 includes/class-lafu-lantern-admin.php:446 includes/class-lafu-lantern-admin.php:717 includes/class-lafu-lantern-admin.php:757
+msgid "Products"
+msgstr "Produk"
+
+#: includes/class-lafu-lantern-admin.php:171 includes/class-lafu-lantern-admin.php:783 includes/class-lafu-lantern-admin.php:813
+msgid "Orders"
+msgstr "Pesanan"
+
+#: includes/class-lafu-lantern-admin.php:172 includes/class-lafu-lantern-admin.php:828
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: includes/class-lafu-lantern-admin.php:244 includes/class-lafu-lantern-admin.php:388 includes/class-lafu-lantern-admin.php:861
+msgid "Get a free key"
+msgstr "Dapatkan kunci gratis"
+
+#. translators: 1: requests used today, 2: daily limit
+#: includes/class-lafu-lantern-admin.php:258
+msgid "%1$s / %2$s today"
+msgstr "%1$s / %2$s hari ini"
+
+#: includes/class-lafu-lantern-admin.php:259
+msgid "Requests used today"
+msgstr "Permintaan terpakai hari ini"
+
+#: includes/class-lafu-lantern-admin.php:271
+msgid "Free"
+msgstr "Gratis"
+
+#: includes/class-lafu-lantern-admin.php:272
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/class-lafu-lantern-admin.php:273
+msgid "Growth"
+msgstr "Growth"
+
+#: includes/class-lafu-lantern-admin.php:274
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/class-lafu-lantern-admin.php:275
+msgid "Agency"
+msgstr "Agency"
+
+#: includes/class-lafu-lantern-admin.php:289
+msgid "AliExpress is connected."
+msgstr "AliExpress terhubung."
+
+#: includes/class-lafu-lantern-admin.php:289
+msgid "AliExpress was not connected. Try again."
+msgstr "AliExpress tidak terhubung. Coba lagi."
+
+#: includes/class-lafu-lantern-admin.php:386
+msgid "Add your licence key"
+msgstr "Tambahkan kunci lisensi Anda"
+
+#: includes/class-lafu-lantern-admin.php:387
+msgid "The free plan has every feature and 300 AliExpress requests a day."
+msgstr "Paket gratis mencakup semua fitur dan 300 permintaan AliExpress per hari."
+
+#: includes/class-lafu-lantern-admin.php:388
+msgid "Add key"
+msgstr "Tambah kunci"
+
+#: includes/class-lafu-lantern-admin.php:392
+msgid "Connect your AliExpress account"
+msgstr "Hubungkan akun AliExpress Anda"
+
+#: includes/class-lafu-lantern-admin.php:393
+msgid "Sign in once. Orders go to AliExpress with your own account, and you pay them there."
+msgstr "Login sekali saja. Pesanan dikirim ke AliExpress dengan akun Anda sendiri, dan Anda membayarnya di sana."
+
+#: includes/class-lafu-lantern-admin.php:399
+msgid "Set your prices"
+msgstr "Atur harga Anda"
+
+#: includes/class-lafu-lantern-admin.php:400
+msgid "Pick your markup once. Every import and every sync uses it."
+msgstr "Pilih markup sekali saja. Setiap impor dan sinkronisasi memakainya."
+
+#: includes/class-lafu-lantern-admin.php:401
+msgid "Open pricing"
+msgstr "Buka pengaturan harga"
+
+#: includes/class-lafu-lantern-admin.php:405
+msgid "Import your first product"
+msgstr "Impor produk pertama Anda"
+
+#: includes/class-lafu-lantern-admin.php:406
+msgid "Search AliExpress or paste a product link. You see your price before you import."
+msgstr "Cari di AliExpress atau tempel tautan produk. Anda melihat harga Anda sebelum mengimpor."
+
+#: includes/class-lafu-lantern-admin.php:410
+msgid "Get started"
+msgstr "Mulai"
+
+#: includes/class-lafu-lantern-admin.php:410
+msgid "Your AliExpress store in four steps"
+msgstr "Toko AliExpress Anda dalam empat langkah"
+
+#: includes/class-lafu-lantern-admin.php:412
+msgid "(done)"
+msgstr "(selesai)"
+
+#: includes/class-lafu-lantern-admin.php:431
+msgid "Orders to place"
+msgstr "Pesanan yang perlu dipesan"
+
+#: includes/class-lafu-lantern-admin.php:433
+msgid "Auto-ordering is on"
+msgstr "Pemesanan otomatis aktif"
+
+#: includes/class-lafu-lantern-admin.php:433
+msgid "Paid, waiting for you"
+msgstr "Sudah dibayar, menunggu Anda"
+
+#: includes/class-lafu-lantern-admin.php:436 includes/class-lafu-lantern-orders.php:212 includes/class-lafu-lantern-orders.php:1164 assets/admin.js:1352 assets/admin.js:1487
+msgid "Pay on AliExpress"
+msgstr "Bayar di AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:438
+msgid "Placed, not paid yet"
+msgstr "Sudah dipesan, belum dibayar"
+
+#: includes/class-lafu-lantern-admin.php:441
+msgid "On the way"
+msgstr "Dalam perjalanan"
+
+#: includes/class-lafu-lantern-admin.php:443
+msgid "Customers can follow them"
+msgstr "Pelanggan dapat melacaknya"
+
+#: includes/class-lafu-lantern-admin.php:453 includes/class-lafu-lantern-admin.php:610
+msgid "Recent changes"
+msgstr "Perubahan terbaru"
+
+#: includes/class-lafu-lantern-admin.php:455
+msgid "Show all changes"
+msgstr "Tampilkan semua perubahan"
+
+#: includes/class-lafu-lantern-admin.php:458
+msgid "Quick start"
+msgstr "Mulai cepat"
+
+#: includes/class-lafu-lantern-admin.php:460
+msgid "Find products or paste an AliExpress link"
+msgstr "Cari produk atau tempel tautan AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:461
+msgid "Browse collections with EU stock (faster delivery, no customs)"
+msgstr "Jelajahi koleksi dengan stok UE (pengiriman lebih cepat, tanpa bea cukai)"
+
+#: includes/class-lafu-lantern-admin.php:462 includes/class-lafu-lantern-admin.php:1325
+msgid "Tracking for your customers"
+msgstr "Pelacakan untuk pelanggan Anda"
+
+#: includes/class-lafu-lantern-admin.php:463
+msgid "Move your products from AliNext or AliDropship"
+msgstr "Pindahkan produk Anda dari AliNext atau AliDropship"
+
+#: includes/class-lafu-lantern-admin.php:478
+msgid "Your shop does not use HTTPS. Turn on SSL: AliExpress sign-in and payments need a secure address."
+msgstr "Toko Anda tidak memakai HTTPS. Aktifkan SSL: login AliExpress dan pembayaran memerlukan alamat yang aman."
+
+#: includes/class-lafu-lantern-admin.php:481
+msgid "Permalinks are set to \"Plain\". Choose another structure under Settings > Permalinks so the AliExpress sign-in can come back to your shop."
+msgstr "Permalink diatur ke \"Polos\". Pilih struktur lain di Pengaturan > Permalink agar login AliExpress bisa kembali ke toko Anda."
+
+#: includes/class-lafu-lantern-admin.php:484
+msgid "WP-Cron is turned off. Make sure a real cron job runs wp-cron.php every few minutes, or syncing, tracking and connection renewal stop."
+msgstr "WP-Cron dimatikan. Pastikan cron job sungguhan menjalankan wp-cron.php setiap beberapa menit, atau sinkronisasi, pelacakan, dan perpanjangan koneksi akan berhenti."
+
+#. translators: %s: WooCommerce version
+#: includes/class-lafu-lantern-admin.php:488
+msgid "LAFU Lantern needs WooCommerce 8.5 or newer. This shop has %s."
+msgstr "LAFU Lantern memerlukan WooCommerce 8.5 atau lebih baru. Toko ini memakai %s."
+
+#: includes/class-lafu-lantern-admin.php:501
+msgid "Check these first"
+msgstr "Periksa ini dulu"
+
+#: includes/class-lafu-lantern-admin.php:532
+msgid "Stock and prices in sync"
+msgstr "Stok dan harga disinkronkan"
+
+#: includes/class-lafu-lantern-admin.php:535
+msgid "Stock in sync, prices stay"
+msgstr "Stok disinkronkan, harga tetap"
+
+#: includes/class-lafu-lantern-admin.php:538
+msgid "Prices in sync, stock stays"
+msgstr "Harga disinkronkan, stok tetap"
+
+#: includes/class-lafu-lantern-admin.php:540
+msgid "Sync is off"
+msgstr "Sinkronisasi nonaktif"
+
+#: includes/class-lafu-lantern-admin.php:596 includes/class-lafu-lantern-admin.php:606
+msgid "Nothing yet. Price and stock changes from AliExpress show up here."
+msgstr "Belum ada apa-apa. Perubahan harga dan stok dari AliExpress akan muncul di sini."
+
+#: includes/class-lafu-lantern-admin.php:610
+msgid "When"
+msgstr "Waktu"
+
+#: includes/class-lafu-lantern-admin.php:610 assets/admin.js:1604
+msgid "Product"
+msgstr "Produk"
+
+#: includes/class-lafu-lantern-admin.php:610 assets/admin.js:1604
+msgid "Change"
+msgstr "Perubahan"
+
+#: includes/class-lafu-lantern-admin.php:624 includes/class-lafu-lantern-admin.php:903
+msgid "Connect AliExpress"
+msgstr "Hubungkan AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Connect first"
+msgstr "Hubungkan dulu"
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Add your licence key and connect your AliExpress account to search, import and order."
+msgstr "Tambahkan kunci lisensi Anda dan hubungkan akun AliExpress untuk mencari, mengimpor, dan memesan."
+
+#: includes/class-lafu-lantern-admin.php:657
+msgid "Open the setup"
+msgstr "Buka penyiapan"
+
+#: includes/class-lafu-lantern-admin.php:674
+msgid "How to find products"
+msgstr "Cara menemukan produk"
+
+#: includes/class-lafu-lantern-admin.php:675 includes/class-lafu-lantern-admin.php:691
+msgid "Search"
+msgstr "Cari"
+
+#: includes/class-lafu-lantern-admin.php:676
+msgid "Collections"
+msgstr "Koleksi"
+
+#: includes/class-lafu-lantern-admin.php:677
+msgid "Stores"
+msgstr "Toko"
+
+#: includes/class-lafu-lantern-admin.php:680 includes/class-lafu-lantern-admin.php:681
+msgid "Search AliExpress or paste a product link"
+msgstr "Cari di AliExpress atau tempel tautan produk"
+
+#: includes/class-lafu-lantern-admin.php:682 assets/admin.js:297
+msgid "Category"
+msgstr "Kategori"
+
+#: includes/class-lafu-lantern-admin.php:683
+msgid "All categories"
+msgstr "Semua kategori"
+
+#: includes/class-lafu-lantern-admin.php:684 includes/class-lafu-lantern-admin.php:785
+msgid "Order"
+msgstr "Pesanan"
+
+#: includes/class-lafu-lantern-admin.php:686
+msgid "Best match"
+msgstr "Paling sesuai"
+
+#: includes/class-lafu-lantern-admin.php:687
+msgid "Most ordered"
+msgstr "Paling banyak dipesan"
+
+#: includes/class-lafu-lantern-admin.php:688
+msgid "Price, low to high"
+msgstr "Harga, rendah ke tinggi"
+
+#: includes/class-lafu-lantern-admin.php:689
+msgid "Price, high to low"
+msgstr "Harga, tinggi ke rendah"
+
+#: includes/class-lafu-lantern-admin.php:694
+msgid "Ready-made AliExpress collections. Local stock ships from a warehouse in that country: faster, and no customs inside the EU."
+msgstr "Koleksi AliExpress siap pakai. Stok lokal dikirim dari gudang di negara tersebut: lebih cepat, dan tanpa bea cukai di dalam UE."
+
+#: includes/class-lafu-lantern-admin.php:695
+msgid "Loading collections…"
+msgstr "Memuat koleksi…"
+
+#: includes/class-lafu-lantern-admin.php:699 includes/class-lafu-lantern-admin.php:700
+msgid "Store name, ID or link"
+msgstr "Nama, ID, atau tautan toko"
+
+#: includes/class-lafu-lantern-admin.php:704
+msgid "Products of the store"
+msgstr "Produk toko"
+
+#: includes/class-lafu-lantern-admin.php:704
+msgid "AliExpress does not let apps list a store's products. Open the store with the Lantern browser extension and press \"Import this store\", or paste product links or IDs here, one per line."
+msgstr "AliExpress tidak mengizinkan aplikasi menampilkan daftar produk sebuah toko. Buka toko dengan ekstensi browser Lantern lalu tekan \"Impor toko ini\", atau tempel tautan atau ID produk di sini, satu per baris."
+
+#: includes/class-lafu-lantern-admin.php:706 includes/class-lafu-lantern-admin.php:711
+msgid "Import all"
+msgstr "Impor semua"
+
+#: includes/class-lafu-lantern-admin.php:712
+msgid "Layout"
+msgstr "Tata letak"
+
+#: includes/class-lafu-lantern-admin.php:713
+msgid "Grid"
+msgstr "Kisi"
+
+#: includes/class-lafu-lantern-admin.php:714
+msgid "List"
+msgstr "Daftar"
+
+#: includes/class-lafu-lantern-admin.php:721
+msgid "Import selected"
+msgstr "Impor yang dipilih"
+
+#: includes/class-lafu-lantern-admin.php:722
+msgid "Clear"
+msgstr "Bersihkan"
+
+#: includes/class-lafu-lantern-admin.php:736
+msgid "Products from AliExpress"
+msgstr "Produk dari AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:738 includes/class-lafu-lantern-admin.php:1427
+msgid "Change log"
+msgstr "Log perubahan"
+
+#: includes/class-lafu-lantern-admin.php:739
+msgid "Sync a batch now"
+msgstr "Sinkronkan satu batch sekarang"
+
+#: includes/class-lafu-lantern-admin.php:745 includes/class-lafu-lantern-admin.php:779
+msgid "Show"
+msgstr "Tampilkan"
+
+#: includes/class-lafu-lantern-admin.php:746
+msgid "All"
+msgstr "Semua"
+
+#: includes/class-lafu-lantern-admin.php:747
+msgid "Drafts"
+msgstr "Draf"
+
+#: includes/class-lafu-lantern-admin.php:748 assets/admin.js:1042
+msgid "Out of stock"
+msgstr "Stok habis"
+
+#: includes/class-lafu-lantern-admin.php:749
+msgid "Sync paused"
+msgstr "Sinkronisasi dijeda"
+
+#: includes/class-lafu-lantern-admin.php:752 includes/class-lafu-lantern-admin.php:753
+msgid "Search products"
+msgstr "Cari produk"
+
+#: includes/class-lafu-lantern-admin.php:772
+msgid "AliExpress orders"
+msgstr "Pesanan AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:774
+msgid "Your AliExpress orders"
+msgstr "Pesanan AliExpress Anda"
+
+#: includes/class-lafu-lantern-admin.php:775
+msgid "Order settings"
+msgstr "Pengaturan pesanan"
+
+#: includes/class-lafu-lantern-admin.php:786
+msgid "Customer"
+msgstr "Pelanggan"
+
+#: includes/class-lafu-lantern-admin.php:787
+msgid "AliExpress items"
+msgstr "Item AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:788 includes/class-lafu-lantern-orders.php:1070 includes/class-lafu-lantern-orders.php:1074 assets/admin.js:181 assets/admin.js:1103
+msgid "AliExpress"
+msgstr "AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:789
+msgid "Total"
+msgstr "Total"
+
+#: includes/class-lafu-lantern-admin.php:790
+msgid "Actions"
+msgstr "Tindakan"
+
+#: includes/class-lafu-lantern-admin.php:808
+msgid "Connection"
+msgstr "Koneksi"
+
+#: includes/class-lafu-lantern-admin.php:809
+msgid "Pricing"
+msgstr "Harga"
+
+#: includes/class-lafu-lantern-admin.php:810 includes/class-lafu-lantern-admin.php:1097
+msgid "Import"
+msgstr "Impor"
+
+#: includes/class-lafu-lantern-admin.php:811 includes/class-lafu-lantern-admin.php:1168
+msgid "Attributes"
+msgstr "Atribut"
+
+#: includes/class-lafu-lantern-admin.php:812 assets/admin.js:1077
+msgid "Sync"
+msgstr "Sinkronisasi"
+
+#: includes/class-lafu-lantern-admin.php:814 includes/class-lafu-lantern-shipment-tracking.php:86
+msgid "Tracking"
+msgstr "Pelacakan"
+
+#: includes/class-lafu-lantern-admin.php:815 includes/class-lafu-lantern-admin.php:1370
+msgid "Storefront"
+msgstr "Etalase"
+
+#: includes/class-lafu-lantern-admin.php:816
+msgid "Move from another plugin"
+msgstr "Pindah dari plugin lain"
+
+#: includes/class-lafu-lantern-admin.php:843 includes/class-lafu-lantern-admin.php:1241
+msgid "Save changes"
+msgstr "Simpan perubahan"
+
+#: includes/class-lafu-lantern-admin.php:856
+msgid "Licence"
+msgstr "Lisensi"
+
+#: includes/class-lafu-lantern-admin.php:858
+msgid "Every plan has every feature. The free plan gives 300 AliExpress requests a day for one shop."
+msgstr "Setiap paket mencakup semua fitur. Paket gratis memberikan 300 permintaan AliExpress per hari untuk satu toko."
+
+#: includes/class-lafu-lantern-admin.php:860
+msgid "Add licence key"
+msgstr "Tambah kunci lisensi"
+
+#: includes/class-lafu-lantern-admin.php:865 includes/class-lafu-lantern-admin.php:1411
+msgid "Key"
+msgstr "Kunci"
+
+#: includes/class-lafu-lantern-admin.php:867
+msgid "Plan"
+msgstr "Paket"
+
+#: includes/class-lafu-lantern-admin.php:868
+msgid "Requests a day"
+msgstr "Permintaan per hari"
+
+#: includes/class-lafu-lantern-admin.php:869
+msgid "Shops"
+msgstr "Toko"
+
+#: includes/class-lafu-lantern-admin.php:871
+msgid "Renews"
+msgstr "Diperpanjang"
+
+#: includes/class-lafu-lantern-admin.php:874
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-lafu-lantern-admin.php:878
+msgid "Plans and upgrades"
+msgstr "Paket dan peningkatan"
+
+#: includes/class-lafu-lantern-admin.php:879
+msgid "Change key"
+msgstr "Ganti kunci"
+
+#: includes/class-lafu-lantern-admin.php:881
+msgid "Remove the licence from this shop? Searching, syncing and ordering stop until you add a key again."
+msgstr "Hapus lisensi dari toko ini? Pencarian, sinkronisasi, dan pemesanan berhenti sampai Anda menambahkan kunci lagi."
+
+#: includes/class-lafu-lantern-admin.php:881
+msgid "Remove from this shop"
+msgstr "Hapus dari toko ini"
+
+#: includes/class-lafu-lantern-admin.php:887
+msgid "Your AliExpress account"
+msgstr "Akun AliExpress Anda"
+
+#: includes/class-lafu-lantern-admin.php:888
+msgid "Orders are placed with your own AliExpress account, and you pay them there as usual. Use the account that has the AliExpress Dropshipping Center."
+msgstr "Pesanan dibuat dengan akun AliExpress Anda sendiri, dan Anda membayarnya di sana seperti biasa. Gunakan akun yang memiliki AliExpress Dropshipping Center."
+
+#: includes/class-lafu-lantern-admin.php:891 includes/class-lafu-lantern-admin.php:929
+msgid "Connected"
+msgstr "Terhubung"
+
+#: includes/class-lafu-lantern-admin.php:891
+msgid "Expired"
+msgstr "Kedaluwarsa"
+
+#. translators: 1: account, 2: days
+#: includes/class-lafu-lantern-admin.php:895
+msgid "%1$s · renews by itself, %2$d days left if renewal fails"
+msgstr "%1$s · diperpanjang otomatis, sisa %2$d hari jika perpanjangan gagal"
+
+#. translators: 1: account, 2: days
+#: includes/class-lafu-lantern-admin.php:895
+msgid "your account"
+msgstr "akun Anda"
+
+#: includes/class-lafu-lantern-admin.php:903
+msgid "Connect again"
+msgstr "Hubungkan lagi"
+
+#: includes/class-lafu-lantern-admin.php:906
+msgid "Paste a token instead"
+msgstr "Tempel token sebagai gantinya"
+
+#: includes/class-lafu-lantern-admin.php:909
+msgid "Disconnect AliExpress? Syncing and ordering stop until you connect again."
+msgstr "Putuskan AliExpress? Sinkronisasi dan pemesanan berhenti sampai Anda menghubungkan lagi."
+
+#: includes/class-lafu-lantern-admin.php:909
+msgid "Disconnect"
+msgstr "Putuskan"
+
+#: includes/class-lafu-lantern-admin.php:926
+msgid "Chrome extension"
+msgstr "Ekstensi Chrome"
+
+#: includes/class-lafu-lantern-admin.php:927
+msgid "With the LAFU Lantern for AliExpress extension you see your own price on AliExpress, and import a product to this shop from the page you are on. Connect it with a code from here."
+msgstr "Dengan ekstensi LAFU Lantern for AliExpress, Anda melihat harga Anda sendiri langsung di AliExpress dan mengimpor produk ke toko ini dari halaman yang sedang Anda buka. Hubungkan dengan kode dari sini."
+
+#. translators: %s: time ago, e.g. "5 minutes"
+#: includes/class-lafu-lantern-admin.php:934
+msgid "last used %s ago"
+msgstr "terakhir dipakai %s lalu"
+
+#: includes/class-lafu-lantern-admin.php:935
+msgid "not used yet"
+msgstr "belum pernah dipakai"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a new code? The extension stops working with the old one until you paste the new code."
+msgstr "Buat kode baru? Ekstensi berhenti bekerja dengan kode lama sampai Anda menempelkan kode baru."
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a connection code"
+msgstr "Buat kode koneksi"
+
+#: includes/class-lafu-lantern-admin.php:942
+msgid "Create a new code"
+msgstr "Buat kode baru"
+
+#: includes/class-lafu-lantern-admin.php:946
+msgid "Disconnect the Chrome extension from this shop?"
+msgstr "Putuskan ekstensi Chrome dari toko ini?"
+
+#: includes/class-lafu-lantern-admin.php:946
+msgid "Disconnect the extension"
+msgstr "Putuskan ekstensi"
+
+#: includes/class-lafu-lantern-admin.php:953
+msgid "Connection code"
+msgstr "Kode koneksi"
+
+#: includes/class-lafu-lantern-admin.php:953 includes/class-lafu-lantern-admin.php:1409 includes/class-lafu-lantern-admin.php:1417 includes/class-lafu-lantern-admin.php:1427 includes/class-lafu-lantern-admin.php:1431 includes/class-lafu-lantern-admin.php:1435 assets/admin.js:884
+msgid "Close"
+msgstr "Tutup"
+
+#: includes/class-lafu-lantern-admin.php:955
+msgid "Copy this code and paste it in the extension under Your shops > Add a shop. It is shown only now; you can always create a new one."
+msgstr "Salin kode ini dan tempel di ekstensi pada Toko Anda > Tambah toko. Kode hanya ditampilkan sekarang, tetapi Anda selalu bisa membuat yang baru."
+
+#: includes/class-lafu-lantern-admin.php:956
+msgid "Code"
+msgstr "Kode"
+
+#: includes/class-lafu-lantern-admin.php:957
+msgid "Copy code"
+msgstr "Salin kode"
+
+#: includes/class-lafu-lantern-admin.php:957 assets/admin.js:827
+msgid "Done"
+msgstr "Selesai"
+
+#: includes/class-lafu-lantern-admin.php:983 includes/class-lafu-lantern-admin.php:996
+msgid "Multiply by"
+msgstr "Kalikan dengan"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:985
+msgid "Add (%s)"
+msgstr "Tambah (%s)"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:987
+msgid "Fixed price (%s)"
+msgstr "Harga tetap (%s)"
+
+#: includes/class-lafu-lantern-admin.php:991
+msgid "How your prices are made"
+msgstr "Cara harga Anda dihitung"
+
+#: includes/class-lafu-lantern-admin.php:992
+msgid "Cost = AliExpress price + cheapest shipping (when included) + EU customs duty per item from outside the EU (when included). The first rule whose range holds the cost sets the price; otherwise the default rule."
+msgstr "Biaya = harga AliExpress + ongkir termurah (jika disertakan) + bea cukai UE per item dari luar UE (jika disertakan). Aturan pertama yang rentangnya mencakup biaya menentukan harga; jika tidak ada, aturan default yang dipakai."
+
+#: includes/class-lafu-lantern-admin.php:994
+msgid "Default rule"
+msgstr "Aturan default"
+
+#: includes/class-lafu-lantern-admin.php:999 includes/class-lafu-lantern-admin.php:1009 includes/class-lafu-lantern-admin.php:1021 assets/admin.js:426
+msgid "Value"
+msgstr "Nilai"
+
+#: includes/class-lafu-lantern-admin.php:1002
+msgid "Price ranges (optional)"
+msgstr "Rentang harga (opsional)"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:1005
+msgid "Cost from (%s)"
+msgstr "Biaya dari (%s)"
+
+#. translators: %s: currency symbol
+#: includes/class-lafu-lantern-admin.php:1007
+msgid "to (%s, empty = no limit)"
+msgstr "sampai (%s, kosong = tanpa batas)"
+
+#: includes/class-lafu-lantern-admin.php:1008 includes/class-lafu-lantern-admin.php:1016
+msgid "Rule"
+msgstr "Aturan"
+
+#: includes/class-lafu-lantern-admin.php:1014
+msgid "From"
+msgstr "Dari"
+
+#: includes/class-lafu-lantern-admin.php:1015
+msgid "To"
+msgstr "Sampai"
+
+#: includes/class-lafu-lantern-admin.php:1026
+msgid "Save to get another empty row. Leave a row empty to remove it."
+msgstr "Simpan untuk mendapatkan baris kosong lainnya. Kosongkan baris untuk menghapusnya."
+
+#: includes/class-lafu-lantern-admin.php:1028
+msgid "Round up to"
+msgstr "Bulatkan ke atas ke"
+
+#: includes/class-lafu-lantern-admin.php:1036
+msgid "No rounding"
+msgstr "Tanpa pembulatan"
+
+#: includes/class-lafu-lantern-admin.php:1042
+msgid "Compare-at price factor"
+msgstr "Faktor harga pembanding"
+
+#: includes/class-lafu-lantern-admin.php:1042
+msgid "0 = off, 1.3 = shows a 30 % higher \"was\" price"
+msgstr "0 = nonaktif, 1.3 = menampilkan harga “semula” 30% lebih tinggi"
+
+#: includes/class-lafu-lantern-admin.php:1044
+msgid "Most customers are in"
+msgstr "Sebagian besar pelanggan berada di"
+
+#: includes/class-lafu-lantern-admin.php:1044
+msgid "shipping is priced to this country"
+msgstr "ongkir dihitung ke negara ini"
+
+#: includes/class-lafu-lantern-admin.php:1052
+msgid "Include the cheapest AliExpress shipping in the cost"
+msgstr "Sertakan ongkir AliExpress termurah dalam biaya"
+
+#: includes/class-lafu-lantern-admin.php:1053
+msgid "Shipping when AliExpress gives none"
+msgstr "Ongkir jika AliExpress tidak memberikannya"
+
+#: includes/class-lafu-lantern-admin.php:1053
+msgid "Lantern checks each product's real shipping once a week, with the method your orders use. This fee is used only until then, e.g. 2.99"
+msgstr "Lantern memeriksa ongkir asli setiap produk seminggu sekali, dengan metode yang dipakai pesanan Anda. Biaya ini hanya dipakai sampai saat itu, mis. 2.99"
+
+#: includes/class-lafu-lantern-admin.php:1054
+msgid "Include the VAT AliExpress charges you"
+msgstr "Sertakan PPN yang dikenakan AliExpress kepada Anda"
+
+#: includes/class-lafu-lantern-admin.php:1054
+msgid "AliExpress adds VAT for EU addresses at checkout; your shop VAT comes on top of your price."
+msgstr "AliExpress menambahkan PPN untuk alamat UE saat checkout; PPN toko Anda ditambahkan di atas harga Anda."
+
+#: includes/class-lafu-lantern-admin.php:1055
+msgid "Include the EU customs duty on items from outside the EU"
+msgstr "Sertakan bea cukai UE untuk item dari luar UE"
+
+#: includes/class-lafu-lantern-admin.php:1055
+msgid "3 € per item from 1 July 2026. Leave on when you sell in the EU."
+msgstr "3 € per item mulai 1 Juli 2026. Biarkan aktif jika Anda berjualan di UE."
+
+#: includes/class-lafu-lantern-admin.php:1056
+msgid "Save pricing"
+msgstr "Simpan harga"
+
+#: includes/class-lafu-lantern-admin.php:1071
+msgid "Apply to all products"
+msgstr "Terapkan ke semua produk"
+
+#: includes/class-lafu-lantern-admin.php:1072
+msgid "Saved pricing reaches your products on the hourly sync. See first what the pricing above would change, then apply it to every product at once. Products with a locked price never change."
+msgstr "Harga yang disimpan sampai ke produk Anda pada sinkronisasi setiap jam. Lihat dulu apa yang akan diubah oleh harga di atas, lalu terapkan ke semua produk sekaligus. Produk dengan harga terkunci tidak pernah berubah."
+
+#. translators: %d: number of prices
+#: includes/class-lafu-lantern-admin.php:1075
+msgid "%d price is held because it would change more than your limit."
+msgid_plural "%d prices are held because they would change more than your limit."
+msgstr[0] "%d harga ditahan karena akan berubah melebihi batas Anda."
+
+#: includes/class-lafu-lantern-admin.php:1077
+msgid "Preview changes"
+msgstr "Pratinjau perubahan"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1082
+msgid "Hold prices that would change more than %d %% for my review"
+msgstr "Tahan untuk saya tinjau harga yang akan berubah lebih dari %d %%"
+
+#: includes/class-lafu-lantern-admin.php:1084
+msgid "Save and apply to all products"
+msgstr "Simpan dan terapkan ke semua produk"
+
+#: includes/class-lafu-lantern-admin.php:1086 includes/class-lafu-lantern-admin.php:1258 assets/admin.js:882
+msgid "Stop"
+msgstr "Hentikan"
+
+#: includes/class-lafu-lantern-admin.php:1101
+msgid "New products are"
+msgstr "Produk baru dibuat sebagai"
+
+#: includes/class-lafu-lantern-admin.php:1103
+msgid "Drafts (check first)"
+msgstr "Draf (periksa dulu)"
+
+#: includes/class-lafu-lantern-admin.php:1104
+msgid "Published right away"
+msgstr "Langsung diterbitkan"
+
+#: includes/class-lafu-lantern-admin.php:1107
+msgid "Default category"
+msgstr "Kategori default"
+
+#: includes/class-lafu-lantern-admin.php:1113
+msgid "None"
+msgstr "Tidak ada"
+
+#: includes/class-lafu-lantern-admin.php:1120
+msgid "Images per product"
+msgstr "Gambar per produk"
+
+#: includes/class-lafu-lantern-admin.php:1121
+msgid "Import every variant (colour, size…)"
+msgstr "Impor setiap varian (warna, ukuran…)"
+
+#: includes/class-lafu-lantern-admin.php:1121
+msgid "Off: only the cheapest variant in stock, as a simple product."
+msgstr "Nonaktif: hanya varian termurah yang tersedia, sebagai produk sederhana."
+
+#: includes/class-lafu-lantern-admin.php:1122
+msgid "Import the AliExpress description"
+msgstr "Impor deskripsi AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1123
+msgid "Put the specifications in the short description"
+msgstr "Masukkan spesifikasi ke deskripsi singkat"
+
+#: includes/class-lafu-lantern-admin.php:1124
+msgid "Skip unbranded mains chargers and adapters"
+msgstr "Lewati pengisi daya dan adaptor listrik tanpa merek"
+
+#: includes/class-lafu-lantern-admin.php:1124
+msgid "EU product-safety authorities treat them as a fire risk. Branded devices are always fine."
+msgstr "Otoritas keamanan produk UE menganggapnya berisiko kebakaran. Perangkat bermerek selalu aman."
+
+#: includes/class-lafu-lantern-admin.php:1125
+msgid "Products already in your shop"
+msgstr "Produk yang sudah ada di toko Anda"
+
+#: includes/class-lafu-lantern-admin.php:1126
+msgid "Lantern never makes a second copy of an AliExpress product, also when it came from AliNext or AliDropship."
+msgstr "Lantern tidak pernah membuat salinan kedua dari produk AliExpress, juga ketika produk itu berasal dari AliNext atau AliDropship."
+
+#: includes/class-lafu-lantern-admin.php:1130
+msgid "When it is already in the shop"
+msgstr "Jika sudah ada di toko"
+
+#: includes/class-lafu-lantern-admin.php:1132 includes/class-lafu-lantern-admin.php:1141
+msgid "Skip it"
+msgstr "Lewati"
+
+#: includes/class-lafu-lantern-admin.php:1133
+msgid "Update its price and stock"
+msgstr "Perbarui harga dan stoknya"
+
+#: includes/class-lafu-lantern-admin.php:1139
+msgid "When it is in the bin"
+msgstr "Jika ada di tempat sampah"
+
+#: includes/class-lafu-lantern-admin.php:1142
+msgid "Import it again"
+msgstr "Impor lagi"
+
+#: includes/class-lafu-lantern-admin.php:1169
+msgid "AliExpress sellers name the same thing in many ways: Color, Colour, Main Color. Map each name to one of your own attributes, so customers can filter by it and every product looks the same. New imports use the map. Products already in your shop change only when you apply it below."
+msgstr "Penjual AliExpress menyebut hal yang sama dengan banyak cara: Color, Colour, Main Color. Petakan setiap nama ke salah satu atribut milik Anda, agar pelanggan bisa memfilter dengannya dan semua produk terlihat seragam. Impor baru memakai pemetaan ini. Produk yang sudah ada di toko baru berubah saat Anda menerapkannya di bawah."
+
+#: includes/class-lafu-lantern-admin.php:1171
+msgid "Your shop has no attributes of its own yet. Add them first, for example Colour and Size."
+msgstr "Toko Anda belum punya atribut sendiri. Tambahkan dulu, misalnya Warna dan Ukuran."
+
+#: includes/class-lafu-lantern-admin.php:1171
+msgid "Add attributes"
+msgstr "Tambah atribut"
+
+#. translators: 1: products read, 2: all products with variants
+#: includes/class-lafu-lantern-admin.php:1177
+msgid "Reading the attributes of your products in the background: %1$d of %2$d. Reload this page in a moment to see them all."
+msgstr "Membaca atribut produk Anda di latar belakang: %1$d dari %2$d. Muat ulang halaman ini sebentar lagi untuk melihat semuanya."
+
+#: includes/class-lafu-lantern-admin.php:1183
+msgid "No AliExpress attributes yet. They appear here when you import products with variants."
+msgstr "Belum ada atribut AliExpress. Atribut muncul di sini saat Anda mengimpor produk dengan varian."
+
+#: includes/class-lafu-lantern-admin.php:1185
+msgid "Type to find a value of your attribute. Leave it empty to use a value with the same name, made for you when it is missing."
+msgstr "Ketik untuk menemukan nilai atribut Anda. Biarkan kosong untuk memakai nilai dengan nama yang sama, yang dibuat jika belum ada."
+
+#. translators: %d: number of products
+#: includes/class-lafu-lantern-admin.php:1195
+msgid "Products: %d"
+msgstr "Produk: %d"
+
+#: includes/class-lafu-lantern-admin.php:1203
+msgid "Attribute in your shop"
+msgstr "Atribut di toko Anda"
+
+#: includes/class-lafu-lantern-admin.php:1205
+msgid "Keep as is"
+msgstr "Biarkan apa adanya"
+
+#: includes/class-lafu-lantern-admin.php:1206
+msgid "Use my attribute"
+msgstr "Pakai atribut saya"
+
+#: includes/class-lafu-lantern-admin.php:1207
+msgid "Leave out"
+msgstr "Jangan sertakan"
+
+#: includes/class-lafu-lantern-admin.php:1211
+msgid "Your attribute"
+msgstr "Atribut Anda"
+
+#: includes/class-lafu-lantern-admin.php:1211
+msgid "Choose…"
+msgstr "Pilih…"
+
+#: includes/class-lafu-lantern-admin.php:1223
+msgid "AliExpress value"
+msgstr "Nilai di AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1223
+msgid "Value in your shop"
+msgstr "Nilai di toko Anda"
+
+#: includes/class-lafu-lantern-admin.php:1241
+msgid "Save and look for attributes again"
+msgstr "Simpan dan cari atribut lagi"
+
+#: includes/class-lafu-lantern-admin.php:1253
+msgid "Apply to products already in your shop"
+msgstr "Terapkan ke produk yang sudah ada di toko"
+
+#: includes/class-lafu-lantern-admin.php:1254
+msgid "Uses the saved map. Save your changes first. Variants keep their AliExpress link, so sync and orders work as before. Running it again changes nothing more."
+msgstr "Memakai pemetaan yang tersimpan, jadi simpan perubahan Anda dulu. Varian tetap terhubung ke AliExpress, jadi sinkronisasi dan pesanan berjalan seperti biasa. Menjalankannya lagi tidak mengubah apa pun."
+
+#: includes/class-lafu-lantern-admin.php:1255
+msgid "Count products"
+msgstr "Hitung produk"
+
+#: includes/class-lafu-lantern-admin.php:1257
+msgid "Apply to these products"
+msgstr "Terapkan ke produk ini"
+
+#: includes/class-lafu-lantern-admin.php:1268
+msgid "Price and stock sync"
+msgstr "Sinkronisasi harga dan stok"
+
+#: includes/class-lafu-lantern-admin.php:1269
+msgid "Sync stock"
+msgstr "Sinkronkan stok"
+
+#: includes/class-lafu-lantern-admin.php:1269
+msgid "Stock follows AliExpress. A product AliExpress no longer sells goes out of stock; it is never deleted."
+msgstr "Stok mengikuti AliExpress. Produk yang tidak lagi dijual AliExpress menjadi stok habis; tidak pernah dihapus."
+
+#: includes/class-lafu-lantern-admin.php:1270
+msgid "Sync prices"
+msgstr "Sinkronkan harga"
+
+#: includes/class-lafu-lantern-admin.php:1270
+msgid "Prices follow the AliExpress cost through your pricing rules. A product with a locked price never changes."
+msgstr "Harga mengikuti biaya AliExpress melalui aturan harga Anda. Produk dengan harga terkunci tidak pernah berubah."
+
+#: includes/class-lafu-lantern-admin.php:1271
+msgid "Hold a price when the AliExpress cost jumps more than"
+msgstr "Tahan harga saat biaya AliExpress berubah lebih dari"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1274
+msgid "Never hold"
+msgstr "Jangan pernah tahan"
+
+#. translators: %d: percent
+#: includes/class-lafu-lantern-admin.php:1274
+msgid "%d%%"
+msgstr "%d%%"
+
+#: includes/class-lafu-lantern-admin.php:1278
+msgid "A held price stays as it is and shows in the change log. Press Sync now on the product to take the new price."
+msgstr "Harga yang ditahan tetap seperti semula dan muncul di log perubahan. Tekan Sinkronkan sekarang pada produk untuk mengambil harga baru."
+
+#: includes/class-lafu-lantern-admin.php:1279
+msgid "Run every"
+msgstr "Jalankan setiap"
+
+#. translators: %d: hours
+#: includes/class-lafu-lantern-admin.php:1282
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d jam"
+
+#: includes/class-lafu-lantern-admin.php:1284
+msgid "Products per run"
+msgstr "Produk per proses"
+
+#: includes/class-lafu-lantern-admin.php:1285
+msgid "A run never uses more than half of the requests left today, so searching and ordering always have room."
+msgstr "Satu proses tidak pernah memakai lebih dari separuh sisa permintaan hari ini, jadi pencarian dan pemesanan selalu punya ruang."
+
+#: includes/class-lafu-lantern-admin.php:1297
+msgid "Orders to AliExpress"
+msgstr "Pesanan ke AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1298
+msgid "Order on AliExpress by itself when an order is paid"
+msgstr "Pesan di AliExpress secara otomatis saat pesanan dibayar"
+
+#: includes/class-lafu-lantern-admin.php:1298
+msgid "You still pay each AliExpress order in your AliExpress account."
+msgstr "Anda tetap membayar setiap pesanan AliExpress di akun AliExpress Anda."
+
+#: includes/class-lafu-lantern-admin.php:1302 includes/class-lafu-lantern-orders.php:173 assets/admin.js:1290 assets/product.js:121
+msgid "Shipping method"
+msgstr "Metode pengiriman"
+
+#: includes/class-lafu-lantern-admin.php:1304
+msgid "Cheapest with tracking"
+msgstr "Termurah dengan pelacakan"
+
+#: includes/class-lafu-lantern-admin.php:1305
+msgid "Cheapest"
+msgstr "Termurah"
+
+#: includes/class-lafu-lantern-admin.php:1306
+msgid "Fastest"
+msgstr "Tercepat"
+
+#: includes/class-lafu-lantern-admin.php:1307
+msgid "The one saved on the product"
+msgstr "Yang tersimpan di produk"
+
+#: includes/class-lafu-lantern-admin.php:1310
+msgid "Note to the seller"
+msgstr "Catatan untuk penjual"
+
+#: includes/class-lafu-lantern-admin.php:1310
+msgid "e.g. \"No invoice or price in the parcel, please.\""
+msgstr "mis. “Tolong jangan sertakan faktur atau harga di dalam paket.”"
+
+#: includes/class-lafu-lantern-admin.php:1311
+msgid "Your phone for AliExpress orders"
+msgstr "Telepon Anda untuk pesanan AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1311
+msgid "Used when the customer gave none. AliExpress needs a phone on every order."
+msgstr "Dipakai jika pelanggan tidak memberi nomor. AliExpress butuh nomor telepon di setiap pesanan."
+
+#: includes/class-lafu-lantern-admin.php:1312
+msgid "Use my phone on every AliExpress order"
+msgstr "Pakai nomor saya di setiap pesanan AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1312
+msgid "Carrier texts (pickup code, last pickup day, customs) then come to you, not the customer. Forward them to the customer, or they may miss their parcel."
+msgstr "SMS kurir (kode pengambilan, hari terakhir pengambilan, bea cukai) akan masuk ke Anda, bukan ke pelanggan. Teruskan ke pelanggan, atau paketnya bisa terlewat."
+
+#: includes/class-lafu-lantern-admin.php:1313
+msgid "Email me when an automatic order fails"
+msgstr "Kirim email kepada saya saat pesanan otomatis gagal"
+
+#: includes/class-lafu-lantern-admin.php:1326
+msgid "LAFU Lantern checks your AliExpress orders every hour. When a parcel gets its tracking number, the order gets a note and the number appears where you choose here."
+msgstr "LAFU Lantern memeriksa pesanan AliExpress Anda setiap jam. Saat paket mendapat nomor resi, pesanan mendapat catatan dan nomornya muncul di tempat yang Anda pilih di sini."
+
+#: includes/class-lafu-lantern-admin.php:1327
+msgid "Show tracking on the order page in My Account and in order emails"
+msgstr "Tampilkan pelacakan di halaman pesanan Akun Saya dan di email pesanan"
+
+#: includes/class-lafu-lantern-admin.php:1328
+msgid "Send the customer an \"on its way\" email"
+msgstr "Kirim email “sedang dikirim” ke pelanggan"
+
+#: includes/class-lafu-lantern-admin.php:1332
+msgid "Tracking links open"
+msgstr "Tautan pelacakan membuka"
+
+#: includes/class-lafu-lantern-admin.php:1336
+msgid "Cainiao (AliExpress)"
+msgstr "Cainiao (AliExpress)"
+
+#: includes/class-lafu-lantern-admin.php:1339
+msgid "Open the local carrier's page when Lantern knows the carrier"
+msgstr "Buka halaman kurir lokal jika Lantern mengenali kurirnya"
+
+#: includes/class-lafu-lantern-admin.php:1339
+msgid "Posti, Matkahuolto, PostNord, Bring, DHL, UPS, GLS, DPD. Other numbers open the site above."
+msgstr "Posti, Matkahuolto, PostNord, Bring, DHL, UPS, GLS, DPD. Nomor lain membuka situs di atas."
+
+#: includes/class-lafu-lantern-admin.php:1340
+msgid "Hide AliExpress and China in what customers see"
+msgstr "Sembunyikan AliExpress dan Tiongkok dari pelanggan"
+
+#: includes/class-lafu-lantern-admin.php:1340
+msgid "Carrier names and tracking events without AliExpress, Cainiao, China or Chinese cities."
+msgstr "Nama kurir dan peristiwa pelacakan tanpa AliExpress, Cainiao, Tiongkok, atau kota-kota di Tiongkok."
+
+#. translators: %s: plugin name, e.g. WooCommerce Shipment Tracking
+#: includes/class-lafu-lantern-admin.php:1344
+msgid "Add tracking numbers to %s"
+msgstr "Tambahkan nomor pelacakan ke %s"
+
+#. translators: %s: plugin name, e.g. WooCommerce Shipment Tracking
+#: includes/class-lafu-lantern-admin.php:1344
+msgid "Every AliExpress parcel is added to the order's list there, a second parcel after the first. Customers still see each number once."
+msgstr "Setiap paket AliExpress ditambahkan ke daftar pesanan di sana, paket kedua setelah yang pertama. Pelanggan tetap melihat setiap nomor sekali."
+
+#: includes/class-lafu-lantern-admin.php:1349
+msgid "Mark the order Completed"
+msgstr "Tandai pesanan Selesai"
+
+#: includes/class-lafu-lantern-admin.php:1351
+msgid "Myself"
+msgstr "Saya sendiri"
+
+#: includes/class-lafu-lantern-admin.php:1352
+msgid "When every parcel is sent"
+msgstr "Saat semua paket sudah dikirim"
+
+#: includes/class-lafu-lantern-admin.php:1353
+msgid "When every parcel is delivered"
+msgstr "Saat semua paket sudah diterima"
+
+#. translators: %s: shortcode
+#: includes/class-lafu-lantern-admin.php:1357
+msgid "A tracking page for guests: put %s on any page. Customers enter their order number and email."
+msgstr "Halaman pelacakan untuk tamu: letakkan %s di halaman mana pun. Pelanggan memasukkan nomor pesanan dan email mereka."
+
+#: includes/class-lafu-lantern-admin.php:1358
+msgid "Edit the \"on its way\" email"
+msgstr "Edit email “sedang dikirim”"
+
+#: includes/class-lafu-lantern-admin.php:1371
+msgid "Show the delivery time on product pages"
+msgstr "Tampilkan waktu pengiriman di halaman produk"
+
+#: includes/class-lafu-lantern-admin.php:1371
+msgid "From the AliExpress shipping method, e.g. \"Delivery in 7–12 days\"."
+msgstr "Dari metode pengiriman AliExpress, mis. “Tiba dalam 7–12 hari”."
+
+#: includes/class-lafu-lantern-admin.php:1382
+msgid "Move your products to LAFU Lantern"
+msgstr "Pindahkan produk Anda ke LAFU Lantern"
+
+#: includes/class-lafu-lantern-admin.php:1383
+msgid "LAFU Lantern reads the other plugin's saved data and adds its own next to it. Nothing of the other plugin is changed or deleted, so you can go back. Start with a dry run."
+msgstr "LAFU Lantern membaca data tersimpan plugin lain dan menambahkan datanya sendiri di sampingnya. Tidak ada data plugin lain yang diubah atau dihapus, jadi Anda bisa kembali. Mulailah dengan uji coba."
+
+#: includes/class-lafu-lantern-admin.php:1385
+msgid "No products from AliNext (Ali2Woo) or AliDropship were found in this shop."
+msgstr "Tidak ditemukan produk dari AliNext (Ali2Woo) atau AliDropship di toko ini."
+
+#: includes/class-lafu-lantern-admin.php:1392
+msgid "Dry run"
+msgstr "Uji coba"
+
+#: includes/class-lafu-lantern-admin.php:1393
+msgid "Move products"
+msgstr "Pindahkan produk"
+
+#: includes/class-lafu-lantern-admin.php:1409
+msgid "Licence key"
+msgstr "Kunci lisensi"
+
+#: includes/class-lafu-lantern-admin.php:1412
+msgid "You find it in your LAFU account under Licences."
+msgstr "Anda bisa menemukannya di akun LAFU Anda pada bagian Lisensi."
+
+#: includes/class-lafu-lantern-admin.php:1412
+msgid "Open my account"
+msgstr "Buka akun saya"
+
+#: includes/class-lafu-lantern-admin.php:1413
+msgid "Save key"
+msgstr "Simpan kunci"
+
+#: includes/class-lafu-lantern-admin.php:1413 includes/class-lafu-lantern-admin.php:1423 assets/admin.js:472 assets/admin.js:944 assets/admin.js:1333
+msgid "Cancel"
+msgstr "Batal"
+
+#: includes/class-lafu-lantern-admin.php:1417
+msgid "Paste an AliExpress token"
+msgstr "Tempel token AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1419
+msgid "Only when one-click sign-in is not possible, e.g. a token from your own AliExpress app."
+msgstr "Hanya jika login sekali klik tidak memungkinkan, mis. token dari aplikasi AliExpress Anda sendiri."
+
+#: includes/class-lafu-lantern-admin.php:1420
+msgid "Access token"
+msgstr "Token akses"
+
+#: includes/class-lafu-lantern-admin.php:1421
+msgid "Refresh token"
+msgstr "Token penyegaran"
+
+#: includes/class-lafu-lantern-admin.php:1421
+msgid "optional"
+msgstr "opsional"
+
+#: includes/class-lafu-lantern-admin.php:1422
+msgid "Valid until"
+msgstr "Berlaku hingga"
+
+#: includes/class-lafu-lantern-admin.php:1423
+msgid "Save token"
+msgstr "Simpan token"
+
+#: includes/class-lafu-lantern-admin.php:1431 includes/class-lafu-lantern-orders.php:180
+msgid "Order on AliExpress"
+msgstr "Pesan di AliExpress"
+
+#: includes/class-lafu-lantern-admin.php:1435
+msgid "Import preview"
+msgstr "Pratinjau impor"
+
+#: includes/class-lafu-lantern-admin.php:1436 assets/admin.js:1045 assets/admin.js:1170
+msgid "Loading…"
+msgstr "Memuat…"
+
+#: includes/class-lafu-lantern-admin.php:1444
+msgid "No category"
+msgstr "Tanpa kategori"
+
+#: includes/class-lafu-lantern-admin.php:1486
+msgid "Licence removed from this shop."
+msgstr "Lisensi dihapus dari toko ini."
+
+#: includes/class-lafu-lantern-admin.php:1502
+msgid "LAFU Lantern answered with an unexpected sign-in address. Try again in a moment."
+msgstr "LAFU Lantern menjawab dengan alamat masuk yang tidak terduga. Coba lagi sebentar lagi."
+
+#: includes/class-lafu-lantern-admin.php:1525
+msgid "Paste the access token."
+msgstr "Tempel token akses."
+
+#: includes/class-lafu-lantern-admin.php:1534
+msgid "Token saved."
+msgstr "Token disimpan."
+
+#: includes/class-lafu-lantern-admin.php:1544
+msgid "AliExpress disconnected."
+msgstr "AliExpress diputuskan."
+
+#: includes/class-lafu-lantern-admin.php:1565
+msgid "The extension is disconnected."
+msgstr "Ekstensi sudah diputuskan."
+
+#: includes/class-lafu-lantern-admin.php:1613
+msgid "Pricing saved. New imports use it now; your products follow on the hourly sync. Use Apply to all products below to see the changes and apply them at once."
+msgstr "Harga disimpan. Impor baru langsung memakainya; produk Anda menyusul pada sinkronisasi setiap jam. Gunakan Terapkan ke semua produk di bawah untuk melihat perubahan dan menerapkannya sekaligus."
+
+#: includes/class-lafu-lantern-admin.php:1623
+msgid "Sync settings saved."
+msgstr "Pengaturan sinkronisasi disimpan."
+
+#: includes/class-lafu-lantern-admin.php:1636
+msgid "Map saved. Lantern is looking for attributes again in the background."
+msgstr "Peta disimpan. Lantern mencari atribut lagi di latar belakang."
+
+#: includes/class-lafu-lantern-admin.php:1638
+msgid "Map saved."
+msgstr "Pemetaan disimpan."
+
+#: includes/class-lafu-lantern-admin.php:1655
+msgid "Unknown settings section."
+msgstr "Bagian pengaturan tidak dikenal."
+
+#: includes/class-lafu-lantern-admin.php:1664
+msgid "Settings saved."
+msgstr "Pengaturan disimpan."
+
+#: includes/class-lafu-lantern-api.php:42
+msgid "Enter your LAFU Lantern licence key first."
+msgstr "Masukkan kunci lisensi LAFU Lantern Anda terlebih dahulu."
+
+#: includes/class-lafu-lantern-api.php:54
+msgid "Connect your AliExpress account first."
+msgstr "Hubungkan akun AliExpress Anda terlebih dahulu."
+
+#: includes/class-lafu-lantern-api.php:70
+msgid "LAFU Lantern could not be reached. Try again in a moment."
+msgstr "LAFU Lantern tidak dapat dihubungi. Coba lagi sebentar lagi."
+
+#: includes/class-lafu-lantern-api.php:74
+msgid "LAFU Lantern answered with something unexpected. Try again in a moment."
+msgstr "LAFU Lantern memberikan jawaban yang tidak terduga. Coba lagi sebentar lagi."
+
+#: includes/class-lafu-lantern-api.php:84
+msgid "Something went wrong."
+msgstr "Terjadi kesalahan."
+
+#. translators: %d: number of attributes
+#: includes/class-lafu-lantern-attributes.php:519
+msgid "Attribute map applied. Attributes changed: %d."
+msgstr "Pemetaan atribut diterapkan. Atribut yang berubah: %d."
+
+#. translators: %d: number of products
+#: includes/class-lafu-lantern-attributes.php:688
+msgid "Attribute map applied to products already in the shop. Products changed: %d."
+msgstr "Pemetaan atribut diterapkan ke produk yang sudah ada di toko. Produk yang berubah: %d."
+
+#: includes/class-lafu-lantern-bulk.php:100
+msgid "No products found on this store page."
+msgstr "Tidak ada produk di halaman toko ini."
+
+#: includes/class-lafu-lantern-bulk.php:140
+msgid "That store list has expired. Send it again from the browser extension."
+msgstr "Daftar toko itu sudah kedaluwarsa. Kirim lagi dari ekstensi browser."
+
+#: includes/class-lafu-lantern-bulk.php:198
+msgid "Search for something first."
+msgstr "Cari sesuatu dulu."
+
+#: includes/class-lafu-lantern-bulk.php:203
+msgid "Pick a collection first."
+msgstr "Pilih koleksi dulu."
+
+#: includes/class-lafu-lantern-bulk.php:216
+msgid "No AliExpress products found in that list."
+msgstr "Tidak ada produk AliExpress di daftar itu."
+
+#: includes/class-lafu-lantern-bulk.php:225
+msgid "Unknown import source."
+msgstr "Sumber impor tidak dikenal."
+
+#: includes/class-lafu-lantern-bulk.php:358
+msgid "No import is running."
+msgstr "Tidak ada impor yang berjalan."
+
+#. translators: 1: imported, 2: already in the shop, 3: failed
+#: includes/class-lafu-lantern-bulk.php:568
+msgid "Import all finished: %1$d imported, %2$d already in the shop, %3$d failed."
+msgstr "Impor semua selesai: %1$d diimpor, %2$d sudah ada di toko, %3$d gagal."
+
+#: includes/class-lafu-lantern-carriers.php:156 includes/class-lafu-lantern-carriers.php:159
+msgid "the origin country"
+msgstr "negara asal"
+
+#: includes/class-lafu-lantern-email-shipped.php:37
+msgid "Order shipped (LAFU Lantern)"
+msgstr "Pesanan dikirim (LAFU Lantern)"
+
+#: includes/class-lafu-lantern-email-shipped.php:38
+msgid "Sent to the customer when a parcel from AliExpress gets its tracking number."
+msgstr "Dikirim ke pelanggan saat paket dari AliExpress mendapat nomor resi."
+
+#: includes/class-lafu-lantern-email-shipped.php:56
+msgid "Your {site_title} order {order_number} is on its way"
+msgstr "Pesanan {order_number} Anda di {site_title} sedang dalam perjalanan"
+
+#: includes/class-lafu-lantern-email-shipped.php:65
+msgid "Your order is on its way"
+msgstr "Pesanan Anda sedang dalam perjalanan"
+
+#: includes/class-lafu-lantern-email-shipped.php:74
+msgid "The tracking page may need a day before it shows the first scan."
+msgstr "Halaman pelacakan mungkin butuh sehari sebelum menampilkan pemindaian pertama."
+
+#: includes/class-lafu-lantern-extension.php:110
+msgid "This connection code is only for the LAFU Lantern extension."
+msgstr "Kode koneksi ini hanya untuk ekstensi LAFU Lantern."
+
+#: includes/class-lafu-lantern-extension.php:231
+msgid "Too many wrong keys. Try again in 10 minutes."
+msgstr "Terlalu banyak kode yang salah. Coba lagi dalam 10 menit."
+
+#: includes/class-lafu-lantern-extension.php:233
+msgid "This connection code is not valid any more. Create a new one in LAFU Lantern > Settings > Connection."
+msgstr "Kode koneksi ini sudah tidak berlaku. Buat yang baru di LAFU Lantern > Pengaturan > Koneksi."
+
+#: includes/class-lafu-lantern-importer.php:222
+msgid "Missing AliExpress product id."
+msgstr "ID produk AliExpress tidak ada."
+
+#: includes/class-lafu-lantern-importer.php:266
+msgid "AliExpress lists no buyable variants for this product."
+msgstr "AliExpress tidak mencantumkan varian yang dapat dibeli untuk produk ini."
+
+#: includes/class-lafu-lantern-importer.php:351
+msgid "WooCommerce could not save the product."
+msgstr "WooCommerce tidak dapat menyimpan produk."
+
+#: includes/class-lafu-lantern-importer.php:418
+msgid "Imported from AliExpress and published."
+msgstr "Diimpor dari AliExpress dan diterbitkan."
+
+#: includes/class-lafu-lantern-importer.php:418
+msgid "Imported from AliExpress as a draft."
+msgstr "Diimpor dari AliExpress sebagai draf."
+
+#: includes/class-lafu-lantern-license.php:119
+msgid "That does not look like a LAFU licence key. It starts with oma_lic_."
+msgstr "Itu tidak terlihat seperti kunci lisensi LAFU. Kunci diawali dengan oma_lic_."
+
+#: includes/class-lafu-lantern-license.php:133
+msgid "Licence saved."
+msgstr "Lisensi disimpan."
+
+#: includes/class-lafu-lantern-license.php:157
+msgid "This licence key was not found."
+msgstr "Kunci lisensi ini tidak ditemukan."
+
+#: includes/class-lafu-lantern-license.php:158
+msgid "This licence is suspended."
+msgstr "Lisensi ini ditangguhkan."
+
+#: includes/class-lafu-lantern-license.php:159
+msgid "This licence has expired."
+msgstr "Lisensi ini telah kedaluwarsa."
+
+#: includes/class-lafu-lantern-license.php:160
+msgid "This key is for another LAFU product."
+msgstr "Kunci ini untuk produk LAFU lain."
+
+#: includes/class-lafu-lantern-license.php:161
+msgid "All shops of this licence are in use. Free one in your LAFU account or upgrade."
+msgstr "Semua slot toko untuk lisensi ini sedang dipakai. Kosongkan satu di akun LAFU Anda atau tingkatkan paket."
+
+#: includes/class-lafu-lantern-license.php:162
+msgid "This licence belongs to another shop."
+msgstr "Lisensi ini milik toko lain."
+
+#: includes/class-lafu-lantern-license.php:164
+msgid "The licence could not be checked."
+msgstr "Lisensi tidak dapat diperiksa."
+
+#: includes/class-lafu-lantern-orders.php:127
+msgid "AliExpress (LAFU Lantern)"
+msgstr "AliExpress (LAFU Lantern)"
+
+#: includes/class-lafu-lantern-orders.php:148
+msgid "Check your AliExpress orders"
+msgstr "Periksa pesanan AliExpress Anda"
+
+#: includes/class-lafu-lantern-orders.php:149
+msgid "Not ordered, try again"
+msgstr "Belum dipesan, coba lagi"
+
+#: includes/class-lafu-lantern-orders.php:155
+msgid "Customer tax ID (required in this country)"
+msgstr "Nomor pajak pelanggan (wajib di negara ini)"
+
+#: includes/class-lafu-lantern-orders.php:155
+msgid "Customer tax or customs ID (helps customs)"
+msgstr "Nomor pajak atau bea cukai pelanggan (membantu proses bea cukai)"
+
+#: includes/class-lafu-lantern-orders.php:171
+msgid "This item has no AliExpress variant. Re-import the product."
+msgstr "Item ini tidak memiliki varian AliExpress. Impor ulang produknya."
+
+#: includes/class-lafu-lantern-orders.php:174
+msgid "Loading shipping methods…"
+msgstr "Memuat metode pengiriman…"
+
+#: includes/class-lafu-lantern-orders.php:181
+msgid "Places the order with your AliExpress account and the customer's address. You pay AliExpress as usual."
+msgstr "Membuat pesanan dengan akun AliExpress Anda dan alamat pelanggan. Anda membayar AliExpress seperti biasa."
+
+#: includes/class-lafu-lantern-orders.php:183
+msgid "You can order on AliExpress once this order is paid."
+msgstr "Anda dapat memesan di AliExpress setelah pesanan ini dibayar."
+
+#: includes/class-lafu-lantern-orders.php:189
+msgid "Check status now"
+msgstr "Periksa status sekarang"
+
+#: includes/class-lafu-lantern-orders.php:207
+msgid "Not checked yet"
+msgstr "Belum diperiksa"
+
+#. translators: %s: AliExpress order number
+#: includes/class-lafu-lantern-orders.php:209
+msgid "AliExpress %s"
+msgstr "AliExpress %s"
+
+#. translators: %s: time left, e.g. "2 hours"
+#: includes/class-lafu-lantern-orders.php:215
+msgid "closes in %s"
+msgstr "ditutup dalam %s"
+
+#: includes/class-lafu-lantern-orders.php:225
+msgid "AliExpress view"
+msgstr "Tampilan AliExpress"
+
+#: includes/class-lafu-lantern-orders.php:250
+msgid "Waiting for your payment"
+msgstr "Menunggu pembayaran Anda"
+
+#: includes/class-lafu-lantern-orders.php:251 includes/class-lafu-lantern-orders.php:1165
+msgid "Seller is preparing"
+msgstr "Penjual sedang menyiapkan"
+
+#: includes/class-lafu-lantern-orders.php:252
+msgid "Partly shipped"
+msgstr "Dikirim sebagian"
+
+#: includes/class-lafu-lantern-orders.php:253 includes/class-lafu-lantern-orders.php:1166
+msgid "Shipped"
+msgstr "Dikirim"
+
+#: includes/class-lafu-lantern-orders.php:254
+msgid "Completed"
+msgstr "Selesai"
+
+#: includes/class-lafu-lantern-orders.php:255 includes/class-lafu-lantern-orders.php:1168
+msgid "Closed"
+msgstr "Ditutup"
+
+#: includes/class-lafu-lantern-orders.php:256
+msgid "Being cancelled"
+msgstr "Sedang dibatalkan"
+
+#: includes/class-lafu-lantern-orders.php:257 includes/class-lafu-lantern-orders.php:1162
+msgid "Needs attention"
+msgstr "Perlu perhatian"
+
+#: includes/class-lafu-lantern-orders.php:339
+msgid "The order is not paid yet."
+msgstr "Pesanan belum dibayar."
+
+#: includes/class-lafu-lantern-orders.php:342 includes/class-lafu-lantern-orders.php:393
+msgid "The last attempt may have reached AliExpress. Check your AliExpress orders, then press \"Not ordered, try again\" on the order."
+msgstr "Percobaan terakhir mungkin sudah sampai ke AliExpress. Periksa pesanan AliExpress Anda, lalu tekan “Belum dipesan, coba lagi” pada pesanan."
+
+#: includes/class-lafu-lantern-orders.php:346
+msgid "This order is being sent to AliExpress right now."
+msgstr "Pesanan ini sedang dikirim ke AliExpress sekarang."
+
+#: includes/class-lafu-lantern-orders.php:411
+msgid "An item has no AliExpress variant. Sync or re-import the product."
+msgstr "Ada item tanpa varian AliExpress. Sinkronkan atau impor ulang produknya."
+
+#. translators: %s: product name
+#: includes/class-lafu-lantern-orders.php:419
+msgid "%s: AliExpress is busy for this product (asked too often). This passes in a few minutes; try again then."
+msgstr "%s: AliExpress sedang sibuk untuk produk ini (terlalu banyak permintaan). Ini akan berlalu dalam beberapa menit, coba lagi nanti."
+
+#: includes/class-lafu-lantern-orders.php:433
+msgid "AliExpress offers no shipping for an item to this address."
+msgstr "AliExpress tidak menawarkan pengiriman untuk salah satu item ke alamat ini."
+
+#: includes/class-lafu-lantern-orders.php:450
+msgid "Every AliExpress item of this order is already ordered."
+msgstr "Semua item AliExpress di pesanan ini sudah dipesan."
+
+#: includes/class-lafu-lantern-orders.php:475
+msgid "AliExpress did not answer in time, so the order may or may not be placed. Check your AliExpress orders before you try again."
+msgstr "AliExpress tidak menjawab tepat waktu, jadi pesanan mungkin sudah dibuat atau belum. Periksa pesanan AliExpress Anda sebelum mencoba lagi."
+
+#: includes/class-lafu-lantern-orders.php:482
+msgid "AliExpress returned an order that is already linked to this order, so nothing new was placed. Try again; if it repeats, order the item on AliExpress by hand."
+msgstr "AliExpress mengembalikan pesanan yang sudah tertaut ke pesanan ini, jadi tidak ada pesanan baru. Coba lagi; jika terulang, pesan barangnya di AliExpress secara manual."
+
+#. translators: %s: AliExpress order numbers
+#: includes/class-lafu-lantern-orders.php:516 assets/admin.js:1350
+msgid "Ordered on AliExpress: %s. Pay it in your AliExpress account."
+msgstr "Dipesan di AliExpress: %s. Bayar di akun AliExpress Anda."
+
+#. translators: %s: country name
+#: includes/class-lafu-lantern-orders.php:536
+msgid "AliExpress cannot deliver this to %s right now: the variant is sold out or the seller does not ship there. Leave it out and order the rest, or find it from another seller."
+msgstr "AliExpress tidak bisa mengirim ini ke %s sekarang: varian habis atau penjual tidak mengirim ke sana. Lewati dan pesan sisanya, atau cari dari penjual lain."
+
+#: includes/class-lafu-lantern-orders.php:539
+msgid "AliExpress no longer sells this product."
+msgstr "AliExpress tidak lagi menjual produk ini."
+
+#: includes/class-lafu-lantern-orders.php:542
+msgid "Sold out on AliExpress."
+msgstr "Habis di AliExpress."
+
+#: includes/class-lafu-lantern-orders.php:569
+msgid "No AliExpress variant linked. Sync or re-import the product."
+msgstr "Tidak ada varian AliExpress yang tertaut. Sinkronkan atau impor ulang produk."
+
+#: includes/class-lafu-lantern-orders.php:595
+msgid "Sold out on AliExpress. Leave it out and order the rest, or find it from another seller."
+msgstr "Habis di AliExpress. Lewati dan pesan sisanya, atau cari dari penjual lain."
+
+#. translators: 1: product name, 2: shipping method code, 3: method picked now
+#: includes/class-lafu-lantern-orders.php:654
+msgid "%1$s: the usual shipping (%2$s) is no longer offered; AliExpress now offers %3$s. Check the shipping and order by hand."
+msgstr "%1$s: pengiriman biasa (%2$s) tidak lagi tersedia, AliExpress sekarang menawarkan %3$s. Periksa pengiriman dan pesan secara manual."
+
+#. translators: 1: product name, 2: shipping fee now, 3: shipping fee before
+#: includes/class-lafu-lantern-orders.php:658
+msgid "%1$s: shipping now costs %2$s instead of %3$s. Check the price and order by hand."
+msgstr "%1$s: ongkos kirim sekarang %2$s, sebelumnya %3$s. Periksa harga dan pesan secara manual."
+
+#: includes/class-lafu-lantern-orders.php:681 assets/admin.js:1347 assets/admin.js:1501
+msgid "The order failed."
+msgstr "Pesanan gagal."
+
+#. translators: %s: reason
+#: includes/class-lafu-lantern-orders.php:684
+msgid "AliExpress order failed: %s"
+msgstr "Pesanan AliExpress gagal: %s"
+
+#: includes/class-lafu-lantern-orders.php:875
+msgid "name"
+msgstr "nama"
+
+#: includes/class-lafu-lantern-orders.php:876
+msgid "street address"
+msgstr "alamat jalan"
+
+#: includes/class-lafu-lantern-orders.php:877
+msgid "city"
+msgstr "kota"
+
+#: includes/class-lafu-lantern-orders.php:878
+msgid "postcode"
+msgstr "kode pos"
+
+#: includes/class-lafu-lantern-orders.php:879
+msgid "country"
+msgstr "negara"
+
+#: includes/class-lafu-lantern-orders.php:880
+msgid "phone"
+msgstr "telepon"
+
+#. translators: %s: missing fields, e.g. "city, phone"
+#: includes/class-lafu-lantern-orders.php:900
+msgid "The shipping address has no %s."
+msgstr "Alamat pengiriman belum berisi: %s."
+
+#: includes/class-lafu-lantern-orders.php:902
+msgid "Add the phone to the order, or set a phone to use under Settings > Orders."
+msgstr "Tambahkan telepon ke pesanan, atau atur nomor telepon di Pengaturan > Pesanan."
+
+#: includes/class-lafu-lantern-orders.php:907
+msgid "AliExpress accepts Latin letters only. Write the shipping address of this order in Latin letters (e.g. Cyrillic or Chinese characters are not accepted)."
+msgstr "AliExpress hanya menerima huruf Latin. Tulis alamat pengiriman pesanan ini dengan huruf Latin (mis. huruf Sirilik atau Tionghoa tidak diterima)."
+
+#: includes/class-lafu-lantern-orders.php:912
+msgid "AliExpress needs the customer's tax ID for this country (Brazil: CPF or CNPJ, Chile: RUT). Type it in the box above."
+msgstr "AliExpress memerlukan nomor pajak pelanggan untuk negara ini (Brasil: CPF atau CNPJ, Chili: RUT). Ketik di kotak di atas."
+
+#. translators: 1: time, 2: try number, 3: number of tries
+#: includes/class-lafu-lantern-orders.php:956
+msgid "LAFU Lantern tries the AliExpress order again at %1$s (retry %2$d of %3$d). If the shipping has changed by then, it stops and tells you."
+msgstr "LAFU Lantern akan mencoba lagi pesanan AliExpress pukul %1$s (percobaan %2$d dari %3$d). Jika pengiriman berubah sebelum itu, ia berhenti dan memberi tahu Anda."
+
+#. translators: 1: reason, 2: number of tries
+#: includes/class-lafu-lantern-orders.php:973
+msgid "%1$s Stopped after %2$d automatic retries; order it by hand."
+msgstr "%1$s Dihentikan setelah %2$d percobaan otomatis, pesan secara manual."
+
+#. translators: %s: order number
+#: includes/class-lafu-lantern-orders.php:985
+msgid "Order %s could not be sent to AliExpress"
+msgstr "Pesanan %s tidak dapat dikirim ke AliExpress"
+
+#. translators: 1: reason, 2: link to the order
+#: includes/class-lafu-lantern-orders.php:988
+msgid "LAFU Lantern could not order this on AliExpress:\n\n%1$s\n\nOpen the order: %2$s"
+msgstr "LAFU Lantern tidak dapat memesan ini di AliExpress:\n\n%1$s\n\nBuka pesanan: %2$s"
+
+#: includes/class-lafu-lantern-orders.php:1003
+msgid "Order on AliExpress (LAFU Lantern)"
+msgstr "Pesan di AliExpress (LAFU Lantern)"
+
+#. translators: 1: orders sent, 2: orders that failed
+#: includes/class-lafu-lantern-orders.php:1055
+msgid "LAFU Lantern: %1$d orders sent to AliExpress, %2$d failed (see the order notes)."
+msgstr "LAFU Lantern: %1$d pesanan dikirim ke AliExpress, %2$d gagal (lihat catatan pesanan)."
+
+#: includes/class-lafu-lantern-orders.php:1161
+msgid "To order"
+msgstr "Perlu dipesan"
+
+#: includes/class-lafu-lantern-orders.php:1163
+msgid "Waiting for customer payment"
+msgstr "Menunggu pembayaran pelanggan"
+
+#: includes/class-lafu-lantern-orders.php:1167 includes/class-lafu-lantern-tracking.php:499
+msgid "Delivered"
+msgstr "Diterima"
+
+#: includes/class-lafu-lantern-product-tab.php:77
+msgid "never"
+msgstr "tidak pernah"
+
+#. translators: %s: time, e.g. "2 hours"
+#: includes/class-lafu-lantern-product-tab.php:80
+msgid "%s ago"
+msgstr "%s yang lalu"
+
+#: includes/class-lafu-lantern-product-tab.php:94 includes/class-lafu-lantern-rest.php:521
+msgid "This product is not linked to AliExpress."
+msgstr "Produk ini belum ditautkan ke AliExpress."
+
+#: includes/class-lafu-lantern-product-tab.php:95
+msgid "Link to an AliExpress product"
+msgstr "Tautkan ke produk AliExpress"
+
+#: includes/class-lafu-lantern-product-tab.php:95
+msgid "Link it"
+msgstr "Tautkan"
+
+#: includes/class-lafu-lantern-product-tab.php:123
+msgid "AliExpress product"
+msgstr "Produk AliExpress"
+
+#: includes/class-lafu-lantern-product-tab.php:126
+msgid "Seller"
+msgstr "Penjual"
+
+#: includes/class-lafu-lantern-product-tab.php:128
+msgid "Last sync"
+msgstr "Sinkronisasi terakhir"
+
+#: includes/class-lafu-lantern-product-tab.php:130
+msgid "Moved from"
+msgstr "Dipindahkan dari"
+
+#: includes/class-lafu-lantern-product-tab.php:133 assets/admin.js:1091
+msgid "Sync now"
+msgstr "Sinkronkan sekarang"
+
+#: includes/class-lafu-lantern-product-tab.php:137
+msgid "This product"
+msgstr "Produk ini"
+
+#: includes/class-lafu-lantern-product-tab.php:138
+msgid "Sync with AliExpress"
+msgstr "Sinkronkan dengan AliExpress"
+
+#: includes/class-lafu-lantern-product-tab.php:138
+msgid "Off: Lantern leaves this product alone."
+msgstr "Mati: Lantern tidak menyentuh produk ini."
+
+#: includes/class-lafu-lantern-product-tab.php:139
+msgid "Keep my prices"
+msgstr "Pertahankan harga saya"
+
+#: includes/class-lafu-lantern-product-tab.php:139
+msgid "Prices never change from sync. Single variants can be locked below."
+msgstr "Sinkronisasi tidak pernah mengubah harga. Varian tunggal bisa dikunci di bawah."
+
+#: includes/class-lafu-lantern-product-tab.php:140
+msgid "Keep my stock"
+msgstr "Pertahankan stok saya"
+
+#: includes/class-lafu-lantern-product-tab.php:140
+msgid "Stock never changes from sync, e.g. while you sell your own units."
+msgstr "Sinkronisasi tidak pernah mengubah stok, mis. saat Anda menjual unit sendiri."
+
+#: includes/class-lafu-lantern-product-tab.php:143
+msgid "Stock sync is off in the settings."
+msgstr "Sinkronisasi stok dimatikan di pengaturan."
+
+#: includes/class-lafu-lantern-product-tab.php:146
+msgid "Price sync is off in the settings."
+msgstr "Sinkronisasi harga dimatikan di pengaturan."
+
+#: includes/class-lafu-lantern-product-tab.php:154
+msgid "Shipping from AliExpress"
+msgstr "Pengiriman dari AliExpress"
+
+#. translators: 1: fewest days, 2: most days
+#. translators: 1: fewest delivery days, 2: most delivery days
+#: includes/class-lafu-lantern-product-tab.php:157 assets/admin.js:401 assets/admin.js:405 assets/admin.js:1292 assets/admin.js:1455 assets/product.js:132
+msgid "%1$d–%2$d days"
+msgstr "%1$d–%2$d hari"
+
+#: includes/class-lafu-lantern-product-tab.php:160
+msgid "The rule from your order settings picks it."
+msgstr "Aturan di pengaturan pesanan Anda yang memilihnya."
+
+#: includes/class-lafu-lantern-product-tab.php:162
+msgid "See shipping options"
+msgstr "Lihat opsi pengiriman"
+
+#: includes/class-lafu-lantern-product-tab.php:166
+msgid "Variants"
+msgstr "Varian"
+
+#: includes/class-lafu-lantern-product-tab.php:166
+msgid "Price and stock"
+msgstr "Harga dan stok"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Variant"
+msgstr "Varian"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335 assets/admin.js:374
+msgid "Your price"
+msgstr "Harga Anda"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Cost"
+msgstr "Biaya"
+
+#: includes/class-lafu-lantern-product-tab.php:168
+msgid "Margin"
+msgstr "Margin"
+
+#: includes/class-lafu-lantern-product-tab.php:168 assets/admin.js:335
+msgid "Stock"
+msgstr "Stok"
+
+#: includes/class-lafu-lantern-product-tab.php:168 includes/class-lafu-lantern-product-tab.php:193 assets/admin.js:1086
+msgid "Lock price"
+msgstr "Kunci harga"
+
+#: includes/class-lafu-lantern-product-tab.php:179 assets/admin.js:353
+msgid "Standard"
+msgstr "Standar"
+
+#. translators: %s: AliExpress variant id
+#: includes/class-lafu-lantern-product-tab.php:182
+msgid "AliExpress variant %s"
+msgstr "Varian AliExpress %s"
+
+#. translators: %s: AliExpress variant id
+#: includes/class-lafu-lantern-product-tab.php:182
+msgid "No AliExpress variant yet, matched on the next sync"
+msgstr "Belum ada varian AliExpress, dicocokkan pada sinkronisasi berikutnya"
+
+#. translators: 1: price now, 2: new price
+#: includes/class-lafu-lantern-product-tab.php:185
+msgid "Price held: would change %1$s → %2$s. Sync now takes the new price."
+msgstr "Harga ditahan: akan berubah %1$s → %2$s. Sinkronkan sekarang mengambil harga baru."
+
+#. translators: 1: old cost, 2: new cost
+#: includes/class-lafu-lantern-product-tab.php:188
+msgid "Price held: AliExpress cost %1$s → %2$s. Sync now takes the new price."
+msgstr "Harga ditahan: biaya AliExpress %1$s → %2$s. Sinkronkan sekarang mengambil harga baru."
+
+#: includes/class-lafu-lantern-product-tab.php:196
+msgid "Cost is what AliExpress charges you: the price at the last sync with shipping, VAT and duty as set in Pricing. Margin is what is left of your price after your own VAT and that cost."
+msgstr "Biaya adalah yang dikenakan AliExpress kepada Anda: harga pada sinkronisasi terakhir dengan ongkir, PPN, dan bea sesuai pengaturan di Harga. Margin adalah sisa harga Anda setelah PPN Anda sendiri dan biaya itu."
+
+#: includes/class-lafu-lantern-product-tab.php:200 includes/class-lafu-lantern-product-tab.php:202
+msgid "Change supplier"
+msgstr "Ganti pemasok"
+
+#: includes/class-lafu-lantern-product-tab.php:201
+msgid "Seller gone or too expensive? Link this product to another AliExpress product. Title, description, images, reviews and sales stay. Every variant must match, or nothing changes. Open orders get a note and order from the new seller."
+msgstr "Penjual hilang atau terlalu mahal? Tautkan produk ini ke produk AliExpress lain. Judul, deskripsi, gambar, ulasan, dan penjualan tetap. Setiap varian harus cocok, jika tidak, tidak ada yang berubah. Pesanan terbuka mendapat catatan dan dipesan dari penjual baru."
+
+#: includes/class-lafu-lantern-product-tab.php:202
+msgid "New AliExpress product link"
+msgstr "Tautan produk AliExpress baru"
+
+#: includes/class-lafu-lantern-product-tab.php:287
+msgid "Paste an AliExpress product link."
+msgstr "Tempel tautan produk AliExpress."
+
+#. translators: %d: product id
+#: includes/class-lafu-lantern-product-tab.php:292
+msgid "That AliExpress product is already linked to product #%d."
+msgstr "Produk AliExpress itu sudah ditautkan ke produk #%d."
+
+#. translators: %s: variant names
+#: includes/class-lafu-lantern-product-tab.php:320
+msgid "Nothing was changed: the new product has no match for %s. Pick a product that has every variant."
+msgstr "Tidak ada yang diubah: produk baru tidak punya padanan untuk %s. Pilih produk yang memiliki semua varian."
+
+#. translators: 1: old seller, 2: new seller
+#: includes/class-lafu-lantern-product-tab.php:343
+msgid "Supplier changed from %1$s to %2$s."
+msgstr "Pemasok diganti dari %1$s ke %2$s."
+
+#. translators: 1: seller, 2: number of variants
+#: includes/class-lafu-lantern-product-tab.php:348
+msgid "Now sold from %1$s: %2$d variant matched. Reloading…"
+msgid_plural "Now sold from %1$s: all %2$d variants matched. Reloading…"
+msgstr[0] "Kini dijual dari %1$s: %2$d varian cocok. Memuat ulang…"
+
+#. translators: 1: item, 2: seller, 3: AliExpress product id
+#: includes/class-lafu-lantern-product-tab.php:410
+msgid "Lantern: supplier changed for \"%1$s\" to %2$s (AliExpress %3$s). It will be ordered from the new supplier."
+msgstr "Lantern: pemasok untuk \"%1$s\" diganti ke %2$s (AliExpress %3$s). Akan dipesan dari pemasok baru."
+
+#. translators: 1: prices changed, 2: prices held
+#: includes/class-lafu-lantern-reprice.php:333
+msgid "Pricing applied to all products: %1$d prices changed, %2$d held for your review."
+msgstr "Harga diterapkan ke semua produk: %1$d harga berubah, %2$d ditahan untuk Anda tinjau."
+
+#: includes/class-lafu-lantern-rest.php:242
+msgid "Paste an AliExpress product link or number."
+msgstr "Tempel tautan atau nomor produk AliExpress."
+
+#. translators: %s: country name
+#: includes/class-lafu-lantern-rest.php:324
+msgid "This seller does not deliver to %s. Customers there could not get it."
+msgstr "Penjual ini tidak mengirim ke %s. Pelanggan di sana tidak bisa menerimanya."
+
+#: includes/class-lafu-lantern-rest.php:471
+msgid "Product not found."
+msgstr "Produk tidak ditemukan."
+
+#: includes/class-lafu-lantern-rest.php:708
+msgid "You cannot edit this product."
+msgstr "Anda tidak dapat mengedit produk ini."
+
+#: includes/class-lafu-lantern-rest.php:722 includes/class-lafu-lantern-rest.php:745 includes/class-lafu-lantern-rest.php:766 includes/class-lafu-lantern-rest.php:846 includes/class-lafu-lantern-rest.php:863
+msgid "Order not found."
+msgstr "Pesanan tidak ditemukan."
+
+#: includes/class-lafu-lantern-rest.php:849
+msgid "Checked on AliExpress: not ordered. The order can be sent again."
+msgstr "Sudah dicek di AliExpress: belum dipesan. Pesanan dapat dikirim lagi."
+
+#: includes/class-lafu-lantern-rest.php:875
+msgid "Daily limit reached. Try again tomorrow."
+msgstr "Batas harian tercapai. Coba lagi besok."
+
+#: includes/class-lafu-lantern-rest.php:875
+msgid "Status updated."
+msgstr "Status diperbarui."
+
+#: includes/class-lafu-lantern-rest.php:899 includes/class-lafu-lantern-rest.php:913 includes/class-lafu-lantern-rest.php:928
+msgid "Unknown plugin."
+msgstr "Plugin tidak dikenal."
+
+#: includes/class-lafu-lantern-rest.php:940
+msgid "You can now deactivate the old plugin on the Plugins screen. Its data is kept, so you can go back."
+msgstr "Sekarang Anda bisa menonaktifkan plugin lama di layar Plugin. Datanya tetap disimpan, jadi Anda bisa kembali."
+
+#. translators: %d: days
+#: includes/class-lafu-lantern-storefront.php:60
+msgid "Delivery in about %d day"
+msgid_plural "Delivery in about %d days"
+msgstr[0] "Tiba dalam sekitar %d hari"
+
+#. translators: 1: fewest days, 2: most days
+#: includes/class-lafu-lantern-storefront.php:63
+msgid "Delivery in %1$d–%2$d days"
+msgstr "Tiba dalam %1$d–%2$d hari"
+
+#: includes/class-lafu-lantern-sync.php:245
+msgid "Sync failed."
+msgstr "Sinkronisasi gagal."
+
+#: includes/class-lafu-lantern-sync.php:295
+msgid "no longer on AliExpress, out of stock"
+msgstr "tidak ada lagi di AliExpress, stok habis"
+
+#. translators: 1: item, 2: price now, 3: new price
+#: includes/class-lafu-lantern-sync.php:304
+msgid "%1$s: price would change %2$s → %3$s, more than your limit, so it was kept. Press Sync now on the product, or Apply to all products in Pricing, to take it."
+msgstr "%1$s: harga akan berubah %2$s → %3$s, melebihi batas Anda, jadi tetap dipertahankan. Tekan Sinkronkan sekarang pada produk, atau Terapkan ke semua produk di Harga, untuk mengambilnya."
+
+#. translators: 1: item, 2: old price, 3: new price
+#: includes/class-lafu-lantern-sync.php:328
+msgid "%1$s: price %2$s → %3$s"
+msgstr "%1$s: harga %2$s → %3$s"
+
+#. translators: 1: item, 2: new stock
+#: includes/class-lafu-lantern-sync.php:332
+msgid "%1$s: stock %2$d"
+msgstr "%1$s: stok %2$d"
+
+#: includes/class-lafu-lantern-sync.php:451
+msgid "AliExpress no longer sells this product. It is out of stock."
+msgstr "AliExpress tidak lagi menjual produk ini. Stoknya habis."
+
+#. translators: 1: AliExpress order number, 2: tracking numbers
+#: includes/class-lafu-lantern-tracking.php:328
+msgid "AliExpress order %1$s shipped. Tracking: %2$s"
+msgstr "Pesanan AliExpress %1$s telah dikirim. Resi: %2$s"
+
+#: includes/class-lafu-lantern-tracking.php:467
+msgid "Every AliExpress parcel is delivered."
+msgstr "Semua paket AliExpress sudah diterima."
+
+#: includes/class-lafu-lantern-tracking.php:467
+msgid "Every AliExpress parcel is on its way."
+msgstr "Semua paket AliExpress sedang dalam perjalanan."
+
+#: includes/class-lafu-lantern-tracking.php:496
+msgid "Being prepared"
+msgstr "Sedang disiapkan"
+
+#: includes/class-lafu-lantern-tracking.php:497
+msgid "On its way"
+msgstr "Dalam perjalanan"
+
+#: includes/class-lafu-lantern-tracking.php:498
+msgid "Ready for pick-up"
+msgstr "Siap diambil"
+
+#: includes/class-lafu-lantern-tracking.php:542
+msgid "Your parcel"
+msgid_plural "Your parcels"
+msgstr[0] "Paket Anda"
+
+#. translators: %s: date
+#: includes/class-lafu-lantern-tracking.php:552
+msgid "Estimated delivery %s"
+msgstr "Perkiraan tiba %s"
+
+#: includes/class-lafu-lantern-tracking.php:557 includes/class-lafu-lantern-tracking.php:614 includes/class-lafu-lantern-tracking.php:623
+msgid "Tracking number"
+msgid_plural "Tracking numbers"
+msgstr[0] "Nomor resi"
+
+#: includes/class-lafu-lantern-tracking.php:560
+msgid "Carrier"
+msgstr "Kurir"
+
+#: includes/class-lafu-lantern-tracking.php:573
+msgid "All tracking events"
+msgstr "Semua riwayat pelacakan"
+
+#: includes/class-lafu-lantern-tracking.php:679
+msgid "The form expired. Try again."
+msgstr "Formulir kedaluwarsa. Coba lagi."
+
+#: includes/class-lafu-lantern-tracking.php:681
+msgid "Too many tries. Wait a minute and try again."
+msgstr "Terlalu banyak percobaan. Tunggu satu menit lalu coba lagi."
+
+#: includes/class-lafu-lantern-tracking.php:686
+msgid "No order matches that number and email."
+msgstr "Tidak ada pesanan yang cocok dengan nomor dan email tersebut."
+
+#: includes/class-lafu-lantern-tracking.php:694
+msgid "Order number"
+msgstr "Nomor pesanan"
+
+#: includes/class-lafu-lantern-tracking.php:695
+msgid "Email used for the order"
+msgstr "Email yang dipakai untuk pesanan"
+
+#: includes/class-lafu-lantern-tracking.php:696
+msgid "Track my order"
+msgstr "Lacak pesanan saya"
+
+#. translators: %s: order status
+#: includes/class-lafu-lantern-tracking.php:706
+msgid "Your order is %s. The tracking number shows here as soon as the parcel is sent."
+msgstr "Status pesanan Anda: %s. Nomor resi muncul di sini segera setelah paket dikirim."
+
+#: includes/class-lafu-lantern-updater.php:220
+msgid "Dropshipping for AliExpress: search, import, price and stock sync, orders."
+msgstr "Dropshipping untuk AliExpress: pencarian, impor, sinkronisasi harga dan stok, pesanan."
+
+#: includes/class-lafu-lantern-updater.php:221
+msgid "No changes listed."
+msgstr "Tidak ada perubahan yang dicantumkan."
+
+#: includes/class-lafu-lantern-updater.php:224
+msgid "Automatic updates come with a valid LAFU Lantern licence. Add or renew your licence key under Lantern → Connection, or download the new version from your LAFU account."
+msgstr "Pembaruan otomatis tersedia dengan lisensi LAFU Lantern yang valid. Tambahkan atau perpanjang kunci lisensi Anda di Lantern → Koneksi, atau unduh versi baru dari akun LAFU Anda."
+
+#: includes/class-lafu-lantern-updater.php:255
+msgid "This site has no valid LAFU Lantern licence, so the update cannot be installed automatically. Download it from your LAFU account."
+msgstr "Situs ini tidak memiliki lisensi LAFU Lantern yang valid, jadi pembaruan tidak dapat dipasang secara otomatis. Unduh dari akun LAFU Anda."
+
+#: includes/class-lafu-lantern-updater.php:258
+msgid "The update could not be checked, so it was not installed. Try again later."
+msgstr "Pembaruan tidak dapat diperiksa, jadi tidak dipasang. Coba lagi nanti."
+
+#: includes/class-lafu-lantern-updater.php:267
+msgid "The downloaded update did not match its checksum and was not installed."
+msgstr "Pembaruan yang diunduh tidak cocok dengan checksum-nya dan tidak dipasang."
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:33
+msgid "AliDropship"
+msgstr "AliDropship"
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:141
+msgid "Price rules are not moved from AliDropship. Set them in Pricing."
+msgstr "Aturan harga tidak dipindahkan dari AliDropship. Atur di Harga."
+
+#: includes/migrators/class-lafu-lantern-migrator-alidropship.php:142
+msgid "Variant ids are filled in by the first sync. Order history stays in AliDropship."
+msgstr "ID varian diisi oleh sinkronisasi pertama. Riwayat pesanan tetap di AliDropship."
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:41
+msgid "AliNext (Ali2Woo)"
+msgstr "AliNext (Ali2Woo)"
+
+#. translators: %d: number of rules
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:110
+msgid "%d price rule moves to LAFU Lantern pricing."
+msgid_plural "%d price rules move to LAFU Lantern pricing."
+msgstr[0] "%d aturan harga dipindahkan ke pengaturan harga LAFU Lantern."
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:112
+msgid "Your AliExpress connection moves over (no new sign-in needed)."
+msgstr "Koneksi AliExpress Anda ikut dipindahkan (tidak perlu login ulang)."
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:112
+msgid "No AliExpress connection found in AliNext. Connect AliExpress in LAFU Lantern after the migration."
+msgstr "Tidak ditemukan koneksi AliExpress di AliNext. Hubungkan AliExpress di LAFU Lantern setelah migrasi."
+
+#. translators: %d: variations
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:117
+msgid "%d variation has no AliExpress variant id. It keeps its price but cannot be ordered until the product is re-imported."
+msgid_plural "%d variations have no AliExpress variant id. They keep their prices but cannot be ordered until the products are re-imported."
+msgstr[0] "%d variasi tidak memiliki ID varian AliExpress. Harganya tetap, tetapi tidak dapat dipesan sampai produknya diimpor ulang."
+
+#. translators: %d: products
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:121
+msgid "%d product had syncing turned off in AliNext and stays off."
+msgid_plural "%d products had syncing turned off in AliNext and stay off."
+msgstr[0] "%d produk yang sinkronisasinya nonaktif di AliNext akan tetap nonaktif."
+
+#. translators: %d: order items
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:277
+msgid "%d ordered item keeps its AliExpress order number."
+msgid_plural "%d ordered items keep their AliExpress order numbers."
+msgstr[0] "%d item yang sudah dipesan tetap menyimpan nomor pesanan AliExpress-nya."
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:282
+msgid "Price rules moved. Prices stay as they were; turn on the EU duty and rounding in Pricing when you are ready."
+msgstr "Aturan harga dipindahkan. Harga tetap seperti semula; aktifkan bea cukai UE dan pembulatan di Harga saat Anda siap."
+
+#: includes/migrators/class-lafu-lantern-migrator-alinext.php:287
+msgid "AliExpress connection moved."
+msgstr "Koneksi AliExpress dipindahkan."
+
+#. translators: %s: customer first name
+#: templates/emails/lafu-lantern-shipped.php:22 templates/emails/plain/lafu-lantern-shipped.php:22
+msgid "Hi %s,"
+msgstr "Hai %s,"
+
+#. translators: %s: order number
+#: templates/emails/lafu-lantern-shipped.php:26 templates/emails/plain/lafu-lantern-shipped.php:28
+msgid "More of your order %s is on its way. Here is every parcel so far:"
+msgstr "Bagian lain dari pesanan %s sedang dalam perjalanan. Berikut semua paket sejauh ini:"
+
+#. translators: %s: order number
+#: templates/emails/lafu-lantern-shipped.php:30 templates/emails/plain/lafu-lantern-shipped.php:28
+msgid "Good news: a parcel of your order %s is on its way."
+msgid_plural "Good news: parcels of your order %s are on their way."
+msgstr[0] "Kabar baik: paket dari pesanan Anda %s sedang dalam perjalanan."
+
+#: assets/admin.js:28 assets/admin.js:1904
+msgid "The request failed. Check your connection and try again."
+msgstr "Permintaan gagal. Periksa koneksi Anda dan coba lagi."
+
+#: assets/admin.js:117
+msgid "Copied."
+msgstr "Disalin."
+
+#. translators: %s: product title
+#: assets/admin.js:132
+msgid "Select %s"
+msgstr "Pilih %s"
+
+#: assets/admin.js:142
+msgid "In your shop"
+msgstr "Di toko Anda"
+
+#. translators: %s: AliExpress price
+#: assets/admin.js:153
+msgid "Cost %s"
+msgstr "Biaya %s"
+
+#. translators: %s: number of orders
+#: assets/admin.js:158 assets/admin.js:254
+msgid "%s sold"
+msgstr "%s terjual"
+
+#: assets/admin.js:165
+msgid "All products of this store"
+msgstr "Semua produk toko ini"
+
+#: assets/admin.js:175
+msgid "Preview & import"
+msgstr "Pratinjau & impor"
+
+#: assets/admin.js:201
+msgid "Loading from AliExpress…"
+msgstr "Memuat dari AliExpress…"
+
+#: assets/admin.js:205 assets/admin.js:1263
+msgid "AliExpress did not answer."
+msgstr "AliExpress tidak menjawab."
+
+#: assets/admin.js:221
+msgid "Images to import"
+msgstr "Gambar yang diimpor"
+
+#: assets/admin.js:228
+msgid "Main image"
+msgstr "Gambar utama"
+
+#: assets/admin.js:228
+msgid "Use as main image"
+msgstr "Jadikan gambar utama"
+
+#: assets/admin.js:237
+msgid "Remove image"
+msgstr "Hapus gambar"
+
+#. translators: %s: store name
+#: assets/admin.js:261
+msgid "All products of %s"
+msgstr "Semua produk %s"
+
+#: assets/admin.js:273
+msgid "Open on AliExpress"
+msgstr "Buka di AliExpress"
+
+#: assets/admin.js:282 assets/product.js:117
+msgid "AliExpress has no shipping to your country for this product."
+msgstr "AliExpress tidak memiliki pengiriman ke negara Anda untuk produk ini."
+
+#: assets/admin.js:285
+msgid "This product is already in your shop."
+msgstr "Produk ini sudah ada di toko Anda."
+
+#: assets/admin.js:286
+msgid "Open it"
+msgstr "Buka"
+
+#: assets/admin.js:290
+msgid "Title in your shop"
+msgstr "Judul di toko Anda"
+
+#: assets/admin.js:305
+msgid "Import as"
+msgstr "Impor sebagai"
+
+#: assets/admin.js:306 assets/admin.js:1060
+msgid "Draft"
+msgstr "Draf"
+
+#: assets/admin.js:306 assets/admin.js:1060
+msgid "Published"
+msgstr "Diterbitkan"
+
+#. translators: %d: number of variants
+#: assets/admin.js:327 assets/admin.js:1069
+msgid "%d variant"
+msgid_plural "%d variants"
+msgstr[0] "%d varian"
+
+#: assets/admin.js:330
+msgid "Select all variants"
+msgstr "Pilih semua varian"
+
+#: assets/admin.js:344
+msgid "Import this variant"
+msgstr "Impor varian ini"
+
+#: assets/admin.js:358
+msgid "Variant name in your shop"
+msgstr "Nama varian di toko Anda"
+
+#. translators: %s: country code
+#: assets/admin.js:368
+msgid "from %s, not for your shop"
+msgstr "dari %s, bukan untuk toko Anda"
+
+#. translators: %s: country code
+#: assets/admin.js:368
+msgid "from %s"
+msgstr "dari %s"
+
+#: assets/admin.js:371
+msgid "Out"
+msgstr "Habis"
+
+#: assets/admin.js:396
+msgid "Cost includes the cheapest shipping and customs duty when those are on in Pricing. A price you type here is locked: sync never changes it."
+msgstr "Biaya sudah termasuk ongkir termurah dan bea cukai bila diaktifkan di Harga. Harga yang Anda ketik di sini dikunci: sinkronisasi tidak pernah mengubahnya."
+
+#. translators: %s: cheapest shipping option
+#: assets/admin.js:402
+msgid "Shipping: %s"
+msgstr "Pengiriman: %s"
+
+#: assets/admin.js:402 assets/admin.js:406 assets/admin.js:1293 assets/admin.js:1455 assets/product.js:131
+msgid "free"
+msgstr "gratis"
+
+#: assets/admin.js:406 assets/admin.js:1293 assets/product.js:133
+msgid "tracked"
+msgstr "terlacak"
+
+#: assets/admin.js:406 assets/admin.js:1293 assets/admin.js:1455 assets/product.js:133
+msgid "no tracking"
+msgstr "tanpa pelacakan"
+
+#. translators: %d: number of rows
+#: assets/admin.js:419
+msgid "Specifications (%d)"
+msgstr "Spesifikasi (%d)"
+
+#: assets/admin.js:425
+msgid "Name"
+msgstr "Nama"
+
+#: assets/admin.js:435
+msgid "Remove row"
+msgstr "Hapus baris"
+
+#: assets/admin.js:463
+msgid "Import and publish"
+msgstr "Impor dan terbitkan"
+
+#: assets/admin.js:463
+msgid "Import as draft"
+msgstr "Impor sebagai draf"
+
+#: assets/admin.js:481
+msgid "Pick at least one variant."
+msgstr "Pilih setidaknya satu varian."
+
+#: assets/admin.js:486
+msgid "Yes, publish now"
+msgstr "Ya, terbitkan sekarang"
+
+#: assets/admin.js:487
+msgid "This seller does not deliver to your customers. Publish anyway?"
+msgstr "Penjual ini tidak mengirim ke pelanggan Anda. Tetap terbitkan?"
+
+#: assets/admin.js:487
+msgid "It goes live in your shop right away. Click again to confirm."
+msgstr "Langsung tayang di toko Anda. Klik sekali lagi untuk konfirmasi."
+
+#: assets/admin.js:491
+msgid "Importing… images take a moment."
+msgstr "Mengimpor… gambar butuh sedikit waktu."
+
+#: assets/admin.js:511
+msgid "Import failed."
+msgstr "Impor gagal."
+
+#: assets/admin.js:514
+msgid "Imported and published."
+msgstr "Diimpor dan diterbitkan."
+
+#: assets/admin.js:514
+msgid "Imported as a draft."
+msgstr "Diimpor sebagai draf."
+
+#: assets/admin.js:515
+msgid "Edit in WooCommerce"
+msgstr "Edit di WooCommerce"
+
+#. translators: %d: selected products
+#: assets/admin.js:548
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d dipilih"
+
+#: assets/admin.js:555
+msgid "Search failed."
+msgstr "Pencarian gagal."
+
+#: assets/admin.js:565
+msgid "AliExpress found no products. Try other words."
+msgstr "AliExpress tidak menemukan produk. Coba kata lain."
+
+#. translators: 1: products found, 2: page
+#: assets/admin.js:568
+msgid "%1$s products · page %2$d"
+msgstr "%1$s produk · halaman %2$d"
+
+#: assets/admin.js:583 assets/admin.js:1110
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#: assets/admin.js:590 assets/admin.js:1118
+msgid "Next page"
+msgstr "Halaman berikutnya"
+
+#: assets/admin.js:604
+msgid "Searching AliExpress…"
+msgstr "Mencari di AliExpress…"
+
+#: assets/admin.js:613
+msgid "Loading collection…"
+msgstr "Memuat koleksi…"
+
+#. translators: %s: category name
+#: assets/admin.js:676
+msgid "All %s"
+msgstr "Semua %s"
+
+#. translators: 1: imported, 2: failed
+#: assets/admin.js:727
+msgid "Imported %1$d products. %2$d failed."
+msgstr "%1$d produk diimpor. %2$d gagal."
+
+#. translators: %d: products left
+#: assets/admin.js:738
+msgid "Importing… %d left"
+msgstr "Mengimpor… sisa %d"
+
+#. translators: %s: store id
+#: assets/admin.js:799
+msgid "Store %s"
+msgstr "Toko %s"
+
+#. translators: %s: store id
+#: assets/admin.js:802
+msgid "ID %s"
+msgstr "ID %s"
+
+#. translators: %d: products
+#: assets/admin.js:805
+msgid "%d product in your shop"
+msgid_plural "%d products in your shop"
+msgstr[0] "%d produk di toko Anda"
+
+#: assets/admin.js:811
+msgid "Open the store on AliExpress"
+msgstr "Buka toko di AliExpress"
+
+#: assets/admin.js:813
+msgid "Not one of your stores yet: paste its link or ID to open it."
+msgstr "Belum termasuk toko Anda: tempel tautan atau ID-nya untuk membukanya."
+
+#: assets/admin.js:823
+msgid "Collecting products…"
+msgstr "Mengumpulkan produk…"
+
+#: assets/admin.js:824
+msgid "Importing…"
+msgstr "Mengimpor…"
+
+#: assets/admin.js:825
+msgid "Paused"
+msgstr "Dijeda"
+
+#: assets/admin.js:826
+msgid "Waiting for tomorrow: your plan's calls for today are used. It continues by itself."
+msgstr "Menunggu besok: panggilan hari ini di paket Anda sudah habis. Impor berlanjut dengan sendirinya."
+
+#: assets/admin.js:828
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. translators: %d: seconds
+#: assets/admin.js:832
+msgid "AliExpress is busy, trying again in %d s."
+msgstr "AliExpress sedang sibuk, mencoba lagi dalam %d dtk."
+
+#. translators: %s: search words, collection or store
+#: assets/admin.js:845 assets/admin.js:921
+msgid "Import all: %s"
+msgstr "Impor semua: %s"
+
+#: assets/admin.js:850
+msgid "Progress"
+msgstr "Progres"
+
+#. translators: 1: imported, 2: already in the shop, 3: failed, 4: left
+#: assets/admin.js:852
+msgid "%1$d imported · %2$d already in your shop · %3$d failed · %4$d left"
+msgstr "%1$d diimpor · %2$d sudah ada di toko Anda · %3$d gagal · %4$d tersisa"
+
+#. translators: %d: waiting imports
+#: assets/admin.js:857
+msgid "%d more import waits its turn."
+msgid_plural "%d more imports wait their turn."
+msgstr[0] "%d impor lagi menunggu giliran."
+
+#: assets/admin.js:863
+msgid "Stop this import? Products already imported stay."
+msgstr "Hentikan impor ini? Produk yang sudah diimpor tetap ada."
+
+#: assets/admin.js:876
+msgid "Pause"
+msgstr "Jeda"
+
+#: assets/admin.js:879
+msgid "Resume"
+msgstr "Lanjutkan"
+
+#: assets/admin.js:890
+msgid "See the products"
+msgstr "Lihat produk"
+
+#: assets/admin.js:913
+msgid "Counting products and API calls…"
+msgstr "Menghitung produk dan panggilan API…"
+
+#: assets/admin.js:918
+msgid "Could not check the import."
+msgstr "Tidak dapat memeriksa impor."
+
+#. translators: %d: products
+#: assets/admin.js:923
+msgid "%d product found"
+msgid_plural "%d products found"
+msgstr[0] "%d produk ditemukan"
+
+#. translators: %d: products
+#: assets/admin.js:924
+msgid "%d already in your shop (skipped)"
+msgid_plural "%d already in your shop (skipped)"
+msgstr[0] "%d sudah ada di toko Anda (dilewati)"
+
+#. translators: 1: API calls, 2: minutes
+#: assets/admin.js:925
+msgid "About %1$d API calls, about %2$d minutes"
+msgstr "Sekitar %1$d panggilan API, sekitar %2$d menit"
+
+#. translators: 1: calls left today, 2: days
+#: assets/admin.js:927
+msgid "%1$d calls left today: it pauses when they run out and continues the next day (about %2$d days)."
+msgstr "Sisa %1$d panggilan hari ini: impor dijeda saat habis dan berlanjut keesokan harinya (sekitar %2$d hari)."
+
+#. translators: %d: calls left today
+#: assets/admin.js:927
+msgid "%d calls left today: enough."
+msgstr "Sisa %d panggilan hari ini: cukup."
+
+#. translators: %d: products
+#: assets/admin.js:931
+msgid "Import %d product as a draft"
+msgid_plural "Import %d products as drafts"
+msgstr[0] "Impor %d produk sebagai draf"
+
+#: assets/admin.js:952
+msgid "It runs in the background, a product every few seconds, so AliExpress never blocks you. You can close this page."
+msgstr "Berjalan di latar belakang, satu produk setiap beberapa detik, agar AliExpress tidak pernah memblokir Anda. Anda bisa menutup halaman ini."
+
+#: assets/admin.js:973
+msgid "Paste the store's product links first, or use \"Import this store\" in the browser extension."
+msgstr "Tempel dulu tautan produk toko, atau gunakan \"Impor toko ini\" di ekstensi browser."
+
+#: assets/admin.js:976
+msgid "pasted products"
+msgstr "produk yang ditempel"
+
+#: assets/admin.js:1042
+msgid "In stock"
+msgstr "Tersedia"
+
+#: assets/admin.js:1042
+msgid "On backorder"
+msgstr "Dapat dipesan (backorder)"
+
+#. translators: %s: number of products
+#: assets/admin.js:1053
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s produk"
+
+#: assets/admin.js:1053
+msgid "No products here yet."
+msgstr "Belum ada produk di sini."
+
+#. translators: %s: date
+#: assets/admin.js:1070
+msgid "synced %s"
+msgstr "disinkronkan %s"
+
+#: assets/admin.js:1082
+msgid "A locked price stays as you set it; stock still follows AliExpress."
+msgstr "Harga yang dikunci tetap seperti yang Anda atur. Stok tetap mengikuti AliExpress."
+
+#: assets/admin.js:1094 assets/admin.js:1152
+msgid "Syncing…"
+msgstr "Menyinkronkan…"
+
+#: assets/admin.js:1097
+msgid "Updated"
+msgstr "Diperbarui"
+
+#: assets/admin.js:1097
+msgid "No changes"
+msgstr "Tidak ada perubahan"
+
+#: assets/admin.js:1097
+msgid "Gone from AliExpress"
+msgstr "Hilang dari AliExpress"
+
+#: assets/admin.js:1097
+msgid "Daily limit reached"
+msgstr "Batas harian tercapai"
+
+#: assets/admin.js:1097
+msgid "Failed"
+msgstr "Gagal"
+
+#. translators: 1: products checked, 2: products changed
+#: assets/admin.js:1155
+msgid "%1$d checked, %2$d changed"
+msgstr "%1$d diperiksa, %2$d berubah"
+
+#: assets/admin.js:1188
+msgid "Nothing here right now."
+msgstr "Tidak ada apa-apa di sini saat ini."
+
+#: assets/admin.js:1217
+msgid "Order now"
+msgstr "Pesan sekarang"
+
+#: assets/admin.js:1226
+msgid "Check status"
+msgstr "Periksa status"
+
+#. translators: %s: order number
+#: assets/admin.js:1256
+msgid "Order #%s on AliExpress"
+msgstr "Pesanan #%s di AliExpress"
+
+#: assets/admin.js:1259
+msgid "Checking stock and shipping on AliExpress…"
+msgstr "Memeriksa stok dan pengiriman di AliExpress…"
+
+#: assets/admin.js:1268
+msgid "Ships to"
+msgstr "Kirim ke"
+
+#. translators: %d: units in stock
+#: assets/admin.js:1286
+msgid "%d in stock"
+msgstr "%d tersedia"
+
+#. translators: %d: number of items
+#: assets/admin.js:1320
+msgid "Order %d item on AliExpress"
+msgid_plural "Order %d items on AliExpress"
+msgstr[0] "Pesan %d barang di AliExpress"
+
+#: assets/admin.js:1330
+msgid "Items left out stay in To order, so you can order them later or refund them."
+msgstr "Barang yang dilewati tetap di Perlu dipesan, jadi Anda bisa memesannya nanti atau mengembalikan dana."
+
+#: assets/admin.js:1343 assets/admin.js:1479
+msgid "Ordering on AliExpress…"
+msgstr "Memesan di AliExpress…"
+
+#. translators: %d: number of the AliExpress order
+#: assets/admin.js:1352 assets/admin.js:1487
+msgid "Pay order %d on AliExpress"
+msgstr "Bayar pesanan %d di AliExpress"
+
+#: assets/admin.js:1357
+msgid "ordered on AliExpress."
+msgstr "dipesan di AliExpress."
+
+#: assets/admin.js:1381
+msgid "Checking…"
+msgstr "Memeriksa…"
+
+#. translators: 1: products, 2: variations, 3: already moved, 4: ordered items
+#: assets/admin.js:1388
+msgid "%1$d products (%2$d variations) would move; %3$d are already in LAFU Lantern; %4$d ordered items keep their AliExpress order numbers."
+msgstr "%1$d produk (%2$d variasi) akan dipindahkan; %3$d sudah ada di LAFU Lantern; %4$d item yang sudah dipesan tetap menyimpan nomor pesanan AliExpress-nya."
+
+#: assets/admin.js:1391
+msgid "Please note:"
+msgstr "Harap diperhatikan:"
+
+#. translators: 1: products moved, 2: all products
+#: assets/admin.js:1409
+msgid "Moved %1$d of %2$d products…"
+msgstr "Memindahkan %1$d dari %2$d produk…"
+
+#: assets/admin.js:1418
+msgid "Moving order history…"
+msgstr "Memindahkan riwayat pesanan…"
+
+#. translators: %d: products moved
+#: assets/admin.js:1427
+msgid "Done: %d products moved. They sync on the next runs."
+msgstr "Selesai: %d produk dipindahkan. Produk akan disinkronkan pada proses berikutnya."
+
+#: assets/admin.js:1451
+msgid "No shipping to this country"
+msgstr "Tidak ada pengiriman ke negara ini"
+
+#: assets/admin.js:1475
+msgid "Place this order on AliExpress now?"
+msgstr "Buat pesanan ini di AliExpress sekarang?"
+
+#. translators: %s: AliExpress order numbers
+#: assets/admin.js:1483
+msgid "Ordered: %s. Pay it in your AliExpress account."
+msgstr "Dipesan: %s. Bayar di akun AliExpress Anda."
+
+#: assets/admin.js:1510
+msgid "Did you check your AliExpress orders and this order is not there?"
+msgstr "Apakah Anda sudah memeriksa pesanan AliExpress Anda dan pesanan ini tidak ada di sana?"
+
+#: assets/admin.js:1522
+msgid "Checking AliExpress…"
+msgstr "Memeriksa AliExpress…"
+
+#: assets/admin.js:1583
+msgid "The preview failed."
+msgstr "Pratinjau gagal."
+
+#: assets/admin.js:1587
+msgid "prices change"
+msgstr "harga berubah"
+
+#: assets/admin.js:1588
+msgid "go up"
+msgstr "naik"
+
+#: assets/admin.js:1589
+msgid "go down"
+msgstr "turun"
+
+#: assets/admin.js:1590
+msgid "median change"
+msgstr "median perubahan"
+
+#: assets/admin.js:1591
+msgid "median margin now"
+msgstr "median margin sekarang"
+
+#: assets/admin.js:1592
+msgid "median margin after"
+msgstr "median margin sesudah"
+
+#: assets/admin.js:1593
+msgid "sold at a loss after"
+msgstr "rugi sesudahnya"
+
+#. translators: %d: percent
+#: assets/admin.js:1595
+msgid "change more than %d %%"
+msgstr "berubah lebih dari %d %%"
+
+#. translators: 1: number sold at a loss today, 2: number of locked prices
+#: assets/admin.js:1598
+msgid "Margin is what is left after your VAT and what AliExpress really charges you (price, shipping, VAT and duty). Sold at a loss today: %1$d. Locked prices left as they are: %2$d."
+msgstr "Margin adalah sisa setelah PPN Anda dan biaya yang benar-benar dikenakan AliExpress kepada Anda (harga, ongkir, PPN, dan bea). Terjual rugi hari ini: %1$d. Harga terkunci dibiarkan apa adanya: %2$d."
+
+#: assets/admin.js:1602
+msgid "Biggest changes"
+msgstr "Perubahan terbesar"
+
+#: assets/admin.js:1604
+msgid "Now"
+msgstr "Sekarang"
+
+#: assets/admin.js:1604
+msgid "After"
+msgstr "Sesudah"
+
+#: assets/admin.js:1639
+msgid "Working out every price…"
+msgstr "Menghitung setiap harga…"
+
+#. translators: 1: products done, 2: all products
+#: assets/admin.js:1664
+msgid "Working out every price… %1$d of %2$d products"
+msgstr "Menghitung semua harga… %1$d dari %2$d produk"
+
+#. translators: 1: items done, 2: all items, 3: prices changed, 4: prices held
+#: assets/admin.js:1690
+msgid "%1$d of %2$d checked, %3$d prices changed, %4$d held"
+msgstr "%1$d dari %2$d diperiksa, %3$d harga berubah, %4$d ditahan"
+
+#. translators: 1: prices changed, 2: prices held
+#: assets/admin.js:1698
+msgid "Done: %1$d prices changed, %2$d held for your review."
+msgstr "Selesai: %1$d harga berubah, %2$d ditahan untuk Anda tinjau."
+
+#: assets/admin.js:1698 assets/admin.js:1943
+msgid "Stopped before the end."
+msgstr "Berhenti sebelum selesai."
+
+#: assets/admin.js:1703
+msgid "Save this pricing and change the prices of all your products now?"
+msgstr "Simpan harga ini dan ubah harga semua produk Anda sekarang?"
+
+#. translators: %d: number of values
+#: assets/admin.js:1809
+msgid "Values found: %d."
+msgstr "Nilai ditemukan: %d."
+
+#: assets/admin.js:1809
+msgid "No values found. A new one is made with the AliExpress name."
+msgstr "Tidak ada nilai ditemukan. Nilai baru dibuat dengan nama dari AliExpress."
+
+#: assets/admin.js:1815
+msgid "Choose your attribute first."
+msgstr "Pilih atribut Anda dulu."
+
+#: assets/admin.js:1896
+msgid "Counting…"
+msgstr "Menghitung…"
+
+#. translators: 1: products counted, 2: all products with variants
+#: assets/admin.js:1915
+msgid "Counting… %1$d of %2$d"
+msgstr "Menghitung… %1$d dari %2$d"
+
+#. translators: 1: products that change, 2: all products with variants, 3: attributes that change
+#: assets/admin.js:1921
+msgid "%1$d of %2$d products with variants would change (%3$d attributes)."
+msgstr "%1$d dari %2$d produk bervarian akan berubah (%3$d atribut)."
+
+#. translators: 1: products done, 2: all products, 3: products changed
+#: assets/admin.js:1935
+msgid "%1$d of %2$d products checked, %3$d changed"
+msgstr "%1$d dari %2$d produk diperiksa, %3$d berubah"
+
+#. translators: %d: products changed
+#: assets/admin.js:1943
+msgid "Done. Products changed: %d."
+msgstr "Selesai. Produk yang berubah: %d."
+
+#: assets/admin.js:1948
+msgid "Change the attributes of these products now?"
+msgstr "Ubah atribut produk-produk ini sekarang?"
+
+#: assets/product.js:28
+msgid "No connection. Try again."
+msgstr "Tidak ada koneksi. Coba lagi."
+
+#: assets/product.js:52
+msgid "Synced: prices or stock changed. Reloading…"
+msgstr "Tersinkron: harga atau stok berubah. Memuat ulang…"
+
+#: assets/product.js:53
+msgid "Synced: nothing changed on AliExpress."
+msgstr "Tersinkron: tidak ada yang berubah di AliExpress."
+
+#: assets/product.js:54
+msgid "AliExpress no longer sells this product. It is now out of stock."
+msgstr "AliExpress tidak lagi menjual produk ini. Sekarang stoknya habis."
+
+#: assets/product.js:55
+msgid "Your Lantern plan has no calls left this month."
+msgstr "Paket Lantern Anda tidak punya sisa panggilan bulan ini."
+
+#: assets/product.js:56
+msgid "Sync failed. See the log on the Lantern page."
+msgstr "Sinkronisasi gagal. Lihat log di halaman Lantern."
+
+#: assets/product.js:65
+msgid "Syncing with AliExpress…"
+msgstr "Menyinkronkan dengan AliExpress…"
+
+#: assets/product.js:75
+msgid "just now"
+msgstr "baru saja"
+
+#: assets/product.js:112
+msgid "Asking AliExpress…"
+msgstr "Menanyakan AliExpress…"
+
+#: assets/product.js:137
+msgid "Pick one and press Update. Orders use it, and the shipping cost goes into the price at the next sync when Pricing adds shipping."
+msgstr "Pilih satu dan tekan Perbarui. Pesanan memakainya, dan ongkir masuk ke harga pada sinkronisasi berikutnya saat Harga menambahkan ongkir."
+
+#: assets/product.js:153
+msgid "Link this product to the new AliExpress product? Your title, description and images stay. Prices and stock follow the new product from now on."
+msgstr "Tautkan produk ini ke produk AliExpress baru? Judul, deskripsi, dan gambar Anda tetap. Harga dan stok mengikuti produk baru mulai sekarang."
+
+#: assets/product.js:157
+msgid "Linking…"
+msgstr "Menautkan…"
+
+#: assets/product.js:160
+msgid "Linking failed."
+msgstr "Gagal menautkan."
